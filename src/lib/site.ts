@@ -22,9 +22,9 @@ export const SITE = {
    * misspellings, and never another service's name.
    */
   alternateNames: ['Uni Examer', 'Examer', 'uniexamer.com'],
-  tagline: 'Bocconi, SAT & University Admission Test Practice',
+  tagline: 'University Test Prep: Bocconi, IMAT, TOLC & SAT',
   description:
-    'Prepare for Bocconi, SAT, TOLC and more with original practice questions, worked explanations and timed tests. Start free with UniExamer.',
+    'University admission test prep by UniExamer: free courses, worked sample questions and timed practice for the Bocconi test, IMAT, TOLC, SAT, GRE and GMAT.',
   locale: 'en',
   /**
    * Publisher identity shown on public content and in structured data. Not

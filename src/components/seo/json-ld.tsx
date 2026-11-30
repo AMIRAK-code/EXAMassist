@@ -51,16 +51,38 @@ export function organizationSchema(siteUrl: string, name: string, description: s
  * On the home page, this is what Google reads for the site name shown in
  * results; `alternateName` is its fallback if it cannot use `name`.
  */
-export function webSiteSchema(siteUrl: string, name: string, alternateNames: readonly string[] = []) {
+export function webSiteSchema(
+  siteUrl: string,
+  name: string,
+  alternateNames: readonly string[] = [],
+  description?: string,
+) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${siteUrl}#website`,
     name,
     ...(alternateNames.length > 0 ? { alternateName: [...alternateNames] } : {}),
+    ...(description ? { description } : {}),
     url: `${siteUrl}/`,
     publisher: { '@id': `${siteUrl}#organization` },
     inLanguage: SITE_LANGUAGES,
+  };
+}
+
+/**
+ * Summary-page ItemList pointing to each published Course page on the same
+ * domain, matching Google's Course list carousel specification.
+ */
+export function courseListSchema(urls: readonly string[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: urls.map((url, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      url,
+    })),
   };
 }
 

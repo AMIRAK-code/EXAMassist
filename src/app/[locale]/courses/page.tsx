@@ -6,10 +6,10 @@ import { courseHref } from '@/lib/courses/languages';
 import { getHub } from '@/lib/exams/registry';
 import { CONTENT_LANG, pageAlternates } from '@/i18n/alternates';
 import { localizePath, type Locale } from '@/i18n/locales';
-import { shareImages, SITE, siteUrl } from '@/lib/site';
+import { absoluteUrl, shareImages, SITE, siteUrl } from '@/lib/site';
 import { pageTitle } from '@/lib/seo/title';
 import { Breadcrumbs, Card, Container, PageHeader, buttonClass } from '@/components/ui';
-import { JsonLd, breadcrumbSchema } from '@/components/seo/json-ld';
+import { JsonLd, breadcrumbSchema, courseListSchema } from '@/components/seo/json-ld';
 
 const PATH = '/courses';
 
@@ -45,7 +45,12 @@ export default async function CoursesPage({ params }: Props) {
 
   return (
     <Container>
-      <JsonLd data={breadcrumbSchema(siteUrl(), ldTrail)} />
+      <JsonLd
+        data={[
+          breadcrumbSchema(siteUrl(), ldTrail),
+          courseListSchema(courses.map((course) => absoluteUrl(courseHref(locale, course.slug)))),
+        ]}
+      />
       <Breadcrumbs trail={trail} />
       <PageHeader title={t('index.title')} lead={t('index.lead')} />
 

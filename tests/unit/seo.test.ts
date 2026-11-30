@@ -4,12 +4,13 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { GET as llmsTxtRoute } from '@/app/llms.txt/route';
 import robots from '@/app/robots';
 import sitemap from '@/app/sitemap';
-import { organizationSchema, webSiteSchema } from '@/components/seo/json-ld';
+import { courseListSchema, organizationSchema, webSiteSchema } from '@/components/seo/json-ld';
 import { listGuides } from '@/lib/content/guides';
 import { courseLessons, coursePath, isCanonicalLesson, lessonPath, listCourses } from '@/lib/courses';
 import { TRANSLATED_COURSES } from '@/lib/courses/languages';
 import { EXAM_HUBS, getConfigsForHub } from '@/lib/exams/registry';
-import { listHubContent } from '@/lib/exams/hub-content';
+import { hubContent, listHubContent, listHubTranslations } from '@/lib/exams/hub-content';
+import { TITLE_BUDGET, pageTitle, renderedTitle } from '@/lib/seo/title';
 import { SITE as SITE_CONFIG, googleSiteVerification } from '@/lib/site';
 import { LOCALES, localizePath, splitLocale } from '@/i18n/locales';
 import { isEnglishOnlyPath, pageAlternates } from '@/i18n/alternates';
@@ -295,13 +296,49 @@ describe('llms.txt in production', () => {
   });
 });
 
-describe('site name in structured data', () => {
+describe('site name and course carousel in structured data', () => {
   it('offers the two-word spelling, the former name and the domain as alternate names, and nothing else', () => {
     expect(SITE_CONFIG.alternateNames).toEqual(['Uni Examer', 'Examer', 'uniexamer.com']);
     expect(webSiteSchema(SITE, 'UniExamer', ['Examer', 'uniexamer.com']).alternateName).toEqual(['Examer', 'uniexamer.com']);
+    expect(webSiteSchema(SITE, 'UniExamer', ['Uni Examer'], 'University test prep').description).toBe('University test prep');
     expect(organizationSchema(SITE, 'UniExamer', 'd', ['Examer']).alternateName).toEqual(['Examer']);
     expect(organizationSchema(SITE, 'UniExamer', 'd').logo).toBe(`${SITE}/brand/uniexamer-symbol.png`);
     expect(webSiteSchema(SITE, 'UniExamer')).not.toHaveProperty('alternateName');
+    expect(webSiteSchema(SITE, 'UniExamer')).not.toHaveProperty('description');
+  });
+
+  it('builds a numbered ItemList for the courses summary carousel', () => {
+    expect(courseListSchema([`${SITE}/courses/bocconi`, `${SITE}/courses/imat`])).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, url: `${SITE}/courses/bocconi` },
+        { '@type': 'ListItem', position: 2, url: `${SITE}/courses/imat` },
+      ],
+    });
+  });
+
+  it('keeps home, directory, courses index and exam hub titles within the 60-character budget', () => {
+    for (const locale of LOCALES) {
+      const common = JSON.parse(fs.readFileSync(path.resolve(`messages/${locale}/common.json`), 'utf8')) as { site: { tagline: string } };
+      const exams = JSON.parse(fs.readFileSync(path.resolve(`messages/${locale}/exams.json`), 'utf8')) as {
+        index: { metaTitle: string };
+        hub: { bocconiMetaTitle: string; metaTitle: string };
+      };
+      const courses = JSON.parse(fs.readFileSync(path.resolve(`messages/${locale}/courses.json`), 'utf8')) as { index: { meta: { title: string } } };
+      expect(`${SITE_CONFIG.name} — ${common.site.tagline}`.length, `${locale} home`).toBeLessThanOrEqual(TITLE_BUDGET);
+      expect(renderedTitle(pageTitle(exams.index.metaTitle)).length, `${locale} exams index`).toBeLessThanOrEqual(TITLE_BUDGET);
+      expect(renderedTitle(pageTitle(exams.hub.bocconiMetaTitle)).length, `${locale} bocconi hub`).toBeLessThanOrEqual(TITLE_BUDGET);
+      expect(renderedTitle(pageTitle(courses.index.meta.title)).length, `${locale} courses index`).toBeLessThanOrEqual(TITLE_BUDGET);
+    }
+    const enHubTemplate = (JSON.parse(fs.readFileSync(path.resolve('messages/en/exams.json'), 'utf8')) as { hub: { metaTitle: string } }).hub.metaTitle;
+    for (const hub of EXAM_HUBS.filter((h) => h.slug !== 'bocconi-online-test')) {
+      const title = hubContent(hub.slug)?.metaTitle ?? enHubTemplate.replace('{name}', hub.name);
+      expect(renderedTitle(pageTitle(title)).length, hub.slug).toBeLessThanOrEqual(TITLE_BUDGET);
+    }
+    for (const [slug, locale, content] of listHubTranslations()) {
+      expect(renderedTitle(pageTitle(content.metaTitle)).length, `${slug} ${locale}`).toBeLessThanOrEqual(TITLE_BUDGET);
+    }
   });
 });
 

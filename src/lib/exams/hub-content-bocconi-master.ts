@@ -101,8 +101,8 @@ Bocconi's own preparation material (a test sample, the Faculty app and an online
 };
 
 export const bocconiMaster: HubContent = {
-  headline: 'Bocconi Master’s admission',
-  metaTitle: 'Bocconi Master’s admission: format, scoring and practice',
+  headline: 'Bocconi Master’s admission test',
+  metaTitle: 'Bocconi Master’s Test: Preparation, Format & Practice',
   leadMd: `**Bocconi's graduate Online Bocconi test is one of the ways into its Master of Science and MA programmes**; the GMAT or the GRE can be sent instead ([Bocconi on GMAT and GRE](${BOCCONI_GRADUATE_GMAT_GRE})). It has 50 multiple-choice questions in 75 minutes: Verbal reasoning 24, Data insight 16 and Quantitative reasoning 10. A right answer scores 1, a blank 0 and a wrong answer −0.25 or −0.33. A score below 15 out of 50 is not considered, and you can take the test at most three times in an academic year, never on the same or consecutive days ([graduate test page](${BOCCONI_GRADUATE_TEST_PAGE})).
 
 The test result is one part of the application, alongside your degree results and the evaluation of your dossier. Bocconi publishes no admission cut-off above the 15-point floor.`,

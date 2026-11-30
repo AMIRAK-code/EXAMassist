@@ -21,10 +21,10 @@ import {
  */
 
 export const imatIt: HubContent = {
-  headline: 'IMAT: il test di ammissione a Medicina in inglese',
-  metaTitle: 'IMAT 2026/27: struttura, punteggio, posti ed esercitazioni',
+  headline: 'Preparazione IMAT: il test di Medicina in inglese',
+  metaTitle: 'Preparazione IMAT: corso gratuito, regole, posti e quiz',
   metaDescription:
-    'IMAT: 60 domande in 100 minuti, +1,5 / −0,4, 20 punti per entrare in graduatoria. Le regole 2026/27 del decreto MUR, cosa si sa del 2027/28 ed esercitazioni.',
+    'Preparazione IMAT per Medicina in inglese: corso gratuito in italiano, simulazione da 60 quesiti, punteggio +1,5/−0,4, posti MUR 2026/27 e stato 2027/28.',
   translationNote: {
     title: 'Traduzione in attesa di revisione',
     bodyMd:
@@ -64,10 +64,10 @@ Alcuni corsi erano ancora in fase di accreditamento, e i loro posti dipendevano 
   },
   studyPlan: {
     id: 'study-plan',
-    heading: 'Come prepararsi: un piano di otto settimane',
+    heading: 'Preparazione IMAT: un piano di otto settimane',
     bodyMd: `**Biologia e chimica valgono 38 quesiti su 60**, quindi è lì che va la maggior parte del tempo. La prova è in inglese: se hai studiato le scienze in italiano, impara i termini inglesi man mano. Le nostre domande di esercitazione si possono leggere anche in italiano mentre studi, ma la simulazione completa è sempre in inglese, come la prova vera. Nessun punteggio di esercitazione, nemmeno il nostro, può dirti il tuo risultato all’IMAT o la tua posizione in graduatoria.
 
-1. **Settimane 1–3: biologia e chimica, senza limiti di tempo.** Segui il [programma](${MUR_IMAT_SYLLABUS_2026}) argomento per argomento ed esercitati man mano: [biologia](/it/practice/imat?domain=imat-biology) e [chimica](/it/practice/imat?domain=imat-chemistry). Annota perché hai sbagliato ogni domanda, non solo che l’hai sbagliata.
+1. **Settimane 1–3: biologia e chimica, senza limiti di tempo.** Segui il [programma](${MUR_IMAT_SYLLABUS_2026}) e il nostro [corso IMAT gratuito](/it/courses/imat) argomento per argomento ed esercitati man mano: [biologia](/it/practice/imat?domain=imat-biology) e [chimica](/it/practice/imat?domain=imat-chemistry). Annota perché hai sbagliato ogni domanda, non solo che l’hai sbagliata.
 2. **Settimane 4–5: fisica, matematica e ragionamento.** Esercitati su [fisica e matematica](/it/practice/imat?domain=imat-physics-maths), [ragionamento logico](/it/practice/imat?domain=imat-logic) e [lettura e conoscenze generali](/it/practice/imat?domain=imat-reading-knowledge). Fai ogni calcolo a mano: la calcolatrice non è ammessa.
 3. **Settimane 6–7: serie miste a tempo.** Il ritmo della prova è di 100 minuti per 60 quesiti, cioè circa 1 minuto e 40 secondi a quesito. Decidi ora come comportarti con le risposte incerte: tirare a indovinare tra cinque opzioni vale in media −0,02 punti, ma appena ne escludi una il tentativo vale +0,075, quindi rispondi ogni volta che riesci a scartare qualcosa.
 4. **Settimana 8: simulazioni complete.** Due simulazioni da 60 quesiti in 100 minuti, ciascuna in un’unica seduta, a qualche giorno di distanza, con la stessa revisione dopo. I nostri [esempi svolti dell’IMAT](/guides/imat-sample-questions) (in inglese) mostrano come fare una buona revisione.

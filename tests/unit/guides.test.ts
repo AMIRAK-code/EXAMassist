@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { listGuides, type Guide } from '@/lib/content/guides';
+import { coursePath, listCourses } from '@/lib/courses';
 import { EXAM_HUBS, requireExamConfig } from '@/lib/exams/registry';
 import { listHubContent, listHubTranslations, type HubContent } from '@/lib/exams/hub-content';
 import type { SampleQuestionSet } from '@/lib/content/guides';
@@ -56,10 +57,11 @@ const withoutLocale = (link: string) => link.replace(/^\/(?:it|tr|es|pl)(?=\/|$)
 const PRACTICE_PATHS = new Set(EXAM_HUBS.flatMap((hub) => hub.configKeys.map((key) => `/practice/${key}`)));
 
 const PUBLIC_PATHS = new Set([
-  '/', '/exams', '/guides', '/pricing',
+  '/', '/exams', '/guides', '/courses', '/pricing',
   '/about/editorial-standards', '/about/how-scoring-works', '/about/privacy', '/about/support', '/about/terms',
   ...EXAM_HUBS.flatMap((hub) => [`/exams/${hub.slug}`, `/exams/${hub.slug}/format`]),
   ...listGuides().map((guide) => `/guides/${guide.slug}`),
+  ...listCourses().map((course) => coursePath(course)),
 ]);
 
 describe('guide and exam hub links', () => {

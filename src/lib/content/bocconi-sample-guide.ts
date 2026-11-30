@@ -312,6 +312,7 @@ Bocconi's [test page](https://www.unibocconi.it/en/applying-bocconi/bachelor-and
 ## Next steps on UniExamer
 
 - [Bocconi admission test preparation](/exams/bocconi-online-test), with the free diagnostic and the practice available for the undergraduate and Law tests.
+- [Free Bocconi test course](/courses/bocconi), teaching every standard-test area lesson by lesson with worked examples and quick checks.
 - [The format and scoring guide](/exams/bocconi-online-test/format), with every rule and its source.
 - [Negative marking on the Bocconi test](/guides/bocconi-test-negative-marking-when-to-guess): when a guess is worth it.
 - [A week-by-week preparation plan](/guides/bocconi-test-preparation-plan).

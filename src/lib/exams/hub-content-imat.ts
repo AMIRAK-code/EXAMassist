@@ -21,8 +21,8 @@ import {
  */
 
 export const imat: HubContent = {
-  headline: 'IMAT: the admission test for medicine in English in Italy',
-  metaTitle: 'IMAT 2026/27: format, scoring, places and practice',
+  headline: 'IMAT preparation: the admission test for medicine in English',
+  metaTitle: 'IMAT Preparation: Format, Free Course, Places & Practice',
   leadMd: `**The IMAT is the admission test for the English-taught degrees in Medicine and Surgery, Dentistry and Veterinary Medicine at Italian universities.** It is one paper test of 60 questions with five options in 100 minutes, set in English by the Ministry of University and Research (MUR) and run by CINECA: 4 questions on reading skills and knowledge acquired in studies, 5 on logical reasoning and problems, 23 on biology, 15 on chemistry and 13 on physics and mathematics. A right answer scores 1.5, a wrong one −0.4 and a blank 0, out of 90. EU candidates, and non-EU candidates living in Italy, need at least 20 points to be ranked; places then go by national ranking.
 
 The 2025 reform that replaced the entrance test with an open first semester, the *semestre filtro*, covers only the Italian-taught degrees. The 2026/27 IMAT was held on 29 September 2026; the rules for 2027/28 had not been published when we last checked, on 3 November 2026.`,
@@ -57,10 +57,10 @@ Some programmes were still being accredited, and their places depended on it. No
   },
   studyPlan: {
     id: 'study-plan',
-    heading: 'How to prepare: an eight-week plan',
+    heading: 'IMAT preparation: an eight-week study plan',
     bodyMd: `**Biology and chemistry are 38 of the 60 questions**, so that is where most of your hours go. The test is in English: if you learned the sciences in Italian, learn the English terms as you go. Our practice questions can be shown in Italian while you study, but the full simulation is always in English, like the real test. No practice score, ours included, can tell you your IMAT result or your place in the ranking.
 
-1. **Weeks 1–3: biology and chemistry, untimed.** Work through the [syllabus](${MUR_IMAT_SYLLABUS_2026}) topic by topic and practise as you go: [biology](/practice/imat?domain=imat-biology) and [chemistry](/practice/imat?domain=imat-chemistry). Write down why you missed each question, not only that you did.
+1. **Weeks 1–3: biology and chemistry, untimed.** Work through the [syllabus](${MUR_IMAT_SYLLABUS_2026}) and our [free IMAT course](/courses/imat) topic by topic, practising as you go: [biology](/practice/imat?domain=imat-biology) and [chemistry](/practice/imat?domain=imat-chemistry). Write down why you missed each question, not only that you did.
 2. **Weeks 4–5: physics, mathematics and reasoning.** Practise [physics and mathematics](/practice/imat?domain=imat-physics-maths), [logical reasoning](/practice/imat?domain=imat-logic) and [reading and general knowledge](/practice/imat?domain=imat-reading-knowledge). Do every calculation by hand: no calculator is allowed.
 3. **Weeks 6–7: mixed sets against the clock.** The real pace is 100 minutes for 60 questions: about 1 minute 40 seconds a question. Fix your guessing rule now: a blind guess among five options is worth −0.02 points on average, but once you can rule out one option a guess is worth +0.075, so answer whenever you can eliminate something.
 4. **Week 8: full simulations.** Two 60-question simulations in 100 minutes, in one sitting each, a few days apart, with the same review afterwards. Our [worked IMAT samples](/guides/imat-sample-questions) show what a good review looks like.

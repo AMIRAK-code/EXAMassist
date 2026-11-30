@@ -104,7 +104,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'Università Bocconi',
     tagline:
       'The Online Bocconi test for Bocconi bachelor and law programmes, in its standard and law forms: 50 questions in 75 minutes, with negative marking and strictly forward-only navigation.',
-    metaDescription: 'Prepare for the Bocconi admission test with original questions, worked answers and timed practice for the undergraduate and Law tests.',
+    metaDescription: 'Online Bocconi Test preparation (Bachelor & Law): free course, original practice questions, worked answers, timed 50-question sets and a free diagnostic.',
     audiences: ['undergraduate', 'law'],
     configKeys: ['bocconi-undergraduate', 'bocconi-law'],
     otherRoutes: [
@@ -137,7 +137,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'Università Bocconi',
     tagline:
       'Admission to Bocconi Master of Science and MA programmes: the graduate Online Bocconi test (50 questions in 75 minutes, −0.25 for a wrong answer, 15 out of 50 to be considered), or the GMAT or GRE instead.',
-    metaDescription: 'Bocconi Master’s admission test: 50 questions in 75 minutes, −0.25 per wrong answer, 15 out of 50 to be considered. Format, scoring and practice.',
+    metaDescription: 'Bocconi Master’s test preparation: free course, 50 questions in 75 minutes (−0.25 penalty, 15/50 floor), GMAT/GRE alternatives and worked practice.',
     audiences: ['graduate'],
     configKeys: ['bocconi-graduate'],
     otherRoutes: [
@@ -170,7 +170,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'College Board',
     tagline:
       'The two-stage adaptive digital SAT: two Reading and Writing modules and two Math modules, 2 hours 14 minutes of testing.',
-    metaDescription: 'Digital SAT format and scoring: two adaptive Reading and Writing modules and two Math modules, with original practice questions and explanations.',
+    metaDescription: 'Digital SAT test prep: adaptive Reading & Writing and Math format, College Board scoring rules, free diagnostic and original practice with worked answers.',
     audiences: ['undergraduate'],
     configKeys: ['digital-sat'],
     order: 3,
@@ -183,7 +183,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'ACT',
     tagline:
       'The shorter enhanced ACT: English, Mathematics and Reading as the core test, with Science and Writing optional.',
-    metaDescription: 'Enhanced ACT format and scoring: English, Math and Reading as the core test, Science optional, with original practice questions and explanations.',
+    metaDescription: 'Enhanced ACT test prep: core English, Math and Reading format, optional Science, official scoring rules and original practice questions with explanations.',
     audiences: ['undergraduate'],
     configKeys: ['enhanced-act'],
     order: 4,
@@ -196,7 +196,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'LSAC',
     tagline:
       'The current LSAT: four 35-minute sections of Logical Reasoning and Reading Comprehension. Analytical Reasoning was removed in August 2024.',
-    metaDescription: 'The current LSAT without logic games: Logical Reasoning and Reading Comprehension sections, timing and scoring, with original practice questions.',
+    metaDescription: 'Current LSAT test prep without logic games: Logical Reasoning and Reading Comprehension format, LSAC scoring rules and original practice with explanations.',
     audiences: ['law'],
     configKeys: ['lsat'],
     order: 5,
@@ -209,7 +209,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'GMAC',
     tagline:
       'The current GMAT, previously branded the Focus Edition: Quantitative Reasoning, Verbal Reasoning and Data Insights, 64 questions in 2 hours 15 minutes.',
-    metaDescription: 'GMAT format and scoring: Quantitative Reasoning, Verbal Reasoning and Data Insights, 64 questions in 2 hours 15 minutes, with original practice.',
+    metaDescription: 'GMAT Focus test prep: free 35-lesson course, Quant, Verbal and Data Insights format (64 questions in 2h 15m) and original practice with worked answers.',
     audiences: ['graduate'],
     configKeys: ['gmat'],
     order: 6,
@@ -222,7 +222,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'ETS',
     tagline:
       'The shorter GRE General Test: one Analytical Writing task plus two Verbal and two Quantitative sections, about 1 hour 58 minutes.',
-    metaDescription: 'GRE General Test format and scoring: Analytical Writing, Verbal and Quantitative sections in about 1 hour 58 minutes, with original practice.',
+    metaDescription: 'ETS GRE General Test prep: free course, Analytical Writing, Verbal and Quantitative format (1h 58m), scoring rules and original practice with explanations.',
     audiences: ['graduate'],
     configKeys: ['gre'],
     order: 7,
@@ -250,7 +250,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisher: 'CISIA',
     tagline:
       'The online admission tests many Italian universities use: TOLC-E for economics, 36 questions in 90 minutes; TOLC-F for pharmacy, 50 questions in 72 minutes; and TOLC-I for engineering, 50 questions in 110 minutes. Each university sets its own pass mark.',
-    metaDescription: 'TOLC-E: 36 questions in 90 minutes; TOLC-I: 50 in 110; TOLC-F: 50 in 72. Scoring, the 2026 rules, what is known for 2027 and worked sample questions.',
+    metaDescription: 'CISIA TOLC preparation (TOLC-E, TOLC-I, TOLC-F): free courses, worked sample questions, 2026 scoring rules, 2027 status and timed university test practice.',
     audiences: ['undergraduate'],
     configKeys: ['tolc-e', 'tolc-f', 'tolc-i'],
     order: 9,
@@ -264,7 +264,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     publisherShort: 'the Italian ministry (MUR)',
     tagline:
       'The national admission test for the English-taught degrees in Medicine and Surgery, Dentistry and Veterinary Medicine at Italian public universities: 60 questions in 100 minutes, +1.5 for a right answer and −0.4 for a wrong one.',
-    metaDescription: 'IMAT: 60 questions in 100 minutes, +1.5 / −0.4, 20 points to be ranked. The 2026/27 rules from the MUR decree, what is known for 2027/28, and practice.',
+    metaDescription: 'IMAT preparation for Medicine in Italy: free course, 60-question simulation, worked samples, +1.5/−0.4 scoring and official MUR rules for 2026/27–2027/28.',
     audiences: ['undergraduate'],
     configKeys: ['imat'],
     order: 10,

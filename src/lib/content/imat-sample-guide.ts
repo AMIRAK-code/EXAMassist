@@ -49,7 +49,7 @@ With five options, a blind guess is worth $\\tfrac15 \\times 1.5 - \\tfrac45 \\t
 
 ## What UniExamer offers for the IMAT
 
-These worked examples are free to read. The [IMAT page](/exams/imat) has the full 2026/27 rules, the places by university and a study plan, and IMAT practice: sets by subject and topic, a diagnostic and a 60-question simulation in 100 minutes. Practice questions can also be shown in Italian while you study; the simulation is always in English, like the real test. Nothing here predicts an IMAT score. The questions are original, not past IMAT questions.`,
+These worked examples are free to read. The [IMAT preparation guide](/exams/imat) has the full 2026/27 rules, the places by university and a study plan; our [free interactive IMAT course](/courses/imat) teaches every syllabus area in English and Italian; and IMAT practice offers sets by subject and topic, a diagnostic and a 60-question simulation in 100 minutes. Practice questions can also be shown in Italian while you study; the simulation is always in English, like the real test. Nothing here predicts an IMAT score. The questions are original, not past IMAT questions.`,
   samples: {
     sections: [
       {

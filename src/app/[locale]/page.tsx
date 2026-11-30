@@ -58,6 +58,8 @@ const STEPS = ['start', 'practise', 'struggled', 'review'] as const;
 /** Exam pages whose directory link and note say more than the default (keys under directory.special). */
 const DIRECTORY_SPECIAL: Record<string, string> = {
   'bocconi-online-test': 'bocconi',
+  imat: 'imat',
+  'cisia-tolc': 'tolc',
 };
 
 const FORMAT_COLUMNS = ['practice', 'diagnostic', 'timed', 'simulation'] as const;
@@ -133,7 +135,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
       <JsonLd
         data={[
           organizationSchema(siteUrl(), SITE.name, tSite('description'), SITE.alternateNames),
-          webSiteSchema(siteUrl(), SITE.name, SITE.alternateNames),
+          webSiteSchema(siteUrl(), SITE.name, SITE.alternateNames, tSite('description')),
         ]}
       />
 

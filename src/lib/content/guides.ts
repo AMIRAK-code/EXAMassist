@@ -311,7 +311,7 @@ Everything from here on is our advice, not a Bocconi rule. Eight weeks of four o
 | Weeks | Focus | What to do |
 | --- | --- | --- |
 | 1 | Find your gaps | One short diagnostic across all areas ([standard test](/practice/bocconi-undergraduate) or [Law test](/practice/bocconi-law)); if you have never seen the question types, read the [worked sample questions](/guides/bocconi-admission-test-sample-questions) first. List the three topics where you lost most marks. |
-| 2–4 | Fix the biggest gaps | Untimed topic practice on those topics, about 10 questions a session. Read every explanation, including for the questions you got right. No calculator, ever. |
+| 2–4 | Fix the biggest gaps | Read the lessons in our [free Bocconi test course](/courses/bocconi) and do untimed topic practice on those topics, about 10 questions a session. Read every explanation, including for the questions you got right. No calculator, ever. |
 | 5 | Widen | Mixed practice across all areas, so weaker topics come back while stronger ones stay sharp. Retry the questions you missed in weeks 2–4. |
 | 6 | Add the clock | Your first timed 50-question set under the real rules: the full simulation on the same [practice page](/practice/bocconi-undergraduate). Afterwards, check where the time went and which wrong answers were guesses. |
 | 7 | Rehearse | A second timed set, then Bocconi's own free online simulation, to practise in the real interface. |
