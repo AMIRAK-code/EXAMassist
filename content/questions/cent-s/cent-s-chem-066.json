@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-066",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-acids-bases-redox",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the pH of a $0.025\\text{ M}$ aqueous solution of barium hydroxide $\\mathrm{Ba(OH)_2}$, assuming complete dissociation at $25\\,^\\circ\\mathrm{C}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1.00$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1.30$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$12.40$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$12.70$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$13.00$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Barium hydroxide is a strong base that dissociates to yield two moles of hydroxide ions per mole of dissolved compound. For a $0.025\\text{ M}$ solution, the hydroxide ion concentration is $[\\mathrm{OH^-}] = 2 \\times 0.025\\text{ M} = 0.050\\text{ M}$. The pOH is $-\\log_{10}(0.050) = -\\log_{10}(5 \\times 10^{-2}) = 2 - \\log_{10}(5) \\approx 2 - 0.70 = 1.30$. The pH is given by $14.00 - \\mathrm{pOH} = 14.00 - 1.30 = 12.70$.",
+  "distractorRationale": {
+    "b": "Represents the pOH of the solution rather than the pH.",
+    "c": "Calculated by neglecting the stoichiometric factor of 2 for hydroxide ions from barium hydroxide.",
+    "a": "Results from taking the negative logarithm of the concentration without accounting for the dissociation stoichiometry or pOH conversion.",
+    "e": "Calculated assuming a higher hydroxide concentration corresponding to a $0.050\\text{ M}$ base concentration multiplied by 2."
+  },
+  "estimatedSeconds": 100,
+  "stimulusRef": null,
+  "accessibilityText": "What is the pH of a 0.025 M aqueous solution of barium hydroxide, assuming complete dissociation at 25 degrees Celsius? Five choices are listed in the order shown: 1.30, 12.70, 12.40, 1.00, and 13.00.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For 0.025 M Ba(OH)2, [OH-] = 0.050 M, pOH = 1.30, pH = 12.70. Option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "acids-bases",
+    "pH-strong-base"
+  ],
+  "translations": {}
+}

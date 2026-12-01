@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-075",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the range of the function $f(x) = \\frac{x}{x^2 + 1}$ for $x \\in \\mathbb{R}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$(-\\infty, +\\infty)$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$(-1, 1)$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$[0, 1]$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\left[-1, 1\\right]$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Let $y = \\frac{x}{x^2 + 1}$. For $y = 0$, $x = 0$. For $y \\neq 0$, rewrite as $yx^2 - x + y = 0$. For this quadratic equation in $x$ to have real solutions, its discriminant $\\Delta$ must be non-negative: $\\Delta = (-1)^2 - 4(y)(y) = 1 - 4y^2 \\ge 0$. Solving $4y^2 \\le 1$ gives $y^2 \\le \\frac{1}{2^2}$, which means $-\\frac{1}{2} \\le y \\le \\frac{1}{2}$. Thus, the range is $\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$.",
+  "distractorRationale": {
+    "c": "This assumes open bounds of unit magnitude without computing the exact extrema.",
+    "d": "This ignores negative values that occur when $x < 0$.",
+    "b": "This assumes rational functions of this degree span all real numbers.",
+    "e": "This overestimates the bounds to $[-1, 1]$ by confusing the coefficients."
+  },
+  "estimatedSeconds": 100,
+  "stimulusRef": null,
+  "accessibilityText": "What is the range of the function f of x equals x over x squared plus 1 for real x? The choices are intervals of real numbers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Setting y = x/(x^2 + 1) gives yx^2 - x + y = 0. For real x to exist, when y != 0 the discriminant 1 - 4y^2 >= 0 gives |y| <= 1/2 (and y = 0 gives x = 0). Both endpoints +-1/2 are attained at x = +-1, so the range is [-1/2, 1/2], uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "range"
+  ],
+  "translations": {}
+}

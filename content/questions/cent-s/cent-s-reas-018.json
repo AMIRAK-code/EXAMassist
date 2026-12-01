@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-018",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a municipal transit network, three subway lines (Red, Blue, and Green) operate under the following scheduling rules:\n1. If the Red line is delayed, then the Blue line is delayed.\n2. The Blue line is delayed only if the Green line operates on an express schedule.\n3. The Green line does not operate on an express schedule.\nIf these rules are strictly observed, what can be concluded about the Red line?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The Green line operates on a regular schedule and the Blue line is delayed."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The Blue line is delayed."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The Red line is not delayed."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Red line delay status cannot be determined."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The Red line is delayed."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Tracing backward: Green is not express $\\rightarrow$ Blue is not delayed $\\rightarrow$ Red is not delayed.",
+  "distractorRationale": {
+    "e": "This concludes the Red line is delayed, violating the reverse deduction chain.",
+    "b": "This asserts the Blue line is delayed, contradicting the rule when Green is not express.",
+    "d": "This claims uncertainty, overlooking the strict deterministic deduction chain.",
+    "a": "This describes a contradictory state where Blue is claimed to be delayed despite Green not being express."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Three subway lines operate under conditional scheduling rules involving delays and express status. Given that the Green line is not on an express schedule, the question asks what can be concluded about the Red line, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Rules: (1) R -> B, (2) B -> G, (3) not G. Applying modus tollens to (2) and (3) yields not B; applying modus tollens to (1) and not B yields not R (Red line is not delayed), matching option C."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

@@ -17,5 +17,5 @@ export const { listCourses, getCourse, getLesson, canonicalLessonPath, isCanonic
 export function coursesForHub(hubSlug: string, locale?: string) {
   return listCourses(locale).filter((course) => course.hubSlug === hubSlug);
 }
-export { courseLessons, courseMinutes, coursePath, courseUpdatedOn, entryLang as lessonLang, lessonCount, lessonPath, practicePath } from './view';
+export { courseLessons, courseMinutes, coursePath, courseUpdatedOn, entryLang as lessonLang, lessonCount, lessonPath, practicePath, slidesPath } from './view';
 export type { CourseOf, LessonEntry } from './view';

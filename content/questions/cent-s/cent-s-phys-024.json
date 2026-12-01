@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-024",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An object of mass $m = 3.0\\,\\mathrm{kg}$ moves along a straight line under the action of a net force. Its velocity increases from $v_1 = 2.0\\,\\mathrm{m\\,s^{-1}}$ to $v_2 = 6.0\\,\\mathrm{m\\,s^{-1}}$. According to the work-kinetic-energy theorem, what is the total work done on the object during this displacement?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$24\\,\\mathrm{J}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$60\\,\\mathrm{J}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$36\\,\\mathrm{J}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$96\\,\\mathrm{J}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$48\\,\\mathrm{J}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "The work-kinetic-energy theorem states that the total work done on an object equals its change in kinetic energy: $W = \\Delta K = \\frac{1}{2} m v_2^2 - \\frac{1}{2} m v_1^2 = \\frac{1}{2} m (v_2^2 - v_1^2)$. Substituting the values: $m = 3.0\\,\\mathrm{kg}$, $v_1 = 2.0\\,\\mathrm{m\\,s^{-1}}$, and $v_2 = 6.0\\,\\mathrm{m\\,s^{-1}}$, we obtain $W = \\frac{1}{2}(3.0)(6.0^2 - 2.0^2) = 1.5(36 - 4) = 1.5 \\times 32 = 48\\,\\mathrm{J}$.",
+  "distractorRationale": {
+    "a": "Squaring the velocity difference directly $(v_2 - v_1)^2$ instead of taking the difference of the squares, yielding $1.5 \\times 16 = 24\\,\\mathrm{J}$.",
+    "c": "Using linear velocity without squaring terms or miscalculating the kinetic energy factors.",
+    "b": "Multiplying half the mass by the sum of the velocities instead of the difference of squares.",
+    "d": "Calculating kinetic energy using only the final velocity without subtracting the initial kinetic energy."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A 3.0 kg object accelerates from 2.0 m/s to 6.0 m/s. The choices in the order shown are 24 J, 36 J, 48 J, 60 J, and 96 J.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the work-kinetic-energy theorem, W = delta_K = 0.5 * m * (v2^2 - v1^2) = 0.5 * 3.0 * (6.0^2 - 2.0^2) = 1.5 * (36 - 4) = 1.5 * 32 = 48 J, matching option e uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

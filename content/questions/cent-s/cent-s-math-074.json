@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-074",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following functions is injective (one-to-one) on its natural domain?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$f(x) = |x|$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$f(x) = x^2 - 4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$f(x) = \\cos x$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$f(x) = 2x - 5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$f(x) = x^4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "A function is injective if every horizontal line intersects its graph at most once, meaning distinct inputs yield distinct outputs. The linear function $f(x) = 2x - 5$ is strictly increasing across all real numbers, so if $f(x_1) = f(x_2)$, then $2x_1 - 5 = 2x_2 - 5 \\implies x_1 = x_2$. Thus, it is injective.",
+  "distractorRationale": {
+    "b": "This quadratic function is not injective on $\\mathbb{R}$ because $f(2) = f(-2) = 0$.",
+    "e": "This is a power function with an even exponent, so $f(2) = f(-2) = 16$, failing injectivity.",
+    "c": "The cosine function is periodic and fails the horizontal line test across its full domain $\\mathbb{R}$.",
+    "a": "The absolute value function fails injectivity because $f(1) = f(-1) = 1$."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "Which of the following functions is injective on its natural domain? The choices are linear, quadratic, power, and absolute value functions.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "f(x) = 2x - 5 is a linear function with nonzero slope 2, so it is strictly increasing and injective on R. The other options satisfy f(-1) = f(1), so none of them are injective. Option d is uniquely correct."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "injectivity"
+  ],
+  "translations": {}
+}

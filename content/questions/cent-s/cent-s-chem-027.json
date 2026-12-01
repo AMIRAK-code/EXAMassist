@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-chem-027",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-periodic-atoms",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What are the allowed values for the angular momentum quantum number $l$ when the principal quantum number is $n = 3$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": " $l = 1, 2, 3$ "
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": " $l = 3, 4, 5$ "
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": " $l = -2, -1, 0, 1, 2$ "
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": " $l = 0, 1, 2, 3$ "
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": " $l = 0, 1, 2$ "
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "For a given principal quantum number $n$, the angular momentum quantum number $l$ can take integer values ranging from $0$ up to $n - 1$. For $n = 3$, the allowed values of $l$ are $0, 1,$ and $2$ (corresponding to $\\mathrm{3s}, \\mathrm{3p},$ and $\\mathrm{3d}$ subshells respectively).",
+  "distractorRationale": {
+    "a": " $l = 3$ is not allowed for $n = 3$ because $l$ must be strictly less than $n$.",
+    "c": " These values represent the magnetic quantum number $m_l$ for $l = 2$, not $l$.",
+    "b": " Quantum number $l$ cannot exceed $n - 1$.",
+    "d": " $l = 3$ corresponds to an $\\mathrm{f}$ subshell, which only appears for $n \\geq 4$."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "What are the allowed values for the angular momentum quantum number l when the principal quantum number is n equals three? One, two, three; Zero, one, two; Negative two, negative one, zero, one, two; Three, four, five; Zero, one, two, three.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The angular momentum quantum number l takes integer values from 0 to n - 1. For n = 3, the allowed values are l = 0, 1, 2."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "periodic-atoms"
+  ],
+  "translations": {}
+}

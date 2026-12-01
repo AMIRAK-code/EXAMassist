@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-023",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $x + y = 5$ and $x^3 + y^3 = 35$, what is the value of the product $xy$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$6$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$7$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$8$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Use the algebraic identity for the sum of cubes: $x^3 + y^3 = (x + y)(x^2 - xy + y^2)$. We also know that $x^2 + y^2 = (x + y)^2 - 2xy$. Substituting this into the identity: $x^3 + y^3 = (x + y)((x + y)^2 - 3xy)$. Substitute the given values $x + y = 5$ and $x^3 + y^3 = 35$: $35 = 5(5^2 - 3xy) \\implies 35 = 5(25 - 3xy)$. Divide both sides by $5$: $7 = 25 - 3xy \\implies 3xy = 18 \\implies xy = 6$.",
+  "distractorRationale": {
+    "a": "Results from arithmetic errors in linear equation solving after algebraic substitution.",
+    "b": "Results from computational mistakes in subtraction.",
+    "d": "Results from misapplying the sum of cubes identity.",
+    "e": "Results from incorrect expansion of binomial powers."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A question finding the product of two variables given their sum and sum of cubes, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Using the identity x^3 + y^3 = (x+y)((x+y)^2 - 3xy) yields 35 = 5(25 - 3xy), giving xy = 6."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

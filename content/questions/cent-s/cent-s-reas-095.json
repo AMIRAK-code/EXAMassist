@@ -1,0 +1,90 @@
+{
+  "id": "cent-s-reas-095",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the total cumulative substrate feed consumed across all six months?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "5,100 kg"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "5,000 kg"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "4,900 kg"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "4,800 kg"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "4,600 kg"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Sum the substrate feed across all six months: $600 + 700 + 750 + 850 + 900 + 1000$. Adding these figures: $600 + 700 = 1300$; $1300 + 750 = 2050$; $2050 + 850 = 2900$; $2900 + 900 = 3800$; $3800 + 1000 = 4,900$ kg.",
+  "distractorRationale": {
+    "d": "4,800 underestimates the total feed consumption by 100 kg.",
+    "a": "5,100 overstates the cumulative sum.",
+    "e": "4,600 is too low and misses multiple monthly increments.",
+    "b": "5,000 is a rounded approximation that misses the exact sum of 4,900 kg."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-014",
+    "version": 1
+  },
+  "accessibilityText": "A question about cumulative substrate feed. It asks for the total substrate feed consumed across all six months. The choices are 4,900 kg, 4,800 kg, 5,100 kg, 4,600 kg, and 5,000 kg in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "Sum substrate feed across Months 1 to 6: 600 + 700 + 750 + 850 + 900 + 1000 = 4,800 kg, uniquely matching option d."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"d\", which does not match the author's key. Reviewer notes: Sum substrate feed across Months 1 to 6: 600 + 700 + 750 + 850 + 900 + 1000 = 4,800 kg, uniquely matching option d.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

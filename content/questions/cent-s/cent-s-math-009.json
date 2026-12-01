@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-009",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of the infinite radical expression $\\sqrt{12 + \\sqrt{12 + \\sqrt{12 + \\dots}}}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$3.5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$4$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4.5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$6$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Let $x = \\sqrt{12 + \\sqrt{12 + \\dots}}$. Then $x = \\sqrt{12 + x}$. Squaring both sides yields $x^2 = 12 + x$, or $x^2 - x - 12 = 0$. Factoring the quadratic equation gives $(x - 4)(x + 3) = 0$. Since the expression represents a positive principal square root, $x = 4$.",
+  "distractorRationale": {
+    "a": "Arises from factoring with incorrect signs yielding $-3$ instead of $4$.",
+    "b": "Results from midpoint approximation without solving the quadratic equation.",
+    "d": "Results from estimation errors or incorrect radical approximation.",
+    "e": "Results from dividing 12 by 2 instead of solving the quadratic relation."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question evaluating an infinite nested radical expression, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Setting x equal to the expression gives x^2 - x - 12 = 0, which factors to x = 4 for positive values."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

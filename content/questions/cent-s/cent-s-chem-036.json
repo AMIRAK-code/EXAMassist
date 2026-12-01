@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-036",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In the reaction $\\text{N}_2 + 3\\text{ H}_2 \\rightarrow 2\\text{ NH}_3$, $14\\text{ g}$ of nitrogen gas ($\\text{N}_2$) reacts with excess hydrogen gas. If $10\\text{ g}$ of ammonia ($\\text{NH}_3$) is actually collected, what is the percentage yield? (Atomic masses: $\\text{N} = 14$, $\\text{H} = 1$)",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$58.8\\%$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$75.0\\%$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$88.2\\%$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$100.0\\%$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$50.0\\%$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Molar mass of $\\text{N}_2 = 28\\text{ g/mol}$; molar mass of $\\text{NH}_3 = 17\\text{ g/mol}$. Moles of $\\text{N}_2$ reacting = $14\\text{ g} / 28\\text{ g/mol} = 0.5\\text{ mol}$. From the balanced equation, $1\\text{ mol }\\text{N}_2$ produces $2\\text{ mol }\\text{NH}_3$, so theoretical moles of $\\text{NH}_3 = 0.5 \\times 2 = 1.0\\text{ mol}$. Theoretical mass of $\\text{NH}_3 = 1.0\\text{ mol} \\times 17\\text{ g/mol} = 17\\text{ g}$. Percentage yield = $(\\text{Actual / Theoretical}) \\times 100\\% = (10\\text{ g} / 17\\text{ g}) \\times 100\\% \\approx 58.8\\%$.",
+  "distractorRationale": {
+    "e": "This assumes half yield due to a miscalculation in the nitrogen-to-ammonia stoichiometric mole ratio.",
+    "b": "This value overestimates the yield based on an incorrect molar mass assumption for ammonia.",
+    "c": "This assumes an incorrect theoretical maximum or stoichiometry for the reaction yield.",
+    "d": "This assumes $100\\%$ conversion efficiency, ignoring experimental losses and incomplete reaction."
+  },
+  "estimatedSeconds": 100,
+  "stimulusRef": null,
+  "accessibilityText": "In N2 + 3 H2 -> 2 NH3, 14 g of nitrogen reacts with excess hydrogen. If 10 g of ammonia is collected, what is the percentage yield? Options show percentage values.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "14 g N2 is 14 / 28 = 0.5 mol N2, giving a theoretical yield of 1.0 mol NH3 = 17 g. Actual yield of 10 g gives percentage yield (10 / 17) * 100% = 58.8%."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "percentage-yield"
+  ],
+  "translations": {}
+}

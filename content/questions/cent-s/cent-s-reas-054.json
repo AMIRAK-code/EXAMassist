@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-054",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A clock's minute hand and hour hand overlap at 12:00. Approximately how many minutes later do the two hands overlap again for the first time?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$60.0$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$65.5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$70.5$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$72.0$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$75.0$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The minute hand moves at a rate of $360^{\\circ}$ per $60$ minutes, which is $6^{\\circ}$ per minute. The hour hand moves at a rate of $360^{\\circ}$ per $720$ minutes, which is $0.5^{\\circ}$ per minute. The relative speed of the minute hand with respect to the hour hand is $6^{\\circ} - 0.5^{\\circ} = 5.5^{\\circ}$ per minute. To complete one full relative circle of $360^{\\circ}$, the time required is $\\frac{360^{\\circ}}{5.5^{\\circ}/\\text{min}} = \\frac{360}{11/2} = \\frac{720}{11} \\approx 65.45$ minutes, which rounds to $65.5$ minutes.",
+  "distractorRationale": {
+    "a": "Assumes incorrectly that the hands overlap every exact hour.",
+    "c": "Arises from an overestimate of relative angular velocity.",
+    "d": "Obtained by using an incorrect fraction in relative speed calculation.",
+    "e": "Overestimates the overlap interval duration significantly."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A clock's minute and hour hands overlap at 12:00. Approximately how many minutes later do they overlap again? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "First overlap after 12:00 occurs at 720/11 minutes past 12, which is approximately 65.5 minutes."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "clock-overlap"
+  ],
+  "translations": {}
+}

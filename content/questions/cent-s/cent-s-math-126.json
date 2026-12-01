@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-126",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A system consists of two independent components, $X$ and $Y$. The probability that component $X$ functions properly is $0.9$, and the probability that component $Y$ functions properly is $0.8$. What is the probability that at least one of the two components functions properly?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0.18$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$0.72$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$0.85$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$0.90$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$0.98$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Using the complement rule: $1 - P(\\text{both fail}) = 1 - (0.1 \\times 0.2) = 1 - 0.02 = 0.98$.",
+  "distractorRationale": {
+    "b": "Calculates $0.9 \\times 0.8 = 0.72$, the probability that both function simultaneously.",
+    "d": "Assumes the probability equals the higher component reliability.",
+    "c": "Averages the two probabilities.",
+    "a": "Calculates $0.1 \\times 1.8 = 0.18$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Component X functions with probability 0.9 and component Y with 0.8 independently. Find the probability that at least one functions. The choices are 0.72, 0.98, 0.90, 0.85, and 0.18.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "1 - P(neither) = 1 - (0.1 * 0.2) = 1 - 0.02 = 0.98"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

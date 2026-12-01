@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-077",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $f(x) = 3^x$ and $g(x) = \\log_3(x)$, what is the value of $(f \\circ g)(9)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$3$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$9$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$27$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$81$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "By definition, $(f \\circ g)(9) = f(g(9))$. First, evaluate $g(9) = \\log_3(9) = 2$ because $3^2 = 9$. Then, substitute this result into $f$: $f(2) = 3^2 = 9$. (Alternatively, since $f$ and $g$ are inverse functions, $(f \\circ g)(x) = x$ for all $x > 0$).",
+  "distractorRationale": {
+    "b": "This corresponds to evaluating only the inner logarithmic term $\\log_3(9)$.",
+    "d": "This results from multiplying the argument by the base incorrectly.",
+    "e": "This squares 9 instead of evaluating the inverse function composition.",
+    "a": "This assumes an identity or zero-exponent property incorrectly."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "If f of x equals 3 to the power x and g of x equals log base 3 of x, what is the value of f circled g of 9? The choices are integers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "(f o g)(9) = f(g(9)) = f(log_3(9)) = f(2) = 3^2 = 9, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "composition"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-015",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A particle moves in a uniform circular motion around a circle of radius $R = 2\\,\\mathrm{m}$ with a constant speed of $v = 6\\,\\mathrm{m\\,s^{-1}}$. What is the magnitude of its centripetal acceleration?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$18\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$6\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$72\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$36\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$9\\,\\mathrm{m\\,s^{-2}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Centripetal acceleration is given by $a_c = \\frac{v^2}{R}$. Substituting $v = 6\\,\\mathrm{m\\,s^{-1}}$ and $R = 2\\,\\mathrm{m}$: $a_c = \\frac{6^2}{2} = \\frac{36}{2} = 18\\,\\mathrm{m\\,s^{-2}}$.",
+  "distractorRationale": {
+    "b": "This results from taking $\\frac{v}{R}$ ($6 / 2 = 3$) multiplied incorrectly, or $\\sqrt{36}$.",
+    "e": "This results from dividing $v^2$ by 4 instead of 2.",
+    "d": "This is $v^2$ ($36$), forgetting to divide by the radius $R$.",
+    "c": "This is $2v^2/R$, double the correct centripetal acceleration."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A particle moves in a uniform circular motion around a circle of radius R = 2 m with a constant speed of v = 6 m s^-1. What is the magnitude of its centripetal acceleration? 6 m s^-2. 9 m s^-2. 18 m s^-2. 36 m s^-2. 72 m s^-2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Centripetal acceleration is v^2 / r = 36 / 2 = 18 m/s^2."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "circular-motion"
+  ],
+  "translations": {}
+}

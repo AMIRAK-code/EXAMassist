@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-097",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which urban zone recorded the highest total bike-share trips (weekday and weekend combined)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Central"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "East"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "South"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "North"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "West"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Sum weekday and weekend trips for each zone: Central is $45 + 30 = 75$; North is $25 + 35 = 60$; East is $30 + 25 = 55$; South is $20 + 15 = 35$; West is $40 + 40 = 80$. West has the highest combined total of 80 thousand trips.",
+  "distractorRationale": {
+    "a": "Central has a total of 75 thousand trips, which is below West.",
+    "d": "North has a total of 60 thousand trips.",
+    "b": "East has a total of 55 thousand trips.",
+    "c": "South has a total of 35 thousand trips, the lowest among all zones."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-015",
+    "version": 1
+  },
+  "accessibilityText": "A question about total bike-share trips by zone. It asks which zone recorded the highest combined weekday and weekend trips. The choices are Central, North, East, South, and West in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Combined trips (in thousands) per zone: Central=45+30=75, North=25+35=60, East=30+25=55, South=20+15=35, West=40+40=80. West is highest with 80 thousand, option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-111",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A jacket is subjected to a successive price reduction: first, its original price is discounted by 20%, and then during a clearance sale, the discounted price is reduced by an additional 15%. What is the total effective percentage discount from the original price?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "30%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "32%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "35%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "38%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "40%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Let the original price be 100. After a 20% discount, the price becomes $100 \\times (1 - 0.20) = 80$. Following an additional 15% discount on 80, the final price is $80 \\times (1 - 0.15) = 80 \\times 0.85 = 68$. The total effective discount from 100 is $100 - 68 = 32$, which represents a 32% reduction.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 32%.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 32%.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 32%.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for 32%."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A word problem asking for the total effective percentage discount of a jacket subject to successive discounts of 20% and 15%, with five percentage values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Successive discounts of 20% then 15% yield remaining price factor 0.80 * 0.85 = 0.68. Total effective discount = 1 - 0.68 = 0.32 = 32%, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

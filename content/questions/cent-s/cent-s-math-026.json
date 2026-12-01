@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-026",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the sum of the coordinates of the vertex of the parabola given by $y = -2x^2 + 8x - 5$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$7$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$9$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$11$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "For a parabola $y = ax^2 + bx + c$, the x-coordinate of the vertex is given by $x_v = -\\frac{b}{2a}$. Here $a = -2$, $b = 8$, and $c = -5$. Thus $x_v = -\\frac{8}{2(-2)} = \\frac{-8}{-4} = 2$. To find the y-coordinate $y_v$, substitute $x = 2$ into the equation: $y_v = -2(2)^2 + 8(2) - 5 = -2(4) + 16 - 5 = -8 + 16 - 5 = 3$. The vertex is $(2, 3)$. The sum of the coordinates is $2 + 3 = 5$.",
+  "distractorRationale": {
+    "a": "Equals only the y-coordinate of the vertex without adding the x-coordinate.",
+    "c": "Results from arithmetic errors in vertex coordinate addition.",
+    "d": "Results from computational mistakes in quadratic evaluation.",
+    "e": "Results from incorrect vertex formula application."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question finding the sum of vertex coordinates for a parabola, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For y = -2x^2 + 8x - 5, the vertex x-coordinate is x_v = -8/(2*-2) = 2 and y-coordinate is y_v = -2(4) + 8(2) - 5 = 3; their sum is 2 + 3 = 5, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

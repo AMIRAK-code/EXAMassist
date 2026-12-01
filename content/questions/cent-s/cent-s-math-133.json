@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-133",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Given the ordered dataset of $8$ integers: $4, 8, 12, 16, 20, 24, 28, 32$. What is the interquartile range $(\\text{IQR} = Q_3 - Q_1)$ of this dataset?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$12$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$16$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$18$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$20$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$24$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Lower quartile $Q_1 = 10$ and upper quartile $Q_3 = 26$. The interquartile range is $26 - 10 = 16$.",
+  "distractorRationale": {
+    "a": "Calculates $12$ through incorrect median positioning.",
+    "c": "Calculates $18$ by miscalculating boundaries.",
+    "d": "Calculates $20$ due to range confusion.",
+    "e": "Calculates $24$ taking only partial differences."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Find the interquartile range for the ordered dataset: 4, 8, 12, 16, 20, 24, 28, 32. The choices are 12, 16, 18, 20, and 24.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Lower half is 4, 8, 12, 16 with median Q1=10; upper half is 20, 24, 28, 32 with median Q3=26; IQR = 26 - 10 = 16."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-062",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-compounds-solutions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An aqueous solution of glucose $(\\mathrm{C_6H_{12}O_6})$ has a concentration of $0.50\\text{ mol/kg}$. Given that the molal freezing-point depression constant of water is $K_f = 1.86\\,^\\circ\\mathrm{C}\\cdot\\mathrm{kg/mol}$, what is the expected freezing point of this solution $(\\text{in }^\\circ\\mathrm{C})$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$-1.86\\,^\\circ\\mathrm{C}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$-0.93\\,^\\circ\\mathrm{C}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$-0.47\\,^\\circ\\mathrm{C}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$0.00\\,^\\circ\\mathrm{C}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$-3.72\\,^\\circ\\mathrm{C}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Freezing-point depression is given by the formula $\\Delta T_f = i \\cdot K_f \\cdot m$. Glucose is a nonelectrolyte, so its van 't Hoff factor $i = 1$. The molality $m = 0.50\\text{ mol/kg}$ and $K_f = 1.86\\,^\\circ\\mathrm{C}\\cdot\\mathrm{kg/mol}$. Thus, $\\Delta T_f = 1 \\times 1.86 \\times 0.50 = 0.93\\,^\\circ\\mathrm{C}$. Since freezing point is depressed below pure water $(0.00\\,^\\circ\\mathrm{C})$, the freezing point is $0.00 - 0.93 = -0.93\\,^\\circ\\mathrm{C}$.",
+  "distractorRationale": {
+    "d": "Represents the freezing point of pure water, neglecting the effect of solute particles on colligative properties.",
+    "a": "Results from multiplying by a molality of $1.0\\text{ mol/kg}$ instead of $0.50\\text{ mol/kg}$.",
+    "c": "Results from halving the correct depression value due to an arithmetic error in multiplication.",
+    "e": "Results from doubling the correct depression value, equivalent to assuming a van 't Hoff factor of 2."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "An aqueous solution of glucose has a concentration of 0.50 mol/kg. Given that the molal freezing-point depression constant of water is 1.86 degrees Celsius kg/mol, what is the expected freezing point of this solution in degrees Celsius? Five choices are listed in the order shown: -0.93 degrees Celsius, 0.00 degrees Celsius, -1.86 degrees Celsius, -0.47 degrees Celsius, and -3.72 degrees Celsius.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Delta Tf = Kf * m = 1.86 * 0.50 = 0.93 degrees C. Freezing point = -0.93 degrees C. Option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "solutions",
+    "colligative-properties"
+  ],
+  "translations": {}
+}

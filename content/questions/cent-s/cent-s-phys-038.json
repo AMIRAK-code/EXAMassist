@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-038",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-fluids-thermo",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An ideal monatomic gas expands isobarically at a constant pressure of $2.0 \\times 10^5\\,\\text{Pa}$, increasing its volume from $0.01\\,\\text{m}^3$ to $0.04\\,\\text{m}^3$. How much work is done by the gas during this expansion?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1.5 \\times 10^4\\,\\text{J}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$6.0 \\times 10^3\\,\\text{J}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$1.2 \\times 10^4\\,\\text{J}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$8.0 \\times 10^3\\,\\text{J}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2.0 \\times 10^3\\,\\text{J}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The work done by a gas at constant pressure is given by $W = p\\Delta V = p(V_f - V_i)$. Substituting the given values: $W = 2.0 \\times 10^5\\,\\text{Pa} \\times (0.04\\,\\text{m}^3 - 0.01\\,\\text{m}^3) = 2.0 \\times 10^5 \\times 0.03 = 6.0 \\times 10^3\\,\\text{J}$.",
+  "distractorRationale": {
+    "e": "Results from using only the initial volume or an incorrect volume difference of $0.01\\,\\text{m}^3$.",
+    "d": "Uses an incorrect volume difference of $0.04 - 0.00 = 0.04$, yielding $8.0 \\times 10^3\\,\\text{J}$.",
+    "c": "Multiplies pressure by the final volume ($0.04$) without subtracting the initial volume.",
+    "a": "Results from an arithmetic miscalculation of the volume delta."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "An ideal monatomic gas expands isobarically at 2.0 times 10 to the fifth Pascals from 0.01 cubic meters to 0.04 cubic meters. Five options give work values in Joules.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For an isobaric expansion, work done by the gas is W = P * delta_V = 2.0e5 Pa * (0.04 - 0.01) m^3 = 2.0e5 * 0.03 = 6.0e3 J, matching option b uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "thermodynamics",
+    "isobaric-work"
+  ],
+  "translations": {}
+}

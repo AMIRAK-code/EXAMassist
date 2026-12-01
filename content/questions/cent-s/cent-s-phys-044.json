@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-044",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "According to Coulomb's law, if the distance between two stationary point charges is halved, by what factor does the electrostatic force between them change?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Decreased by a factor of $4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Doubled"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Unchanged"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Halved"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Increased by a factor of $4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Coulomb's law states that $F = k \\frac{q_1 q_2}{r^2}$, meaning the force is inversely proportional to the square of the distance ($F \\propto \\frac{1}{r^2}$). If the distance $r$ is halved ($r \\to \\frac{1}{2}r$), the force scales by $\\frac{1}{(1/2)^2} = \\frac{1}{1/4} = 4$. Thus, the force increases by a factor of $4$.",
+  "distractorRationale": {
+    "a": "Assumes force is directly proportional to distance squared or decreases when distance decreases.",
+    "d": "Assumes a linear inverse relationship rather than inverse-square.",
+    "c": "Assumes electrostatic force is independent of distance.",
+    "b": "Assumes a linear inverse proportionality ($1/r$) rather than inverse-square ($1/r^2$)."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "According to Coulomb's law, when distance between point charges is halved, five options describe the change in electrostatic force.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By Coulomb's law, F is proportional to 1 / r^2; halving r multiplies F by 1 / (1/2)^2 = 4, increasing the force by a factor of 4, matching option e uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "coulombs-law"
+  ],
+  "translations": {}
+}

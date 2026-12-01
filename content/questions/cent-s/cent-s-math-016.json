@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-016",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Let $x_1$ and $x_2$ be the distinct roots of the quadratic equation $2x^2 - 6x + 3 = 0$. What is the value of $\\frac{1}{x_1} + \\frac{1}{x_2}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$2.5$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$3$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "By Vieta's formulas for the quadratic equation $ax^2 + bx + c = 0$, the sum of the roots is $x_1 + x_2 = -\\frac{b}{a} = \\frac{6}{2} = 3$, and the product of the roots is $x_1 x_2 = \\frac{c}{a} = \\frac{3}{2}$. Express the desired sum of reciprocals: $\\frac{1}{x_1} + \\frac{1}{x_2} = \\frac{x_1 + x_2}{x_1 x_2} = \\frac{3}{\\frac{3}{2}} = 3 \\times \\frac{2}{3} = 2$.",
+  "distractorRationale": {
+    "a": "Results from arithmetic errors in fraction division.",
+    "c": "Results from incorrect application of Vieta's relations.",
+    "d": "Results from confusing sum and product formulas.",
+    "e": "Results from doubling the correct value due to algebraic missteps."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question applying Vieta's formulas to find the sum of reciprocals of quadratic roots, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Using Vieta formulas, (x1+x2)/(x1*x2) = (3)/(1.5) = 2."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

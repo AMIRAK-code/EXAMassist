@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-098",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the total number of average weekday trips across all five urban zones combined?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "140 thousand"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "155 thousand"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "165 thousand"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "145 thousand"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "160 thousand"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Sum the weekday trips across all five zones: Central (45) + North (25) + East (30) + South (20) + West (40) = $45 + 25 = 70$; $70 + 30 = 100$; $100 + 20 = 120$; $120 + 40 = 160$ thousand trips.",
+  "distractorRationale": {
+    "d": "145 underestimates the total weekday trips by 15 thousand.",
+    "c": "165 overstates the total weekday trips.",
+    "a": "140 is too low and misses multiple zone contributions.",
+    "b": "155 corresponds to a previous draft value before West weekday adjustments."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-015",
+    "version": 1
+  },
+  "accessibilityText": "A question about total weekday bike-share trips. It asks for the sum of weekday trips across all five zones. The choices are 160 thousand, 145 thousand, 165 thousand, 140 thousand, and 155 thousand in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Sum weekday trips across all five zones: 45 + 25 + 30 + 20 + 40 = 160 thousand trips, uniquely matching option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

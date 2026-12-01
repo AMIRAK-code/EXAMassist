@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-021",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the conditional statement: 'If the monetary policy rate is lowered, then inflation accelerates.' Which of the following is logically equivalent to this statement?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "If the monetary policy rate is not lowered, then inflation does not accelerate."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Inflation accelerates only if the monetary policy rate is not lowered."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The monetary policy rate is lowered if and only if inflation accelerates."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Either the monetary policy rate is not lowered or inflation accelerates."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "If inflation accelerates, then the monetary policy rate is lowered."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "In propositional logic, a conditional statement 'If P, then Q' is logically equivalent to the disjunction 'Not P or Q'. Translating the premise yields either the rate is not lowered or inflation accelerates.",
+  "distractorRationale": {
+    "e": "This represents the converse ('If Q, then P'), which is not logically equivalent.",
+    "a": "This represents the inverse, which is also not equivalent to the conditional.",
+    "c": "This converts the conditional into a biconditional equivalence.",
+    "b": "This distorts both terms and directional necessity."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A conditional statement asserts that if the monetary policy rate is lowered, inflation accelerates. The question asks for a logically equivalent statement, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Let L = monetary policy rate is lowered, A = inflation accelerates. The conditional L -> A is logically equivalent to its material implication disjunction (not L) or A, matching option D."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

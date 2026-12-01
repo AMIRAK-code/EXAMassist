@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-055",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Based on the table of university faculty applications and enrolments, what is the admission rate (percentage of applications admitted) for the Engineering faculty?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "66.7\\%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "50.0\\%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "40.0\\%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "25.0\\%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "33.3\\%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "To find the Engineering admission rate, divide the number of admitted students by the total applications received for Engineering: $800 \\div 2400 = \\frac{1}{3} \\approx 33.3\\%$.",
+  "distractorRationale": {
+    "d": "Obtained by dividing enrolled students by total applications ($400 \\div 2400$), which represents the final enrolment rate rather than the admission rate.",
+    "c": "Overestimates the proportion by using an incorrect numerator or miscalculating the ratio.",
+    "b": "Represents a 50\\% ratio, which would correspond to 1200 admitted students out of 2400 applications.",
+    "a": "Inverts the admission fraction to $2400 \\div 800$ or calculates the inverse percentage."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-001",
+    "version": 1
+  },
+  "accessibilityText": "Question stem about Engineering admission rate from the faculty table, with five percentage choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Engineering admission rate is admitted 800 divided by applications 2400, equaling 33.3 percent."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "percentages"
+  ],
+  "translations": {}
+}

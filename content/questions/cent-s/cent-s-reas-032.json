@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-032",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a club of $80$ members, every member plays at least one of three sports: Tennis ($T$), Badminton ($B$), and Squash ($S$). Exactly $12$ members play all three sports. There are $50$ members who play Tennis, $40$ who play Badminton, and $35$ who play Squash. How many members play exactly two of these three sports?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$15$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$18$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$21$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$25$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$28$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Let $n_1$ be members playing exactly one sport, $n_2$ exactly two sports, and $n_3$ all three sports ($n_3 = 12$). Total members = $n_1 + n_2 + n_3 = 80$, so $n_1 + n_2 = 80 - 12 = 68$. The sum of individual set cardinalities is $|T| + |B| + |S| = n_1 + 2n_2 + 3n_3$. Substituting: $50 + 40 + 35 = (n_1 + n_2) + n_2 + 3(12)$, which simplifies to $125 = 68 + n_2 + 36$. Thus, $125 = 104 + n_2$, yielding $n_2 = 21$.",
+  "distractorRationale": {
+    "a": "Arises from a calculation error when subtracting the triple intersection contribution.",
+    "b": "Result of an incorrect algebraic expansion of set cardinalities.",
+    "d": "Minor arithmetic deviation from the correct balance equation.",
+    "e": "Results from adding the triple intersection instead of accounting for its frequency weight."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "In a club of 80 members, every member plays at least one of Tennis, Badminton, and Squash. 12 play all three. 50 play Tennis, 40 play Badminton, and 35 play Squash. How many members play exactly two of these three sports? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Every member plays at least one sport, so |T u B u S| = 80. Using |T u B u S| = |T| + |B| + |S| - (exactly two) - 2*(all three): 80 = 50 + 40 + 35 - x - 2(12) = 101 - x, giving x = 21 members playing exactly two sports, matching option C."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "set-overlap"
+  ],
+  "translations": {}
+}

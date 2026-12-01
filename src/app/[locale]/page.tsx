@@ -60,6 +60,7 @@ const DIRECTORY_SPECIAL: Record<string, string> = {
   'bocconi-online-test': 'bocconi',
   imat: 'imat',
   'cisia-tolc': 'tolc',
+  'cisia-cent-s': 'cents',
 };
 
 const FORMAT_COLUMNS = ['practice', 'diagnostic', 'timed', 'simulation'] as const;

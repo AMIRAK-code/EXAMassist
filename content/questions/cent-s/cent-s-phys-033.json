@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-033",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-fluids-thermo",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A hydraulic press has a small piston of cross-sectional area $A_1 = 5.0\\,\\mathrm{cm^2}$ and a large piston of cross-sectional area $A_2 = 250\\,\\mathrm{cm^2}$. If a downward force $F_1 = 40\\,\\mathrm{N}$ is applied to the small piston, what is the upward force $F_2$ exerted by the large piston?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2500\\,\\mathrm{N}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1000\\,\\mathrm{N}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$500\\,\\mathrm{N}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$2000\\,\\mathrm{N}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1500\\,\\mathrm{N}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "According to Pascal's principle, pressure applied to an enclosed fluid is transmitted undiminished to every part of the fluid, meaning the pressure at both pistons is equal: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$. Solving for the output force: $F_2 = F_1 \\left(\\frac{A_2}{A_1}\\right)$. Substituting the given values: $F_1 = 40\\,\\mathrm{N}$, $A_1 = 5.0\\,\\mathrm{cm^2}$, and $A_2 = 250\\,\\mathrm{cm^2}$, we get $F_2 = 40 \\times \\left(\\frac{250}{5.0}\\right) = 40 \\times 50 = 2000\\,\\mathrm{N}$.",
+  "distractorRationale": {
+    "c": "Dividing the area ratio incorrectly or using an incorrect multiplication factor of 12.5.",
+    "b": "Multiplying force by an area ratio of 25 instead of 50.",
+    "e": "Making arithmetic errors in multiplying the force by the area ratio.",
+    "a": "Multiplying by an area ratio of 62.5 or miscalculating the piston area proportions."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A hydraulic press has piston areas 5.0 cm^2 and 250 cm^2. A 40 N force is applied. The choices in the order shown are 500 N, 1000 N, 1500 N, 2000 N, and 2500 N.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By Pascal's principle, F2 / A2 = F1 / A1, so F2 = F1 * (A2 / A1) = 40 N * (250 cm^2 / 5.0 cm^2) = 40 * 50 = 2000 N, matching option d uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-fluids-thermo"
+  ],
+  "translations": {}
+}

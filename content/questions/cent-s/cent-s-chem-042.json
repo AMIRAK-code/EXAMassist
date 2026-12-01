@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-042",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the total number of valence electrons present in $0.2\\text{ moles}$ of sulfate ions, $\\text{SO}_4^{2-}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1.20 \\times 10^{24}$ electrons"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$3.85 \\times 10^{24}$ electrons"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$6.02 \\times 10^{24}$ electrons"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$3.01 \\times 10^{23}$ electrons"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$6.02 \\times 10^{23}$ electrons"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Sulfur provides $6$ valence electrons, and each of the four oxygen atoms provides $6$ valence electrons ($4 \\times 6 = 24$). The $-2$ charge adds $2$ more valence electrons, giving a total of $6 + 24 + 2 = 32\\text{ valence electrons}$ per $\\text{SO}_4^{2-}$ ion. In $0.2\\text{ moles}$ of ions, the number of moles of electrons is $0.2 \\times 32 = 6.4\\text{ moles}$. Multiplying by Avogadro's number ($6.022 \\times 10^{23}$) gives $6.4 \\times 6.022 \\times 10^{23} \\approx 3.85 \\times 10^{24}\\text{ electrons}$.",
+  "distractorRationale": {
+    "d": "This underestimates the electron count by failing to scale properly by the number of ions and valence electrons.",
+    "e": "This equals exactly one mole of electrons multiplied by $1.0$, ignoring the $0.2\\text{ mole}$ quantity.",
+    "a": "This results from calculating valence electrons without accounting for the ionic charge or proper stoichiometry.",
+    "c": "This is ten times too large, resulting from an error in decimal placement during multiplication by Avogadro's number."
+  },
+  "estimatedSeconds": 100,
+  "stimulusRef": null,
+  "accessibilityText": "What is the total number of valence electrons present in 0.2 moles of sulfate ions, SO42-? Options show electron counts.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "One SO4(2-) ion has 6 + 4(6) + 2 = 32 valence electrons. 0.2 moles contain 0.2 * 32 = 6.4 moles of valence electrons, or 6.4 * 6.022e23 = 3.85e24 electrons."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "valence-electrons"
+  ],
+  "translations": {}
+}

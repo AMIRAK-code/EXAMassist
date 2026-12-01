@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-032",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the mass percentage of sulfur in aluminum sulfate, $\\text{Al}_2(\\text{SO}_4)_3$? (Atomic masses: $\\text{Al} = 27$, $\\text{S} = 32$, $\\text{O} = 16$)",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$9.4\\%$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$56.1\\%$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$32.0\\%$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$28.1\\%$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$18.8\\%$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The molar mass of $\\text{Al}_2(\\text{SO}_4)_3$ is calculated as $(2 \\times 27) + 3 \\times [32 + (4 \\times 16)] = 54 + 3 \\times (32 + 64) = 54 + 3 \\times 96 = 54 + 288 = 342\\text{ g/mol}$. There are $3\\text{ sulfur atoms}$ per formula unit, giving a total sulfur mass of $3 \\times 32 = 96\\text{ g/mol}$. The mass percentage is $(96 / 342) \\times 100\\% \\approx 28.07\\%$, which rounds to $28.1\\%$.",
+  "distractorRationale": {
+    "a": "This results from dividing only a single sulfur atom mass by the molar mass, ignoring the subscript $3$ outside the sulfate parentheses.",
+    "e": "This is half the correct percentage, resulting from an arithmetic error in summing the total sulfur mass.",
+    "c": "This incorrectly assumes sulfur contributes a flat $32\\%$ based solely on its atomic mass number relative to $100$.",
+    "b": "This represents the mass percentage of oxygen ($288 / 342$) rather than sulfur in the compound."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the mass percentage of sulfur in aluminum sulfate, Al2(SO4)3? Options show various percentage values.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Molar mass of Al2(SO4)3 = 2(27) + 3(32 + 64) = 54 + 288 = 342 g/mol. Sulfur mass = 3 * 32 = 96 g/mol. Mass percentage = (96 / 342) * 100% = 28.07%, or 28.1%."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "mass-percentage"
+  ],
+  "translations": {}
+}

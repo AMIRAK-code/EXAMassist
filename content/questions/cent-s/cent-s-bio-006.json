@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-006",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-molecules",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "How can a biochemist experimentally distinguish between a competitive enzyme inhibitor and a non-competitive enzyme inhibitor in vitro?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Increasing the substrate concentration overcomes non-competitive inhibition but has no effect on competitive inhibition."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Competitive inhibitors bind permanently to allosteric sites, whereas non-competitive inhibitors bind reversibly to the active site."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Non-competitive inhibitors alter the primary amino acid sequence of the enzyme, whereas competitive inhibitors do not."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Increasing the substrate concentration overcomes competitive inhibition but fails to overcome non-competitive inhibition."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Competitive inhibitors alter the maximum velocity ($V_{\\max}$) of the reaction, whereas non-competitive inhibitors leave $V_{\\max}$ unchanged."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Competitive inhibitors bind reversibly to the active site, competing directly with the substrate; adding excess substrate outcompetes the inhibitor, restoring maximum velocity ($V_{\\max}$). Non-competitive inhibitors bind to an allosteric site, altering enzyme conformation such that maximum velocity is reduced regardless of substrate concentration.",
+  "distractorRationale": {
+    "a": "This statement reverses the operational characteristics of competitive and non-competitive inhibition regarding substrate overload.",
+    "b": "Competitive inhibitors bind reversibly to the active site, whereas non-competitive inhibitors bind to allosteric sites.",
+    "c": "Neither inhibitor type alters the primary amino acid sequence; both act via non-covalent or reversible covalent binding.",
+    "e": "Competitive inhibition changes the apparent $K_m$ without changing $V_{\\max}$, whereas non-competitive inhibition reduces $V_{\\max}$."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A question on distinguishing competitive and non-competitive enzyme inhibitors, with five choices comparing the effects of increasing substrate concentration, binding sites, and kinetic parameters.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Competitive inhibitors bind reversibly to the active site and compete with substrate, so increasing substrate concentration outcompetes the inhibitor and restores Vmax (increasing apparent Km). Non-competitive inhibitors bind an allosteric site regardless of substrate occupancy, lowering Vmax in a way excess substrate cannot overcome."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "cents-bio-molecules"
+  ],
+  "translations": {}
+}

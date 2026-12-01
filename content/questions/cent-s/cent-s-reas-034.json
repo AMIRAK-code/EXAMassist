@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-034",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the argument: 'All successful entrepreneurs are risk-takers. Julia is a successful entrepreneur. Therefore, Julia is a risk-taker.' Which of the following arguments exhibits the exact same logical form?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "If it rains, the ground gets wet. It is raining. Therefore, the ground is wet."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "All mammals are warm-blooded. Whales are mammals. Therefore, whales are warm-blooded."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "No prime numbers are even except two. Eight is an even number. Therefore, eight is not prime."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "All metals conduct electricity. Wood does not conduct electricity. Therefore, wood is not a metal."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Some artists are painters. Leonardo is an artist. Therefore, Leonardo is a painter."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The given argument is a classic Barbara syllogism in categorical logic: All $M$ are $P$; $S$ is $M$; therefore, $S$ is $P$. the statement \"that option\" matches this exact form: All mammals ($M$) are warm-blooded ($P$); Whales ($S$) are mammals ($M$); therefore, whales ($S$) are warm-blooded ($P$).",
+  "distractorRationale": {
+    "e": "Uses a particular affirmative premise ('Some artists are painters') rather than a universal affirmative.",
+    "d": "Involves negative premises and conditional property exclusion rather than direct subclass inclusion.",
+    "a": "Represents propositional logic (modus ponens) rather than categorical syllogism form.",
+    "c": "Uses a universal negative premise with an exception clause rather than simple universal affirmative inclusion."
+  },
+  "estimatedSeconds": 85,
+  "stimulusRef": null,
+  "accessibilityText": "Consider the argument: All successful entrepreneurs are risk-takers. Julia is a successful entrepreneur. Therefore, Julia is a risk-taker. Which option exhibits the same logical form? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The stem has the form: All A are B; X is an A; therefore X is B (universal categorical instantiation). Option B ('All mammals are warm-blooded; Whales are mammals; Therefore whales are warm-blooded') matches this exact form, whereas A is propositional, C has an exception, D is modus tollens, and E uses 'Some'."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "syllogisms"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-050",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A straight, rigid wire of length $0.50\\,\\text{m}$ carries a current of $4.0\\,\\text{A}$ and is placed perpendicular to a uniform magnetic field of magnitude $0.20\\,\\text{T}$. What is the magnitude of the magnetic force acting on the wire?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0.80\\,\\text{N}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$0.10\\,\\text{N}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$0.40\\,\\text{N}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$1.00\\,\\text{N}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$0.20\\,\\text{N}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The magnetic force on a current-carrying wire in a uniform magnetic field is given by $F = I L B \\sin\\theta$. Since the wire is perpendicular to the field ($\\theta = 90^\\circ$, $\\sin 90^\\circ = 1$), $F = 4.0\\,\\text{A} \\times 0.50\\,\\text{m} \\times 0.20\\,\\text{T} = 2.0 \\times 0.20 = 0.40\\,\\text{N}$.",
+  "distractorRationale": {
+    "b": "Results from an arithmetic error or dividing by 4 instead of multiplying.",
+    "e": "Results from multiplying only $0.50 \\times 0.40$ or omitting a factor.",
+    "a": "Doubles the correct product due to calculation misinterpretation.",
+    "d": "Results from $5 \\times 0.20 = 1.0$ or similar arithmetic mistake."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A 0.50-meter wire carries 4.0 amperes perpendicular to a 0.20 Tesla magnetic field. Five options give the magnetic force in Newtons.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Magnetic force on a perpendicular current-carrying wire is F = I * L * B = 4.0 A * 0.50 m * 0.20 T = 0.40 N, matching option c uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "magnetic-force-wire"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-017",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "For what range of values of the real parameter $k$ does the quadratic equation $x^2 - 4x + k = 0$ have two distinct real roots?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$k \\leq 4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$k < 2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$k < 4$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$k > 2$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$k > 4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "A quadratic equation $ax^2 + bx + c = 0$ has two distinct real roots if and only if its discriminant $\\Delta > 0$. Here, $a = 1$, $b = -4$, and $c = k$. The discriminant is $\\Delta = b^2 - 4ac = (-4)^2 - 4(1)(k) = 16 - 4k$. Setting $\\Delta > 0$ gives $16 - 4k > 0 \\implies 4k < 16 \\implies k < 4$.",
+  "distractorRationale": {
+    "b": "Results from arithmetic errors in discriminant inequality solution.",
+    "e": "Reverses the inequality condition, representing no real roots.",
+    "a": "Includes equality, which corresponds to exactly one repeated real root rather than two distinct roots.",
+    "d": "Results from incorrect sign handling during inequality rearrangement."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question finding the parameter range for a quadratic equation to have distinct real roots, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For two distinct real roots, the discriminant must be strictly positive: 16 - 4k > 0, which yields k < 4."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

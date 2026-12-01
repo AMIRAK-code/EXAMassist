@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-046",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A copper wire has a resistance $R$. If its length is doubled and its cross-sectional area is also doubled, what is the resistance of the new wire?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4R$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$R$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{1}{2}R$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$2R$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{1}{4}R$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Electrical resistance is given by $R = \\rho \\frac{L}{A}$, where $\\rho$ is resistivity, $L$ is length, and $A$ is cross-sectional area. If both length and area are doubled ($L \\to 2L$ and $A \\to 2A$), the new resistance is $R' = \\rho \\frac{2L}{2A} = \\rho \\frac{L}{A} = R$. Thus, the resistance remains unchanged.",
+  "distractorRationale": {
+    "e": "Assumes area quadruples or length quarters incorrectly.",
+    "c": "Assumes only area changes or inverses length and area effects.",
+    "d": "Assumes only length affects resistance, ignoring area doubling.",
+    "a": "Assumes length and area multiply effects rather than cancel out."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A copper wire has resistance R. Both its length and cross-sectional area are doubled. Five options give the new resistance.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Resistance is R = rho * L / A; doubling both L and A yields R_new = rho * (2L) / (2A) = R, matching option b uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "resistance"
+  ],
+  "translations": {}
+}

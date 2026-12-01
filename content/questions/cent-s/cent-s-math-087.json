@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-087",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the solution set for the logarithmic equation $\\log_2(x-1) + \\log_2(x+2) = 2$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x = -3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x = 2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x = 1$ or $x = 2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x = -3$ or $x = 2$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x = 3$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Using logarithm product laws, $\\log_2((x-1)(x+2)) = 2$. Converting to exponential form yields $(x-1)(x+2) = 2^2 = 4$. Expanding gives $x^2 + x - 2 = 4$, which simplifies to $x^2 + x - 6 = 0$. Factoring yields $(x-2)(x+3) = 0$, giving potential solutions $x = 2$ and $x = -3$. Checking domain constraints ($x-1 > 0$ and $x+2 > 0$), $x = -3$ is extraneous because $\\log_2(-4)$ is undefined. Thus, only $x = 2$ is valid.",
+  "distractorRationale": {
+    "d": "Includes both algebraic roots without checking the logarithmic domain restriction that arguments must be strictly positive.",
+    "a": "Accepts the extraneous negative root while rejecting the valid positive root.",
+    "e": "Results from arithmetic or sign errors during expansion and quadratic solving.",
+    "c": "Includes $x = 1$, which makes the first logarithmic argument zero."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the solution set for the logarithmic equation log base 2 of x minus 1 plus log base 2 of x plus 2 equals 2? Options: x = 2, x = -3 or x = 2, x = -3, x = 3, x = 1 or x = 2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Domain requires x - 1 > 0 and x + 2 > 0, so x > 1. Combining logs gives (x - 1)(x + 2) = 2^2 = 4, or x^2 + x - 6 = (x + 3)(x - 2) = 0. Rejecting x = -3 leaves x = 2, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

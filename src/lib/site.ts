@@ -24,7 +24,7 @@ export const SITE = {
   alternateNames: ['Uni Examer', 'Examer', 'uniexamer.com'],
   tagline: 'University Test Prep: Bocconi, IMAT, TOLC & SAT',
   description:
-    'University admission test prep by UniExamer: free courses, worked sample questions and timed practice for the Bocconi test, IMAT, TOLC, SAT, GRE and GMAT.',
+    'University admission test prep by UniExamer: free courses, worked sample questions and timed practice for Bocconi, IMAT, CEnT-S, TOLC, SAT, GRE and GMAT.',
   locale: 'en',
   /**
    * Publisher identity shown on public content and in structured data. Not

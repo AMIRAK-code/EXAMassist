@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-063",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the simplified form of the trigonometric expression $\\frac{\\sin(2x)}{1 + \\cos(2x)}$ for all valid $x$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2\\tan x$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\tan(2x)$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{1}{\\tan(2x)}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\cot x$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\tan x$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Using double-angle identities, $\\sin(2x) = 2\\sin x \\cos x$ and $\\cos(2x) = 2\\cos^2 x - 1$, the denominator becomes $1 + (2\\cos^2 x - 1) = 2\\cos^2 x$. Substituting these into the expression gives $\\frac{2\\sin x \\cos x}{2\\cos^2 x} = \\frac{\\sin x}{\\cos x} = \\tan x$.",
+  "distractorRationale": {
+    "d": "This inverts the numerator and denominator, yielding cotangent instead of tangent.",
+    "b": "This assumes the double angle is preserved without applying the proper expansions.",
+    "a": "This retains the factor of 2 erroneously from the numerator or denominator expansion.",
+    "c": "This represents the reciprocal of the double-angle tangent rather than standard tangent."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the simplified form of sine of 2 x divided by 1 plus cosine of 2 x? The choices are trigonometric function names of x or 2 x.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Using sin(2x) = 2sin(x)cos(x) and 1 + cos(2x) = 2cos^2(x), the fraction simplifies to (2sin(x)cos(x))/(2cos^2(x)) = sin(x)/cos(x) = tan(x) for all valid x, uniquely matching option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "trigonometry"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-129",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A dataset of $n = 10$ numbers has a mean of $25$ and a standard deviation of $4$. If every number in the dataset is multiplied by $2$ and then increased by $5$, what are the new mean and standard deviation?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Mean $55$, Standard deviation $8$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Mean $50$, Standard deviation $8$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Mean $55$, Standard deviation $16$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Mean $60$, Standard deviation $13$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Mean $55$, Standard deviation $13$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Under a linear transformation $y_i = ax_i + b$, the mean becomes $2(25) + 5 = 55$ and standard deviation becomes $|a|s_x = 2(4) = 8$ (adding $5$ does not alter dispersion).",
+  "distractorRationale": {
+    "e": "Incorrectly adds the constant to the standard deviation.",
+    "b": "Fails to add the constant to the mean.",
+    "d": "Incorrectly scales the mean and adds to the standard deviation.",
+    "c": "Squares the standard deviation incorrectly."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A dataset has mean 25 and standard deviation 4. Every value is multiplied by 2 and increased by 5. Find the new mean and standard deviation. The choices are Mean 55, Standard deviation 8; Mean 55, Standard deviation 13; Mean 50, Standard deviation 8; Mean 60, Standard deviation 13; and Mean 55, Standard deviation 16.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "New mean is 25*2+5 = 55, and new standard deviation is 4*2 = 8."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

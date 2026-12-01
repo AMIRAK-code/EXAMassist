@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-048",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A circle has radius $r = 5$. A chord is drawn at a distance of $3\\text{ cm}$ from the center of the circle. What is the length of this chord?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10\\text{ cm}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$8\\text{ cm}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$16\\text{ cm}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4\\text{ cm}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$6\\text{ cm}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "By Pythagoras' theorem, half the chord length $x$ satisfies $3^2 + x^2 = 5^2 \\implies x = 4$. Since the perpendicular from the center bisects the chord, the total length is $2x = 8\\text{ cm}$.",
+  "distractorRationale": {
+    "e": "Mistakenly equates half the chord length to the final answer without doubling.",
+    "a": "Equals the diameter of the circle.",
+    "d": "Represents only half of the chord length.",
+    "c": "Doubles the diameter or miscalculates Pythagorean difference."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A circle has radius r = 5. A chord is drawn at a distance of 3 cm from the center of the circle. What is the length of this chord? The choices are in the order shown: 8 cm, 6 cm, 10 cm, 4 cm, and 16 cm.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the Pythagorean theorem with radius 5 cm and distance 3 cm, half the chord is sqrt(5^2 - 3^2) = 4 cm, making the full chord length 2 * 4 = 8 cm, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "circle-chord"
+  ],
+  "translations": {}
+}

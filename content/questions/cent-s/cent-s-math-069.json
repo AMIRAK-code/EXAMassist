@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-069",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the range of the quadratic function $f(x) = -2x^2 + 8x - 5$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$[3, +\\infty)$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$(-\\infty, 3]$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$[-5, +\\infty)$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$(-\\infty, -5]$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$(-\\infty, +\\infty)$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Since the leading coefficient is negative ($a = -2$), the parabola opens downward and has a maximum value at its vertex. The $x$-coordinate of the vertex is given by $x_v = -\\frac{b}{2a} = -\\frac{8}{2(-2)} = 2$. Evaluating the function at the vertex: $f(2) = -2(2)^2 + 8(2) - 5 = -2(4) + 16 - 5 = -8 + 16 - 5 = 3$. Therefore, the range is $(-\\infty, 3]$.",
+  "distractorRationale": {
+    "a": "This assumes the parabola opens upward and gives values greater than the vertex instead of less than or equal.",
+    "d": "This uses the constant term $-5$ as the vertex maximum instead of computing $f(x_v)$ properly.",
+    "c": "This combines the incorrect upward opening with the constant term $-5$.",
+    "e": "This assumes quadratic functions always have all real numbers as their range."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the range of the quadratic function f of x equals negative 2 x squared plus 8 x minus 5? The choices are intervals of real numbers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The quadratic f(x) = -2x^2 + 8x - 5 opens downward (a = -2 < 0) with vertex at x = -8/(2*(-2)) = 2. Its maximum value is f(2) = -8 + 16 - 5 = 3, so the range is (-inf, 3], uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "range"
+  ],
+  "translations": {}
+}

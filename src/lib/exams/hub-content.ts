@@ -3,6 +3,8 @@ import { cisiaIt } from './hub-content-it';
 import { bocconiMaster } from './hub-content-bocconi-master';
 import { imat } from './hub-content-imat';
 import { imatIt } from './hub-content-imat-it';
+import { centS } from './hub-content-cent-s';
+import { centSIt } from './hub-content-cent-s-it';
 import {
   POLITO_TEST_PAGE,
   POLITO_CALLS_PAGE,
@@ -84,7 +86,7 @@ PoliTo's calls for applications for 2027/28, which will set out which test each 
   routes: {
     heading: 'What to prepare for now',
     bodyMd: `- **National candidates for Engineering.** The TOLC-I is CISIA's engineering test: 50 questions in 110 minutes (Mathematics 20, Logic 10, Sciences 10, Verbal comprehension 10), then 30 English questions. A right answer scores 1, a blank 0 and a wrong answer −0.25 in the main sections. PoliTo has not yet confirmed that its Engineering programmes will use it, so check the call when it appears. You can [try worked TOLC-I sample questions](/exams/cisia-tolc#tolc-i-samples) and practise the whole test on our [CISIA TOLC page](/exams/cisia-tolc).
-- **International candidates.** The CEnT-S is CISIA's English-language test for science, engineering and economics degrees. UniExamer does not offer CEnT-S practice; CISIA's [CEnT-S page](${CISIA_CENT_S_STRUCTURE}) describes its structure.
+- **International candidates.** The **CEnT-S** is CISIA's unified English-language test for science, engineering and economics degrees: 65 questions across six timed sections in 140 minutes (+1 / 0 / −0.25, no calculator). Remember that PoliTo accepts **CEnT@UNI (in person) only**. You can study with our [free interactive CEnT-S course](/courses/cent-s), review the [70-page CEnT-S slide deck](/courses/cent-s/slides), and practise 500+ reviewed questions and full simulations on our [CISIA CEnT-S preparation hub](/exams/cisia-cent-s).
 - **The TIL itself.** Practice in the TIL-I and TIL-A formats stays available below for their maths, physics, logic and reading questions, but no 2027/28 admission uses these tests.`,
   },
   detailsNote: {
@@ -289,7 +291,7 @@ const cisia: HubContent = {
   metaTitle: 'CISIA TOLC Prep: TOLC-E, TOLC-I & TOLC-F Format & Samples',
   leadMd: `**The TOLC is the online admission test that CISIA runs for many Italian universities.** This page covers three of its types: the **TOLC-E** for economics and statistics (36 questions in 90 minutes), the **TOLC-I** for engineering (50 in 110) and the **TOLC-F** for pharmacy (50 in 72). In the main sections a right answer scores 1, a blank 0 and a wrong answer −0.25; a 30-question English section without penalty follows. There is no national pass mark: each university sets its own and decides how to use the result.
 
-The TOLC is an Italian-language test. Since November 2025 the English TOLC-E, TOLC-I and TOLC-F have been replaced by a separate English test, the CEnT-S, which UniExamer does not cover.`,
+The TOLC is an Italian-language test. Since November 2025 the former English TOLC-E, English TOLC-I and English TOLC-F have been replaced by CISIA’s unified English test, the **CEnT-S** (65 questions in 140 minutes): prepare for English-taught programmes on our [CISIA CEnT-S hub](/exams/cisia-cent-s), with a [free interactive CEnT-S course](/courses/cent-s) and [70-page course slide deck](/courses/cent-s/slides).`,
   status: {
     heading: '2027: what is confirmed and what is not',
     checkedOn: '2026-11-02',
@@ -339,6 +341,7 @@ If you cannot give six weeks, keep the order and shorten each step: syllabus gap
 const HUB_CONTENT: Readonly<Record<string, HubContent>> = {
   'politecnico-di-torino-til': polito,
   'cisia-tolc': cisia,
+  'cisia-cent-s': centS,
   'bocconi-master': bocconiMaster,
   imat,
 };
@@ -352,6 +355,7 @@ const HUB_CONTENT: Readonly<Record<string, HubContent>> = {
  */
 const HUB_TRANSLATIONS: Readonly<Record<string, Readonly<Record<string, HubContent>>>> = {
   'cisia-tolc': { it: cisiaIt },
+  'cisia-cent-s': { it: centSIt },
   imat: { it: imatIt },
 };
 

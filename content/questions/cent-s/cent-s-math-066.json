@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-066",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the inverse function $f^{-1}(x)$ of the bijective function $f(x) = \\frac{3x + 1}{x - 2}$ defined for $x \\neq 2$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$f^{-1}(x) = \\frac{x - 2}{3x + 1}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$f^{-1}(x) = \\frac{3x - 1}{x + 2}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$f^{-1}(x) = \\frac{2x - 1}{x + 3}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$f^{-1}(x) = \\frac{x + 2}{3x - 1}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$f^{-1}(x) = \\frac{2x + 1}{x - 3}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "To find the inverse, set $y = \\frac{3x + 1}{x - 2}$ and solve for $x$ in terms of $y$. Multiplying both sides by $(x - 2)$ gives $y(x - 2) = 3x + 1$, which expands to $yx - 2y = 3x + 1$. Rearranging to group terms with $x$: $yx - 3x = 2y + 1$, or $x(y - 3) = 2y + 1$. Thus, $x = \\frac{2y + 1}{y - 3}$. Swapping $x$ and $y$ yields $f^{-1}(x) = \\frac{2x + 1}{x - 3}$.",
+  "distractorRationale": {
+    "c": "This has sign errors during the rearrangement of terms involving $y$ and $3x$.",
+    "a": "This simply inverts the original fraction without solving for the dependent variable.",
+    "b": "This applies incorrect signs when swapping coefficients across the numerator and denominator.",
+    "d": "This inverts the resulting expression incorrectly after algebraic transposition."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the inverse function of f of x equals 3 x plus 1 over x minus 2? The choices are rational expressions in x.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Setting y = (3x + 1)/(x - 2) gives y(x - 2) = 3x + 1, so x(y - 3) = 2y + 1, yielding x = (2y + 1)/(y - 3). Swapping variables gives f^-1(x) = (2x + 1)/(x - 3), uniquely matching option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "inverse"
+  ],
+  "translations": {}
+}

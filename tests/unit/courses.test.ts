@@ -23,6 +23,7 @@ import {
   listAllCourses,
   listCourses,
   practicePath,
+  slidesPath,
   type Course,
   type Lesson,
 } from '@/lib/courses';
@@ -44,7 +45,7 @@ describe('course content', () => {
   });
 
   it('lists the university module alongside the established exam courses', () => {
-    expect(listCourses().map((course) => course.slug)).toEqual(['gre', 'gmat', 'bocconi', 'bocconi-master', 'tolc-i', 'tolc-e', 'tolc-f', 'imat', 'polito-physics-ii']);
+    expect(listCourses().map((course) => course.slug)).toEqual(['gre', 'gmat', 'bocconi', 'bocconi-master', 'tolc-i', 'tolc-e', 'tolc-f', 'imat', 'cent-s', 'polito-physics-ii']);
     for (const course of listCourses().filter(course => course.examKeys.length)) expect(courseLessons(course).length, course.slug).toBeGreaterThanOrEqual(24);
     const physics = getCourse('polito-physics-ii')!;
     expect(physics.interactive).toBe(true);
@@ -126,10 +127,22 @@ describe('course content', () => {
       '/about/editorial-standards', '/about/how-scoring-works', '/about/support', '/about/privacy', '/about/terms',
       ...EXAM_HUBS.flatMap((hub) => [`/exams/${hub.slug}`, `/exams/${hub.slug}/format`]),
       ...listGuides().map((guide) => `/guides/${guide.slug}`),
-      ...listCourses().flatMap((course) => [coursePath(course), ...courseLessons(course).map((lesson) => lessonPath(course, lesson))]),
+      ...listCourses().flatMap((course) => [
+        coursePath(course),
+        ...(course.slideDeck ? [slidesPath(course)] : []),
+        ...courseLessons(course).map((lesson) => lessonPath(course, lesson)),
+      ]),
     ]);
     for (const course of listCourses()) {
       for (const link of internalLinks(course.introMd)) expect(known, `${course.slug} intro -> ${link}`).toContain(link);
+      if (course.slideDeck) {
+        for (const link of internalLinks(course.slideDeck.introMd)) expect(known, `${course.slug} slides intro -> ${link}`).toContain(link);
+        for (const slide of course.slideDeck.slides) {
+          for (const text of [slide.bodyMd, slide.keyBoxMd, slide.notesMd]) {
+            for (const link of internalLinks(text)) expect(known, `${course.slug} slide ${slide.page} -> ${link}`).toContain(link);
+          }
+        }
+      }
       for (const lesson of courseLessons(course)) {
         for (const [where, text] of lessonTexts(lesson)) {
           for (const link of internalLinks(text)) expect(known, `${lesson.slug} ${where} -> ${link}`).toContain(link);
@@ -182,7 +195,7 @@ describe('course content', () => {
 describe('what is free', () => {
   it('keeps the courses inside the free `guides` feature, and their pages ungated', () => {
     expect(FREE_FEATURES).toContain('guides');
-    const pages = ['page.tsx', '[course]/page.tsx', '[course]/[lesson]/page.tsx'].map((file) =>
+    const pages = ['page.tsx', '[course]/page.tsx', '[course]/[lesson]/page.tsx', '[course]/slides/page.tsx'].map((file) =>
       fs.readFileSync(path.join('src', 'app', '[locale]', 'courses', file), 'utf8'),
     );
     for (const source of pages) {
@@ -194,7 +207,7 @@ describe('what is free', () => {
   it('renders every course page at build time, never on the Worker', () => {
     // Rendering a lesson per request exceeds the Workers Free plan's CPU limit
     // (error 1102), so each page is prerendered in every language.
-    for (const file of ['page.tsx', '[course]/page.tsx', '[course]/[lesson]/page.tsx']) {
+    for (const file of ['page.tsx', '[course]/page.tsx', '[course]/[lesson]/page.tsx', '[course]/slides/page.tsx']) {
       const source = fs.readFileSync(path.join('src', 'app', '[locale]', 'courses', file), 'utf8');
       expect(source, file).toMatch(/^export const dynamic = 'force-static';$/m);
     }

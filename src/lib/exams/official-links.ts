@@ -12,7 +12,10 @@ export const POLITO_PRESS_NOTE =
 export const POLITO_CALL_ENGINEERING_2026_27 =
   'https://www.polito.it/sites/default/files/2025-12/Call%20for%20applications%20for%20admissions%20Engineering%20_%20LP%202026-27.pdf';
 export const CISIA_CENT_PAGE = 'https://www.cisiaonline.it/en/cent/all-about-CEnT/all-about-CEnT';
+export const CISIA_CENT_RULES = 'https://www.cisiaonline.it/en/cent/all-about-CEnT/CEnT-rules';
+export const CISIA_CENT_RULES_PDF = 'https://www.cisiaonline.it/sites/default/files/Regolamenti/Rules-CEnT.pdf';
 export const CISIA_CENT_S_STRUCTURE = 'https://www.cisiaonline.it/en/cent/cent-s/structure-and-syllabus';
+export const CISIA_CENT_S_UNIVERSITIES = 'https://www.cisiaonline.it/en/cent/cent-s/universities-cent-s';
 export const CISIA_TOLC_ABOUT = 'https://www.cisiaonline.it/en/tolc/all-about-TOLC/what-is-the-TOLC';
 export const CISIA_REGULATION_2026 = 'https://www.cisiaonline.it/sites/default/files/Regolamenti/Regolamento-TOLC-2026.pdf';
 export const CISIA_CALENDAR = 'https://testcisia.it/calendario.php';
@@ -22,6 +25,9 @@ export const CISIA_MOOC = 'https://www.cisiaonline.it/prepararsi/mooc';
 // CISIA's Italian pages, for the Italian TOLC hub (checked 2 November 2026).
 export const CISIA_TOLC_ABOUT_IT = 'https://www.cisiaonline.it/tolc/tutto-sul-TOLC/tutto-sul-TOLC';
 export const CISIA_CENT_PAGE_IT = 'https://www.cisiaonline.it/cent/tutto-sul-CEnT/tutto-sul-CEnT';
+export const CISIA_CENT_RULES_IT = 'https://www.cisiaonline.it/cent/tutto-sul-CEnT/regolamento-CEnT';
+export const CISIA_CENT_S_STRUCTURE_IT = 'https://www.cisiaonline.it/cent/cent-s/struttura-della-prova-e-sillabo';
+export const CISIA_CENT_S_UNIVERSITIES_IT = 'https://www.cisiaonline.it/cent/cent-s/atenei-cent-s';
 export const CISIA_TOLC_E_SYLLABUS_IT = 'https://www.cisiaonline.it/tolc/tolc-e/struttura-della-prova-e-sillabo';
 export const CISIA_TOLC_I_SYLLABUS_IT = 'https://www.cisiaonline.it/tolc/tolc-i/struttura-della-prova-e-sillabo';
 export const CISIA_TOLC_F_SYLLABUS_IT = 'https://www.cisiaonline.it/tolc/tolc-f/struttura-della-prova-e-sillabo';

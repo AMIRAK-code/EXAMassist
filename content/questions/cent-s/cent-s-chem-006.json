@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-chem-006",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-matter-laws",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A fixed mass of an ideal gas is enclosed in a rigid steel cylinder at $27\\,\\circ\\mathrm{C}$ and a pressure of $2.0\\,\\mathrm{atm}$. If the cylinder is heated until its temperature reaches $127\\,\\circ\\mathrm{C}$, what is the new gas pressure inside the cylinder? (Assume ideal behavior and constant volume.)",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": " $4.0\\,\\mathrm{atm}$ "
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": " $2.0\\,\\mathrm{atm}$ "
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": " $1.5\\,\\mathrm{atm}$ "
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": " $9.42\\,\\mathrm{atm}$ "
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": " $2.67\\,\\mathrm{atm}$ "
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "By Gay-Lussac's / Amontons' law for a constant volume, $P_1 / T_1 = P_2 / T_2$. Temperatures must be in Kelvin: $T_1 = 27 + 273 = 300\\,\\mathrm{K}$; $T_2 = 127 + 273 = 400\\,\\mathrm{K}$. Solving for $P_2$: $P_2 = P_1 \\times (T_2 / T_1) = 2.0 \\times (400 / 300) = 2.0 \\times (4/3) = 8/3 \\approx 2.67\\,\\mathrm{atm}$.",
+  "distractorRationale": {
+    "c": "This incorrectly inverts the temperature ratio as $300/400$.",
+    "b": "This assumes pressure remains unchanged despite heating in a rigid container.",
+    "d": "This incorrectly uses Celsius temperatures directly without converting to Kelvin $(2.0 \\times 400 / 27)$.",
+    "a": "This assumes pressure doubles linearly with Celsius temperature doubling."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A fixed mass of an ideal gas is enclosed in a rigid steel cylinder at twenty-seven degrees Celsius and a pressure of two atmospheres. If the cylinder is heated until its temperature reaches one hundred twenty-seven degrees Celsius, what is the new gas pressure inside the cylinder? One point five atmospheres; Two point zero atmospheres; Two point six seven atmospheres; Nine point four two atmospheres; Four point zero atmospheres.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Applying Gay-Lussac law P2 = P1 * (T2/T1) = 2.0 atm * (400.15 K / 300.15 K) yields approximately 2.67 atm."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "matter-laws"
+  ],
+  "translations": {}
+}

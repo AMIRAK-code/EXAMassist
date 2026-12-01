@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-037",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the real solution of the equation $\\sqrt{3x + 1} - \\sqrt{x + 4} = 1$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "No real solution"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x = 5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x = -1$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x = 8$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x = 1$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Rewrite the equation as $\\sqrt{3x + 1} = \\sqrt{x + 4} + 1$. Square both sides: $3x + 1 = (x + 4) + 2\\sqrt{x + 4} + 1 = x + 5 + 2\\sqrt{x + 4}$. Simplify by isolating the radical term: $2x - 4 = 2\\sqrt{x + 4} \\implies x - 2 = \\sqrt{x + 4}$. Square both sides again: $(x - 2)^2 = x + 4 \\implies x^2 - 4x + 4 = x + 4 \\implies x^2 - 5x = 0 \\implies x(x - 5) = 0$. This gives candidate roots $x = 0$ and $x = 5$. Test $x = 0$: $\\sqrt{1} - \\sqrt{4} = 1 - 2 = -1 \\neq 1$ (extraneous). Test $x = 5$: $\\sqrt{3(5)+1} - \\sqrt{5+4} = \\sqrt{16} - \\sqrt{9} = 4 - 3 = 1$ (valid). Thus, $x = 5$ is the unique solution.",
+  "distractorRationale": {
+    "e": "Results from arithmetic errors during squaring and simplification.",
+    "d": "Arrives at an incorrect root through flawed algebraic isolation.",
+    "c": "Selects a value outside the domain of the radicals.",
+    "a": "Misses the valid solution $x = 5$ by prematurely rejecting candidate roots."
+  },
+  "estimatedSeconds": 105,
+  "stimulusRef": null,
+  "accessibilityText": "What is the real solution of the equation square root of (3x + 1) - square root of (x + 4) = 1? The choices are in the order shown: x = 5, x = 1, x = 8, x = -1, and No real solution.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Isolating sqrt(3x + 1) = 1 + sqrt(x + 4) and squaring twice leads to x - 2 = sqrt(x + 4) and x^2 - 5x = 0 (x = 0 or x = 5); x = 0 gives -1 != 1 while x = 5 gives 4 - 3 = 1, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "irrational-equation"
+  ],
+  "translations": {}
+}

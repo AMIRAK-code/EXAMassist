@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-085",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the exact value of $\\log_2(32) + \\log_3(81) - \\log_5(125)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$6$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$7$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$8$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Evaluate each logarithmic term individually using standard base powers: $\\log_2(32) = \\log_2(2^5) = 5$, $\\log_3(81) = \\log_3(3^4) = 4$, and $\\log_5(125) = \\log_5(5^3) = 3$. Combining these gives $5 + 4 - 3 = 6$.",
+  "distractorRationale": {
+    "a": "Arises from subtracting instead of adding one of the positive terms, or miscalculating powers.",
+    "b": "Results from evaluating $\\log_2(32) = 5$ but dropping or misinterpreting the remaining terms.",
+    "d": "Results from adding all three values without accounting for the subtraction of the third term ($5 + 4 + 3 = 12$, adjusted incorrectly).",
+    "e": "Results from an incorrect addition of all base indices rather than evaluating logarithms."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "What is the exact value of log base 2 of 32 plus log base 3 of 81 minus log base 5 of 125? Options: 4, 5, 6, 7, 8.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Since 32 = 2^5, 81 = 3^4, and 125 = 5^3, we have log_2(32) + log_3(81) - log_5(125) = 5 + 4 - 3 = 6, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

@@ -1,4 +1,4 @@
-import type { Course, CourseLang, CourseSlug, Lesson, Unit } from './types';
+import type { Course, CourseLang, CourseSlug, Lesson, SlideDeckSummary, Unit } from './types';
 
 /*
  * The published courses as data, and the functions the pages read them with.
@@ -23,7 +23,10 @@ export interface LessonEntry extends Pick<Lesson, 'slug' | 'title' | 'metaTitle'
 }
 
 export type UnitOf<L> = Omit<Unit, 'lessons'> & { lessons: L[] };
-export type CourseOf<L> = Omit<Course, 'units' | 'translations'> & { units: Array<UnitOf<L>> };
+export type CourseOf<L> = Omit<Course, 'units' | 'translations' | 'slideDeck'> & {
+  units: Array<UnitOf<L>>;
+  slideDeckSummary?: SlideDeckSummary;
+};
 
 export interface CourseData<L extends LessonEntry = LessonEntry> {
   /** Each published course in its own language, then its published translations by language. */
@@ -46,6 +49,10 @@ export function courseMinutes(course: { units: Array<{ lessons: Array<{ minutes:
 
 export function coursePath(course: Pick<Course, 'slug'> | CourseSlug): string {
   return `/courses/${typeof course === 'string' ? course : course.slug}`;
+}
+
+export function slidesPath(course: Pick<Course, 'slug'> | CourseSlug): string {
+  return `${coursePath(course)}/slides`;
 }
 
 export function lessonPath(course: Pick<Course, 'slug'> | CourseSlug, lesson: Pick<Lesson, 'slug'>): string {

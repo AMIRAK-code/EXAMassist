@@ -97,6 +97,14 @@ export const PUBLIC_SAMPLES: readonly PublicSample[] = [
     use: 'homepage-sample',
   },
   {
+    // Added 1 December 2026 alongside the 572-question CEnT-S bank:
+    // Mathematics nested-radicals item verified by blind independent solve.
+    questionId: 'cent-s-math-003',
+    examKey: 'cent-s',
+    hubSlug: 'cisia-cent-s',
+    use: 'homepage-sample',
+  },
+  {
     // Shown with its key and explanation in the homepage's mistake-notebook
     // demonstration until that section was removed on 24 September 2026. Its
     // answer has been public, so it stays out of measurement formats.

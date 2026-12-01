@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-chem-010",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-matter-laws",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Using the ideal gas law $PV = nRT$, calculate the volume occupied by $0.50\\,\\mathrm{moles}$ of an ideal gas at a pressure of $2.0\\,\\mathrm{atm}$ and a temperature of $273\\,\\mathrm{K}$. (Use ideal gas constant $R = 0.0821\\,\\mathrm{L\\cdot atm/(mol\\cdot K)}$).",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": " $22.4\\,\\mathrm{L}$ "
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": " $44.8\\,\\mathrm{L}$ "
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": " $5.61\\,\\mathrm{L}$ "
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": " $2.80\\,\\mathrm{L}$ "
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": " $11.2\\,\\mathrm{L}$ "
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Rearranging $PV = nRT$ for volume gives $V = nRT / P$. Substituting values: $V = (0.50 \\times 0.0821 \\times 273) / 2.0$. Since $0.50 \\times 22.4 \\approx 11.2\\,\\mathrm{L}$ at $1\\,\\mathrm{atm}$, doubling the pressure to $2.0\\,\\mathrm{atm}$ halves the volume to $11.2 / 2 = 5.61\\,\\mathrm{L}$. Exact calculation: $11.20665 / 2 = 5.603\\,\\mathrm{L}$.",
+  "distractorRationale": {
+    "e": " $11.2\\,\\mathrm{L}$ is the volume of $0.5\\,\\mathrm{moles}$ at $1.0\\,\\mathrm{atm}$, forgetting to divide by the $2.0\\,\\mathrm{atm}$ pressure.",
+    "a": " $22.4\\,\\mathrm{L}$ is the volume of $1.0\\,\\mathrm{mole}$ at STP.",
+    "d": " $2.80\\,\\mathrm{L}$ is an incorrect quarter-volume calculation.",
+    "b": " $44.8\\,\\mathrm{L}$ is the volume of $2.0\\,\\mathrm{moles}$ at STP."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Using the ideal gas law, calculate the volume occupied by zero point five moles of an ideal gas at a pressure of two atmospheres and a temperature of two hundred seventy-three Kelvin. Five point six one liters; Eleven point two liters; Twenty-two point four liters; Two point eight zero liters; Forty-four point eight liters.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Using PV = nRT, volume V = nRT / P = (0.50 * 0.0821 * 273) / 2.0 = 5.61 L."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "matter-laws"
+  ],
+  "translations": {}
+}

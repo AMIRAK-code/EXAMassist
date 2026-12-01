@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-057",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the exact value of $\\sin\\left(\\frac{7\\pi}{12}\\right)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{\\sqrt{3} + 1}{2}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{\\sqrt{3} - 1}{2}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "We express $\\frac{7\\pi}{12}$ as the sum of standard angles: $\\frac{\\pi}{3} + \\frac{\\pi}{4}$. Using the sine addition formula $\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta$, we substitute $\\alpha = \\frac{\\pi}{3}$ and $\\beta = \\frac{\\pi}{4}$. This yields $\\sin\\left(\\frac{\\pi}{3}\\right)\\cos\\left(\\frac{\\pi}{4}\\right) + \\cos\\left(\\frac{\\pi}{3}\\right)\\sin\\left(\\frac{\\pi}{4}\\right) = \\left(\\frac{\\sqrt{3}}{2}\\right)\\left(\\frac{\\sqrt{2}}{2}\\right) + \\left(\\frac{1}{2}\\right)\\left(\\frac{\\sqrt{2}}{2}\\right) = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$.",
+  "distractorRationale": {
+    "b": "This results from using the sine subtraction formula $\\sin(\\alpha - \\beta)$ instead of addition.",
+    "a": "This corresponds to an incorrect sum combination yielding an improperly scaled radical expression.",
+    "c": "This has the incorrect sign order resulting from a subtraction reversal in the angle expansion.",
+    "d": "This confuses sine values with tangent approximations or incomplete radical denominators."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the exact value of the sine of 7 pi over 12 radians? The choices are fractional expressions involving square roots of 2 and 6 over 4, with various signs.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Using sin(7pi/12) = sin(pi/4 + pi/3) = sin(pi/4)cos(pi/3) + cos(pi/4)sin(pi/3) = (sqrt(2)/2)(1/2) + (sqrt(2)/2)(sqrt(3)/2) = (sqrt(6) + sqrt(2))/4, uniquely matching option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "trigonometry"
+  ],
+  "translations": {}
+}

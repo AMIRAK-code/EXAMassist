@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-052",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If the equilibrium constant $K_c$ for a reversible reaction is very large ($K_c > 10^3$), what does this indicate about the system at equilibrium?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The equilibrium mixture consists predominantly of reactants."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The equilibrium mixture consists predominantly of products."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The forward and reverse reaction rates have both dropped to zero."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Reactants and products are present in roughly equal concentrations."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The reaction is thermodynamically non-spontaneous ($\\Delta G^\\circ > 0$)."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The equilibrium constant $K_c$ is the ratio of product concentrations to reactant concentrations at equilibrium. A very large $K_c$ ($> 10^3$) indicates that the numerator (products) is much larger than the denominator (reactant), meaning the reaction goes virtually to completion and the equilibrium mixture contains predominantly products.",
+  "distractorRationale": {
+    "a": "A small equilibrium constant ($K_c < 10^{-3}$) indicates that reactants are favored at equilibrium.",
+    "c": "At dynamic equilibrium, forward and reverse rates are equal and non-zero, never dropping to zero.",
+    "e": "A large equilibrium constant corresponds to a negative standard Gibbs free energy change ($\\Delta G^\\circ < 0$), indicating spontaneity.",
+    "d": "Equal concentrations would yield an equilibrium constant close to $1$, not a very large value."
+  },
+  "estimatedSeconds": 70,
+  "stimulusRef": null,
+  "accessibilityText": "If Kc for a reaction is very large (> 10^3), what does this indicate about equilibrium? Options describe mixture composition.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "A very large equilibrium constant Kc > 10^3 means products heavily outweigh reactants at equilibrium, so the mixture consists predominantly of products."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "equilibrium",
+    "equilibrium-constant-magnitude"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-088",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the complete solution set for the inequality $\\left(\\frac{1}{3}\\right)^{2x-3} \\geq 27$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x \\leq 0$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x \\leq 3$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x \\geq 0$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x \\geq 3$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x \\leq -3$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Rewrite both sides with base $3$: $\\left(\\frac{1}{3}\\right)^{2x-3} = 3^{-(2x-3)} = 3^{-2x+3}$. Since $27 = 3^3$, the inequality becomes $3^{-2x+3} \\geq 3^3$. Because the base $3 > 1$, the exponent function is strictly increasing, preserving the inequality sign: $-2x + 3 \\geq 3$. Subtracting $3$ yields $-2x \\geq 0$, and dividing by $-2$ (reversing the inequality sign) gives $x \\leq 0$.",
+  "distractorRationale": {
+    "c": "Fails to reverse the inequality sign when dividing by a negative number.",
+    "b": "Results from equating exponents without properly handling the base transformation.",
+    "d": "Confuses the direction of the inequality and misapplies the exponent rules.",
+    "e": "Results from arithmetic sign errors during exponent simplification."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the complete solution set for the inequality one-third to the power of 2x minus 3 is greater than or equal to 27? Options: x <= 0, x >= 0, x <= 3, x >= 3, x <= -3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Rewriting 27 as (1/3)^(-3), the inequality (1/3)^(2x - 3) >= (1/3)^(-3) reverses upon taking exponents because 0 < 1/3 < 1: 2x - 3 <= -3, giving 2x <= 0, i.e., x <= 0, uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

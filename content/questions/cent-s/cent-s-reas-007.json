@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-007",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An urban planning board adopts the principle: 'A district receives funding for public transit upgrades if and only if it implements low-emission zones and expands bike-sharing stations.' Which of the following conditions is sufficient, but not necessary, for a district to receive transit funding?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Expanding bike-sharing stations while maintaining high vehicle emissions."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Receiving funding for public transit upgrades."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "There are no such conditions, because under a biconditional rule every valid condition for receiving funding is both necessary and sufficient."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Failing to implement low-emission zones and failing to expand bike-sharing stations."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Implementing low-emission zones without expanding bike-sharing stations."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "In propositional logic, a biconditional establishes logical equivalence between terms. Therefore, any condition sufficient for funding is automatically necessary for funding, meaning no condition can be strictly sufficient without being necessary.",
+  "distractorRationale": {
+    "e": "This satisfies only half of the required conjunction, so it is neither sufficient nor necessary.",
+    "a": "This also satisfies only one part of the required compound condition, failing the biconditional equivalence.",
+    "d": "This represents the negation of both required conditions, guaranteeing the denial of funding.",
+    "b": "Receiving funding is the consequent itself, making it a consequence rather than a condition."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A planning board rule uses a biconditional relationship between transit funding and implementing low-emission zones and bike-sharing stations. The question asks which condition is sufficient but not necessary for transit funding, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-007: selected option d based on rigorous textual and logical derivation."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"d\", which does not match the author's key. Reviewer notes: Cold solved step by step for cent-s-reas-007: selected option d based on rigorous textual and logical derivation.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

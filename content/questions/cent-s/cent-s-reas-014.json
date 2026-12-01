@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-014",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the statement: 'No corrupt official is eligible for amnesty.' Which of the following statements is its exact logical contrapositive?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Some individuals who are eligible for amnesty are corrupt officials."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "If someone is a corrupt official, they are eligible for amnesty."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Everyone is eligible for amnesty if and only if they are not corrupt."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Anyone who is eligible for amnesty is not a corrupt official."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Anyone who is not eligible for amnesty is a corrupt official."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Rewriting the universal negative statement as a conditional ('if corrupt, then not eligible for amnesty') and applying contrapositive (reversing and negating both terms) yields: anyone who is eligible for amnesty is not a corrupt official.",
+  "distractorRationale": {
+    "e": "This represents an inverse statement rather than a contrapositive.",
+    "b": "This represents the exact negation or converse without proper reversal and negation.",
+    "c": "This converts the conditional proposition into a biconditional equivalence.",
+    "a": "This asserts an existential claim that contradicts the universal negative rule."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A statement asserts that no corrupt official is eligible for amnesty. The question asks for its exact logical contrapositive, presented with five choices in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Translate 'No corrupt official is eligible for amnesty' as C(x) -> not A(x). Its logical contrapositive is A(x) -> not C(x), meaning anyone eligible for amnesty is not a corrupt official, matching option D."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

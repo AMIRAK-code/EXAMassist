@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-013",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Four research associates (A, B, C, and D) are evaluated on their task completion:\n- If Associate A completes the data analysis, then Associate B finishes the report.\n- Associate B finishes the report only if Associate C compiles the bibliography.\n- Associate C compiles the bibliography if and only if Associate D reviews the draft.\nIf Associate D does not review the draft, what can be deduced about Associate A?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Associate B finishes the report."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Associate A does not complete the data analysis."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Associate A completion status cannot be determined."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Associate C compiles the bibliography."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Associate A completes the data analysis."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Tracing backward: D does not review the draft $\\rightarrow$ C does not compile bibliography $\\rightarrow$ B does not finish report $\\rightarrow$ A does not complete data analysis.",
+  "distractorRationale": {
+    "e": "This concludes A completes the analysis, which violates the reverse chain leading to false B.",
+    "a": "This asserts B finishes the report, ignoring the fact that C's failure blocks B.",
+    "c": "This claims uncertainty, whereas the deterministic chain uniquely forces A to not complete the analysis.",
+    "d": "This claims C compiles the bibliography, which directly contradicts the biconditional link when D does not review."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Four research associates A, B, C, and D have conditional and biconditional rules linking their tasks. Given that Associate D does not review the draft, the question asks what can be deduced about Associate A, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-013: selected option b based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-020",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Two blocks of masses $m_1 = 2.0\\,\\mathrm{kg}$ and $m_2 = 3.0\\,\\mathrm{kg}$ are connected by a light, inextensible string passing over a frictionless, massless pulley (an Atwood machine). If the gravitational acceleration is $g = 10\\,\\mathrm{m\\,s^{-2}}$, what is the magnitude of the acceleration of the system?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1.0\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2.5\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$5.0\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$2.0\\,\\mathrm{m\\,s^{-2}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$4.0\\,\\mathrm{m\\,s^{-2}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "For an ideal Atwood machine, the acceleration $a$ of the system is given by the net gravitational force divided by the total mass: $a = \\frac{(m_2 - m_1)g}{m_1 + m_2}$. Substituting the given values: $m_1 = 2.0\\,\\mathrm{kg}$, $m_2 = 3.0\\,\\mathrm{kg}$, and $g = 10\\,\\mathrm{m\\,s^{-2}}$, we get $a = \\frac{(3.0 - 2.0) \\times 10}{2.0 + 3.0} = \\frac{1.0 \\times 10}{5.0} = 2.0\\,\\mathrm{m\\,s^{-2}}$.",
+  "distractorRationale": {
+    "a": "Dividing the mass difference by the product of the masses rather than their sum.",
+    "b": "Using an incorrect mass ratio or averaging the two masses instead of summing them in the denominator.",
+    "e": "Multiplying the heavier mass by gravity without accounting for the opposing weight of the lighter mass.",
+    "c": "Equating the acceleration directly to half of the gravitational acceleration without considering the mass distribution."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "An Atwood machine connects masses of 2.0 kg and 3.0 kg with g = 10 m/s^2. The choices in the order shown are 1.0 m/s^2, 2.0 m/s^2, 2.5 m/s^2, 4.0 m/s^2, and 5.0 m/s^2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Atwood machine formula gives a = ((3-2)/(2+3))*10 = 2.0 m/s^2."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

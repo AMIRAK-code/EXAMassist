@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-043",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "For a given chemical reaction, the enthalpy change is $\\Delta H = -120\\text{ kJ/mol}$ and the entropy change is $\\Delta S = -300\\text{ J/(mol}\\cdot\\text{K)}$. Under what temperature conditions will this reaction be spontaneous ($\\Delta G < 0$)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Only at absolute zero ($T = 0\\text{ K}$)"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "At all temperatures"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "At low temperatures only ($T < 400\\text{ K}$)"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "At high temperatures only ($T > 400\\text{ K}$)"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "At no temperature is it spontaneous"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Using the Gibbs free energy equation $\\Delta G = \\Delta H - T\\Delta S$, spontaneity requires $\\Delta G < 0$. Here, $\\Delta H$ is negative (exothermic) and $\\Delta S$ is negative (decrease in disorder). For $\\Delta G$ to be negative, the enthalpic term must dominate over the entropic term ($T\\Delta S$). This occurs when the temperature is low: $T < \\Delta H / \\Delta S = -120,000\\text{ J/mol} / (-300\\text{ J/(mol}\\cdot\\text{K)}) = 400\\text{ K}$. Thus, the reaction is spontaneous only at temperatures below $400\\text{ K}$.",
+  "distractorRationale": {
+    "b": "Reactions with both negative $\\Delta H$ and negative $\\Delta S$ are not spontaneous at high temperatures because the $-T\\Delta S$ term becomes positive and exceeds $\\Delta H$.",
+    "d": "High temperatures favor reactions with positive $\\Delta S$, whereas this reaction has a negative $\\Delta S$.",
+    "e": "Since $\\Delta H$ is negative, the reaction is spontaneous at sufficiently low temperatures where enthalpy drives the process.",
+    "a": "Absolute zero is not required; any temperature below $400\\text{ K}$ allows spontaneity."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "For a reaction with negative enthalpy and negative entropy change, under what temperature conditions will it be spontaneous? Options describe temperature ranges.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Spontaneity requires Delta G = Delta H - T*Delta S < 0. With Delta H = -120,000 J/mol and Delta S = -300 J/(mol*K), -120,000 + 300T < 0 gives T < 400 K."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "thermodynamics",
+    "gibbs-free-energy"
+  ],
+  "translations": {}
+}

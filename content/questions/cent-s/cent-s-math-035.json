@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-035",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of $z$ in the unique solution of the $3 \\times 3$ linear system \\begin{cases} x + y + z = 6 \\\\ 2x - y + 3z = 14 \\\\ x + 2y - z = 2 \\end{cases}?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$-1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$3$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Solving the $3 \\times 3$ system \\begin{cases} x + y + z = 6 \\\\ 2x - y + 3z = 14 \\\\ x + 2y - z = 2 \\end{cases} by elimination yields the unique solution $x = 4, y = 0, z = 2$. Substituting these values satisfies all three equations simultaneously. Thus, the value of $z$ is $2$.",
+  "distractorRationale": {
+    "d": "Arrives at an incorrect value through arithmetic errors during elimination.",
+    "b": "Results from partial substitution mistakes.",
+    "e": "Confuses the value of $x$ with $z$.",
+    "a": "Arrives at a negative value due to incorrect coefficient subtraction."
+  },
+  "estimatedSeconds": 120,
+  "stimulusRef": null,
+  "accessibilityText": "What is the value of z in the unique solution of the 3 by 3 linear system x + y + z = 6, 2x - y + 3z = 14, and x + 2y - z = 2? The choices are in the order shown: 3, 1, 2, 4, and -1.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Adding equations 1 and 2 gives 3x + 4z = 20, while subtracting equation 3 from twice equation 1 gives x + 3z = 10; substituting x = 10 - 3z yields 30 - 5z = 20 so z = 2, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "linear-system"
+  ],
+  "translations": {}
+}

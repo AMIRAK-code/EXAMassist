@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-122",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "How many $4$-letter arrangements can be formed using $4$ distinct letters chosen from the alphabet $\\{A, B, C, D, E, F\\}$ if repetition is not allowed and the letter $A$ must always be included?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$60$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$120$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$240$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$360$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$720$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Choose the remaining $3$ letters from the other $5$ available letters in $\\binom{5}{3} = 10$ ways. Arranging all $4$ chosen letters gives $4! = 24$ ways. Total arrangements = $10 \\times 24 = 240$.",
+  "distractorRationale": {
+    "b": "Calculates $5! = 120$ or forgets to multiply by the arrangement factor properly.",
+    "d": "Calculates $15 \\times 24 = 360$ due to an arithmetic error in combination selection.",
+    "e": "Calculates $720$ without the inclusion restriction.",
+    "a": "Calculates a lower bound error."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Find the number of 4-letter arrangements chosen from 6 distinct letters without repetition such that the letter A is always included. The choices are 120, 240, 360, 720, and 60.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "choosing 3 other letters from 5 remaining is C(5,3)=10, arranging the 4 letters gives 10 * 4! = 240"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

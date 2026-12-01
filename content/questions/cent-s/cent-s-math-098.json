@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-math-098",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $\\log_{10}(2) \\approx 0.3010$ and $\\log_{10}(3) \\approx 0.4771$, what is the approximate value of $\\log_{10}(24)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0.7781$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1.0791$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$1.2552$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$1.3802$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.5563$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Express $24$ in terms of its prime factors: $24 = 8 \\cdot 3 = 2^3 \\cdot 3$. Using logarithm properties, $\\log_{10}(24) = \\log_{10}(2^3 \\cdot 3) = 3 \\log_{10}(2) + \\log_{10}(3)$. Substituting the given approximations: $3(0.3010) + 0.4771 = 0.9030 + 0.4771 = 1.5563$.",
+  "distractorRationale": {
+    "a": "Results from adding $\\log_{10}(2) + \\log_{10}(3)$ without accounting for the exponent $3$ on $2$.",
+    "b": "Results from calculating $2 \\log_{10}(2) + \\log_{10}(3)$ ($0.6020 + 0.4771$).",
+    "c": "Results from incorrect multiplication or addition of decimal values.",
+    "d": "Results from miscalculating $4 \\log_{10}(2) + \\log_{10}(3)$."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "If log base 10 of 2 is approximately 0.3010 and log base 10 of 3 is approximately 0.4771, what is the approximate value of log base 10 of 24? Options: 0.7781, 1.0791, 1.2552, 1.3802, 1.5563.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "log_10(24) = 3*log_10(2) + log_10(3) = 3(0.3010) + 0.4771 = 0.9030 + 0.4771 = 1.3801 matching option d (1.3802)"
+    },
+    "notes": "Author verified key uniqueness and distractor rationales."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"d\", which does not match the author's key. Reviewer notes: log_10(24) = 3*log_10(2) + log_10(3) = 3(0.3010) + 0.4771 = 0.9030 + 0.4771 = 1.3801 matching option d (1.3802)",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

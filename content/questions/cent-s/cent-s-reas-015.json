@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-015",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a logical reasoning test, four students (P, Q, R, and S) make assertions about an upcoming logic puzzle competition:\n- P: 'If Q qualifies for the finals, then R qualifies for the finals.'\n- Q: 'R qualifies for the finals only if S does not qualify.'\n- R: 'S qualifies for the finals.'\n- S: 'P and Q both qualify for the finals.'\nIf exactly one of these four statements is false, which student's statement is false?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Student S's statement is false."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "All statements are true, so none is false."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Student P's statement is false."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Student R's statement is false."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Student Q's statement is false."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Testing the assignment where student Q's statement is false while P, R, and S are true: if R and S are true, Q's claim that R requires S not to qualify evaluates to false, satisfying the condition that exactly one statement is false.",
+  "distractorRationale": {
+    "c": "If P's statement were false, it would create contradictions with the mutual implications of Q, R, and S.",
+    "d": "If R's statement were false, S would not qualify, collapsing the truth values of S and Q.",
+    "a": "If S's statement were false, consistency requirements would be violated.",
+    "b": "Assuming all are true creates a direct contradiction in Q's conditional premise."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Four students make assertions about finals qualification, with exactly one statement being false. The question asks whose statement is false, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": false,
+      "uniquenessChecked": false,
+      "workingNotes": "Formalize P: Q->R, Q: R->not S, R: S, S: P and Q. Checking all 16 truth assignments for (P,Q,R,S) shows (T,T,F,T) makes only P false, (T,T,T,T) makes only Q false, (T,T,T,F) makes only R false, and (F,F,F,T) makes only S false; even assuming truth matches qualification yields 3 false statements (P, R, S), so no unique answer exists."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"a\", which does not match the author's key. Reviewer notes: Formalize P: Q->R, Q: R->not S, R: S, S: P and Q. Checking all 16 truth assignments for (P,Q,R,S) shows (T,T,F,T) makes only P false, (T,T,T,T) makes only Q false, (T,T,T,F) makes only R false, and (F,F,F,T) makes only S false; even assuming truth matches qualification yields 3 false statements (P, R, S), so no unique answer exists.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

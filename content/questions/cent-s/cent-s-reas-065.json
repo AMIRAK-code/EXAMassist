@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-065",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the total waste processing cost (total collected tonnes multiplied by cost per tonne) for District Alpha?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "€600,000"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "€750,000"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "€900,000"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "€480,000"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "€240,000"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "For District Alpha, total collected waste is 5000 tonnes and processing cost per tonne is €120. Multiplying these gives $5000 \\times 120 = \\text{EUR }600,000$.",
+  "distractorRationale": {
+    "e": "Underestimates the cost, corresponding to 2000 recycled tonnes instead of 5000 collected tonnes.",
+    "d": "Calculates $4000 \\times 120$ or another incorrect product.",
+    "b": "Overestimates the total cost product.",
+    "c": "Exceeds the correct total processing expenditure for District Alpha."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-004",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for total processing cost for District Alpha, with five currency values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "District Alpha processing cost is collected tonnes 5000 multiplied by cost per tonne 120 euros, equaling 600000 euros."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "cost"
+  ],
+  "translations": {}
+}

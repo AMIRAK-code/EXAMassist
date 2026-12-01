@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-018",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Train A is moving north at a speed of $25\\,\\mathrm{m\\,s^{-1}}$ relative to the ground. Train B is moving south on a parallel track at a speed of $15\\,\\mathrm{m\\,s^{-1}}$ relative to the ground. What is the velocity of Train A as observed by a passenger on Train B?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$40\\,\\mathrm{m\\,s^{-1}}$ north"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$25\\,\\mathrm{m\\,s^{-1}}$ north"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$10\\,\\mathrm{m\\,s^{-1}}$ north"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$40\\,\\mathrm{m\\,s^{-1}}$ south"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$10\\,\\mathrm{m\\,s^{-1}}$ south"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Relative velocity is given by $\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$. Taking north as positive, Train A is at $+25\\,\\mathrm{m\\,s^{-1}}$ and Train B is at $-15\\,\\mathrm{m\\,s^{-1}}$ (moving south). Thus, $\\vec{v}_{AB} = 25 - (-15) = 25 + 15 = 40\\,\\mathrm{m\\,s^{-1}}$ north.",
+  "distractorRationale": {
+    "c": "This results from subtracting the speeds ($25 - 15$), which applies if both trains were moving in the same direction.",
+    "e": "This incorrectly assigns the southern direction to the relative velocity.",
+    "d": "This assigns the southern direction while correctly adding the magnitudes.",
+    "b": "This ignores Train B's motion entirely, keeping only Train A's speed."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "Train A is moving north at a speed of 25 m s^-1 relative to the ground. Train B is moving south on a parallel track at a speed of 15 m s^-1 relative to the ground. What is the velocity of Train A as observed by a passenger on Train B? 10 m s^-1 north. 10 m s^-1 south. 40 m s^-1 north. 40 m s^-1 south. 25 m s^-1 north.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Relative velocity is 25 - (-15) = 40 m/s north."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "relative-velocity"
+  ],
+  "translations": {}
+}

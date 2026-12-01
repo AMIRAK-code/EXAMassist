@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-012",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "An object is dropped from rest from the top of a high cliff and falls freely under gravity. Taking $g = 10\\,\\mathrm{m\\,s^{-2}}$ (air resistance is negligible), what is the distance fallen by the object after $3\\,\\mathrm{seconds}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$90\\,\\mathrm{m}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$180\\,\\mathrm{m}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$15\\,\\mathrm{m}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$45\\,\\mathrm{m}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$30\\,\\mathrm{m}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Using the kinematic equation for free fall from rest: $h = \\frac{1}{2}gt^2$. Substituting $g = 10\\,\\mathrm{m\\,s^{-2}}$ and $t = 3\\,\\mathrm{s}$: $h = \\frac{1}{2}(10)(3^2) = 5 \\times 9 = 45\\,\\mathrm{m}$.",
+  "distractorRationale": {
+    "c": "This results from computing $gt$ ($10 \\times 3 = 30$) and dividing by 2 incorrectly.",
+    "e": "This represents $gt$ ($10 \\times 3 = 30$), which is final velocity, not distance.",
+    "a": "This is $gt^2$ ($10 \\times 9 = 90$), omitting the factor of $\\frac{1}{2}$.",
+    "b": "This is $2gt^2$, double the correct free fall distance."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "An object is dropped from rest from the top of a high cliff and falls freely under gravity. Taking g = 10 m s^-2 (air resistance is negligible), what is the distance fallen by the object after 3 seconds? 15 m. 30 m. 45 m. 90 m. 180 m.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Distance fallen in free fall is s = 0.5 * g * t^2 = 0.5 * 10 * 9 = 45 m."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "free-fall"
+  ],
+  "translations": {}
+}

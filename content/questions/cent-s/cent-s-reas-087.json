@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-087",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Between which two consecutive years did the inflow experience the largest absolute increase?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "From 2023 to 2024"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "From 2025 to 2026"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "From 2022 to 2023"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "From 2024 to 2025"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The increase is equal in 2022-2023 and 2024-2025"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Calculate the year-over-year changes in inflow: 2022 to 2023 is $280 - 240 = 40$; 2023 to 2024 is $220 - 280 = -60$; 2024 to 2025 is $330 - 220 = 110$; 2025 to 2026 is $260 - 330 = -70$. The largest absolute increase is 110, which occurs from 2024 to 2025.",
+  "distractorRationale": {
+    "c": "The increase from 2022 to 2023 is 40, which is smaller than 110.",
+    "a": "From 2023 to 2024 inflow decreased by 60 rather than increasing.",
+    "b": "From 2025 to 2026 inflow decreased by 70.",
+    "e": "The increase from 2022 to 2023 is 40 while from 2024 to 2025 it is 110, so they are not equal."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-011",
+    "version": 1
+  },
+  "accessibilityText": "A question about inflow trends. It asks between which two consecutive years inflow had the largest absolute increase. The choices are from 2022 to 2023, from 2023 to 2024, from 2024 to 2025, from 2025 to 2026, and equal in two periods in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Inflow changes between consecutive years: 2022->2023: +40 (280-240), 2023->2024: -60 (220-280), 2024->2025: +110 (330-220), 2025->2026: -70 (260-330). Largest increase is +110 from 2024 to 2025, option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

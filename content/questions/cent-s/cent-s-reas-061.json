@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-061",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Based on the laboratory inventory table, what is the total inventory value (volume multiplied by cost per milliliter) for Reagent B?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "€1000"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "€1250"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "€500"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "€750"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "€1500"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "To find the total inventory value for Reagent B, multiply its volume by its unit cost: $500\\text{ mL} \\times \\text{EUR }1.5\\text{/mL} = \\text{EUR }750$.",
+  "distractorRationale": {
+    "c": "Underestimates the value by miscalculating the product.",
+    "a": "Overestimates the value, which would correspond to 500 mL at €2.0/mL.",
+    "b": "Incorrect product calculation.",
+    "e": "Exceeds the correct total inventory value for Reagent B."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-003",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for total inventory value of Reagent B, with five currency values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Reagent B inventory value is volume 500 mL multiplied by unit cost 1.5 euros, totaling 750 euros."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "cost-calculation"
+  ],
+  "translations": {}
+}

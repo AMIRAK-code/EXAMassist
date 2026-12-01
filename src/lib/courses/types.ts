@@ -32,7 +32,7 @@ import type { SampleQuestion } from '@/lib/content/guides';
 /** Markdown with TeX: String.raw, so `\frac` stays `\frac`. */
 export const md = String.raw;
 
-export type CourseSlug = 'gre' | 'gmat' | 'bocconi' | 'bocconi-master' | 'tolc-i' | 'tolc-e' | 'tolc-f' | 'imat' | 'polito-physics-ii';
+export type CourseSlug = 'gre' | 'gmat' | 'bocconi' | 'bocconi-master' | 'tolc-i' | 'tolc-e' | 'tolc-f' | 'imat' | 'cent-s' | 'polito-physics-ii';
 
 /** The languages a course's own text can be written in. */
 export type CourseLang = 'en' | 'it';
@@ -141,6 +141,47 @@ export interface Unit {
   lessons: Lesson[];
 }
 
+export interface CourseSlide {
+  /** 1-based slide page number (1..N). */
+  page: number;
+  /** Unique kebab-case anchor slug within the deck. */
+  slug: string;
+  /** Unit slug in the paired course. */
+  unitSlug: string;
+  /** Optional lesson slug in that unit for one-click deep study. */
+  lessonSlug?: string;
+  /** Concise slide title. */
+  title: string;
+  /** One-line subtitle / framing takeaway under the slide title. */
+  subtitle: string;
+  /** Structured slide body in Markdown + KaTeX (bullets, tables, equations). */
+  bodyMd: string;
+  /** Highlighted formula, rule or exam-trap callout box (Markdown + KaTeX). */
+  keyBoxMd: string;
+  /** Concise revision / speaker notes below the slide frame (Markdown + KaTeX). */
+  notesMd: string;
+}
+
+export interface CourseSlideDeck {
+  title: string;
+  /** Search result <title>, at most 60 characters (TITLE_BUDGET). */
+  metaTitle: string;
+  /** Meta description, 50-160 characters. */
+  description: string;
+  /** Short Markdown introduction shown above the deck. */
+  introMd: string;
+  updatedOn: string;
+  slides: CourseSlide[];
+}
+
+export interface SlideDeckSummary {
+  slideCount: number;
+  title: string;
+  metaTitle: string;
+  description: string;
+  updatedOn: string;
+}
+
 export interface Course {
   slug: CourseSlug;
   title: string;
@@ -199,4 +240,10 @@ export interface Course {
     /** Per unit slug, a short line under the branch title ("24 questions"). */
     branchNotes?: Record<string, string>;
   };
+  /**
+   * Optional paired multi-page revision slide deck (/courses/<slug>/slides),
+   * exported to .course-data/slides.json at build time so its Markdown never
+   * enters the Worker bundle.
+   */
+  slideDeck?: CourseSlideDeck;
 }

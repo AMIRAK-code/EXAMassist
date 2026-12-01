@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-015",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "When the polynomial $P(x) = 2x^3 - kx^2 + 4x - 5$ is divided by $(x - 2)$, the remainder is $7$. What is the value of $k$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$5$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "By the Remainder Theorem, the remainder of the division of $P(x)$ by $(x - 2)$ is equal to $P(2)$. Evaluating $P(2)$: $P(2) = 2(2)^3 - k(2)^2 + 4(2) - 5 = 2(8) - 4k + 8 - 5 = 19 - 4k$. We are given that the remainder is $7$, so $19 - 4k = 7 \\implies 4k = 12 \\implies k = 3$.",
+  "distractorRationale": {
+    "a": "Results from arithmetic errors in evaluating powers of 2 or solving the linear equation for $k$.",
+    "b": "Arises from computational mistakes in constant combination.",
+    "d": "Results from sign reversal during transposition.",
+    "e": "Results from incorrect evaluation of $P(2)$."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question applying the Remainder Theorem to find an unknown coefficient in a cubic polynomial, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the remainder theorem, P(2) = 7 gives 16 - 4k + 8 - 5 = 7, leading to k = 3."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

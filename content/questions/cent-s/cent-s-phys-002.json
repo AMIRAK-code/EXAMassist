@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-002",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-quantities-vectors",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Hooke's law states that the restoring force of an ideal spring is given by $F = -kx$, where $x$ is displacement. What is the dimensional formula of the spring constant $k$ in terms of mass [$M$], length [$L$], and time [$T$]?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$[M][T^{-2}]$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$[M][L^{2}][T^{-2}]$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$[M][L^{-1}][T^{-2}]$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$[M][L][T^{-2}]$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$[M^{-1}][L][T^{-2}]$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "From $k = F / x$, the dimension of force $F$ is $[M][L][T^{-2}]$ and displacement $x$ is $[L]$. Dividing these yields $[M][L][T^{-2}] / [L] = [M][T^{-2}]$.",
+  "distractorRationale": {
+    "d": "This represents the dimension of force itself, $[M][L][T^{-2}]$, not $k$.",
+    "c": "This represents pressure or stress, $[M][L^{-1}][T^{-2}]$, not spring constant.",
+    "b": "This represents torque or energy, $[M][L^{2}][T^{-2}]$, not spring constant.",
+    "e": "This is an incorrect combination of dimensions that does not correspond to any standard mechanical quantity."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Hooke's law states that the restoring force of an ideal spring is given by F = -kx, where x is displacement. What is the dimensional formula of the spring constant k in terms of mass [M], length [L], and time [T]? [M][L][T^-2]. [M][T^-2]. [M][L^-1][T^-2]. [M][L^2][T^-2]. [M^-1][L][T^-2].",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Spring constant k = F/x has dimensions [M][L][T^-2] / [L] = [M][T^-2]."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "dimensions"
+  ],
+  "translations": {}
+}

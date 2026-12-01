@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-136",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Class $A$ has $15$ students with an average score of $80$. Class $B$ has $25$ students with an average score of $72$. What is the combined average score for all $40$ students in both classes?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$74.5$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$75.0$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$76.0$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$76.5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$77.0$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Combined total = $1200 + 1800 = 3000$. Total students = $40$. Combined average = $\\frac{3000}{40} = 75.0$.",
+  "distractorRationale": {
+    "a": "Calculates $74.5$ through arithmetic miscalculation.",
+    "c": "Takes a simple unweighted average ignoring class sizes.",
+    "d": "Calculates $76.5$ due to weight inversion.",
+    "e": "This choice proposes $77.0$, which results from misapplying the condition or calculation in the problem."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Class A has 15 students with mean 80; Class B has 25 students with mean 72. Find the combined mean for all 40 students. The choices are 74.5, 75.0, 76.0, 76.5, and 77.0.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Total points = 15*80 + 25*72 = 1200 + 1800 = 3000, divided by 40 students gives 75.0."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

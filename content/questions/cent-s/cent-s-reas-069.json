@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-069",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the average passenger-kilometers per scheduled train for Corridor 3 (expressed in thousands of passenger-km per train, rounded to the nearest integer)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "83 thousand"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "75 thousand"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "95 thousand"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "60 thousand"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "120 thousand"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "For Corridor 3, passenger-kilometers = 250 million $(250,000,000)$ and scheduled trains = 3000. Dividing gives $250,000,000 \\div 3000 = 83,333.3$ km per train, which is approximately 83 thousand.",
+  "distractorRationale": {
+    "d": "Underestimates passenger-km per train.",
+    "b": "Incorrect division result.",
+    "c": "Overestimates the ratio.",
+    "e": "Significantly exceeds the correct passenger-km per train calculation."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-005",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for passenger-km per scheduled train for Corridor 3, with five thousand-unit choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Corridor 3 average passenger-km per scheduled train is 250 million divided by 3000, rounding to 83 thousand."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "ratios"
+  ],
+  "translations": {}
+}

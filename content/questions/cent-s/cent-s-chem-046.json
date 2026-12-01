@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-046",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "For a reaction with the rate law $v = k[\\text{A}]^2[\\text{B}]$, what happens to the reaction rate if the concentration of $\\text{A}$ is tripled and the concentration of $\\text{B}$ is halved?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The rate decreases by a factor of $2$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The rate increases by a factor of $1.5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The rate increases by a factor of $3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "The rate increases by a factor of $4.5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The rate increases by a factor of $9$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The initial rate law is $v = k[\\text{A}]^2[\\text{B}]$. When $[\\text{A}]$ is tripled ($3[\\text{A}]$) and $[\\text{B}]$ is halved ($0.5[\\text{B}]$), the new rate $v'$ is given by $v' = k(3[\\text{A}])^2(0.5[\\text{B}]) = k \\cdot 9[\\text{A}]^2 \\cdot 0.5[\\text{B}] = 4.5 \\cdot k[\\text{A}]^2[\\text{B}] = 4.5v$. Thus, the rate increases by a factor of $4.5$.",
+  "distractorRationale": {
+    "b": "This assumes a linear scaling of $3$ divided by $2$, ignoring the second-order exponent on reactant $\\text{A}$.",
+    "c": "This incorrectly treats the overall reaction as first order or cancels the concentration changes.",
+    "e": "This squares the $3$ for $\\text{A}$ ($9$) but forgets to account for the halving of concentration for reactant $\\text{B}$.",
+    "a": "This assumes the rate decreases, whereas tripling a squared term outweighs halving a linear term."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "For rate law v = k[A]^2[B], what happens to the rate if [A] is tripled and [B] is halved? Options show rate multiplier factors.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For v = k[A]^2[B], tripling [A] multiplies rate by 3^2 = 9 and halving [B] multiplies rate by 0.5, yielding an overall rate increase by a factor of 9 * 0.5 = 4.5."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "kinetics",
+    "rate-laws"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-134",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A dataset consists of the salaries of $5$ employees: €2,000, €2,200, €2,400, €2,600, and €12,000. Which of the following statements correctly compares the mean and the median of this dataset?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The mean is less than the median because the outlier is larger than the rest."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The median is greater than the mean because the outlier pulls the median upward."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Both the mean and the median are equal to each other."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Neither the mean nor the median can be determined without more data."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The mean is greater than the median because the distribution is right-skewed by the outlier."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "The median is €2,400 and the mean is €4,240. Since €4,240 $>$ €2,400 (or $4240 > 2400$), the mean exceeds the median due to the high positive outlier.",
+  "distractorRationale": {
+    "b": "Mistakenly claims the median is pulled upward more than the mean.",
+    "c": "Assumes a symmetric distribution.",
+    "a": "Incorrectly asserts the mean is smaller.",
+    "d": "Falsely claims insufficient data."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Compare the mean and median for employee salaries: €2,000, €2,200, €2,400, €2,600, and €12,000. The choices describe their relative magnitudes and skewness.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The large outlier 12000 pulls the mean higher than the median, making the distribution right-skewed."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-111",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "In how many different ways can $5$ people be seated in a row of $5$ chairs?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$24$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$60$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$120$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$240$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$720$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The number of ways to arrange $5$ distinct people in a linear row of $5$ chairs is given by $5! = 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 120$.",
+  "distractorRationale": {
+    "a": "Results from calculating $4! = 24$ instead of $5!$.",
+    "b": "Results from calculating $60$ due to arithmetic miscalculation.",
+    "d": "Results from calculating $2 \\times 5! = 240$ incorrectly.",
+    "e": "Results from calculating $6! = 720$ instead of $5!$."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "In how many different ways can 5 people be seated in a row of 5 chairs? Options: 24, 60, 120, 240, 720.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "number of linear arrangements of 5 people is 5! = 120"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "combinatorics-prob"
+  ],
+  "translations": {}
+}

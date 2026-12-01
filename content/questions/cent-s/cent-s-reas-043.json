@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-043",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If today is Wednesday, what day of the week will it be exactly $100$ days from today?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Tuesday"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Thursday"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Friday"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Saturday"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Monday"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "A week has $7$ days. To find the day of the week after $100$ days, we calculate $100 \\pmod 7$. Since $100 = 14 \\times 7 + 2$, the remainder is $2$. Moving forward $2$ days from Wednesday: Wednesday plus $1$ day is Thursday, and plus $2$ days is Friday.",
+  "distractorRationale": {
+    "e": "Arises from miscalculating the modular arithmetic remainder as $5$ instead of $2$.",
+    "a": "Results from subtracting the remainder rather than adding it forward.",
+    "b": "Represents adding only $1$ day instead of the correct modular remainder.",
+    "d": "Obtained by miscounting the remainder offset from Wednesday."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "If today is Wednesday, what day of the week will it be exactly 100 days from today? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Since 100 = 14 * 7 + 2, 100 days from today advances the weekday by 2 days. Wednesday plus 2 days is Friday, matching option C."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "modular-arithmetic"
+  ],
+  "translations": {}
+}

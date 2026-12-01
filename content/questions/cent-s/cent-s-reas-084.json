@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-084",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the percentage increase in R&D spend from Q1 to Q4?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "25.0%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "30.0%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "37.5%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "45.0%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "50.0%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "R&D spend in Q1 is 120 and in Q4 is 165. The absolute increase is $165 - 120 = 45$. Dividing the increase by the initial Q1 value gives $\\frac{45}{120} = \\frac{3}{8} = 0.375$, which is 37.5 per cent.",
+  "distractorRationale": {
+    "a": "25.0% corresponds to an increase of 30 rather than 45.",
+    "d": "45.0% confuses the absolute increase of 45 with a percentage.",
+    "b": "30.0% underestimates the percentage growth from 120 to 165.",
+    "e": "50.0% would require Q4 R&D to be 180 instead of 165."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-010",
+    "version": 1
+  },
+  "accessibilityText": "A question about R&D spend growth. It asks for the percentage increase in R&D spend from Q1 to Q4. The choices are 25.0%, 37.5%, 45.0%, 30.0%, and 50.0% in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "R&D spend grows from 120 in Q1 to 165 in Q4. Percentage increase = (165 - 120) / 120 * 100% = 45 / 120 * 100% = 37.5%, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

@@ -11,6 +11,7 @@ import { politoTilAConfig } from './configs/polito-til-a';
 import { politoTilIConfig } from './configs/polito-til-i';
 import { tolcEConfig } from './configs/tolc-e';
 import { imatConfig } from './configs/imat';
+import { centSConfig } from './configs/cent-s';
 import { tolcFConfig } from './configs/tolc-f';
 import { tolcIConfig } from './configs/tolc-i';
 
@@ -40,6 +41,7 @@ export const EXAM_CONFIGS: readonly ExamConfig[] = [
   tolcEConfig,
   tolcFConfig,
   tolcIConfig,
+  centSConfig,
   imatConfig,
 ];
 
@@ -239,6 +241,20 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     metaDescription: 'From 2027/28 PoliTo replaces the TIL with CISIA tests taken in person: TOLC for national candidates, CEnT-S for international ones. What is confirmed so far.',
     audiences: ['undergraduate'],
     configKeys: ['polito-til-i', 'polito-til-a'],
+    otherRoutes: [
+      {
+        programme: 'Bachelor’s programmes taught in English (from 2027/28, international route)',
+        audience: 'undergraduate',
+        configKey: 'cent-s',
+        note: 'From 2027/28 Politecnico di Torino replaces its TIL tests with CISIA tests taken in person (@UNI), using the CEnT-S for international candidates applying to English-taught programmes.',
+      },
+      {
+        programme: 'Bachelor’s programmes taught in Italian (from 2027/28, national route)',
+        audience: 'undergraduate',
+        configKey: 'tolc-i',
+        note: 'From 2027/28 Politecnico di Torino uses CISIA TOLC tests taken in person (@UNI) for national candidates; check PoliTo’s 2027/28 admission call when published for the exact variant and threshold.',
+      },
+    ],
     order: 8,
   },
   {
@@ -256,6 +272,19 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     order: 9,
   },
   {
+    slug: 'cisia-cent-s',
+    name: 'CISIA CEnT-S',
+    shortName: 'CEnT-S',
+    label: 'CEnT-S',
+    publisher: 'CISIA',
+    tagline:
+      'CISIA’s unified English-language entrance test for English-taught degrees in sciences, engineering, economics, pharmacy and biology at Italian universities: 65 questions across six timed sections in 140 minutes (+1 / 0 / −0.25).',
+    metaDescription: 'CISIA CEnT-S exam preparation: free interactive course, 70-page slide deck, 500+ practice questions, 65-question mock simulation and 2026/27 syllabus.',
+    audiences: ['undergraduate'],
+    configKeys: ['cent-s'],
+    order: 10,
+  },
+  {
     slug: 'imat',
     name: 'IMAT',
     shortName: 'IMAT',
@@ -267,7 +296,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
     metaDescription: 'IMAT preparation for Medicine in Italy: free course, 60-question simulation, worked samples, +1.5/−0.4 scoring and official MUR rules for 2026/27–2027/28.',
     audiences: ['undergraduate'],
     configKeys: ['imat'],
-    order: 10,
+    order: 11,
   },
 ];
 
@@ -301,7 +330,7 @@ export const DRAFT_EXAM_HUBS: readonly ExamHub[] = [
         note: 'SAA appears to run its own selection for its MBA programmes. Whether it asks for or accepts a GMAT or GRE score is unverified; until SAA’s own pages are read, no test is linked here.',
       },
     ],
-    order: 11,
+    order: 12,
   },
 ];
 

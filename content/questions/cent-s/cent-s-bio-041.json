@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-041",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-division-genetics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A man with blood type AB and a woman with blood type O have a child. What are the possible blood types of their offspring?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Type A, Type B, Type AB, or Type O"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Type A, Type B, or Type AB"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Only AB"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Only Type O"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Type A or Type B"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "A person with blood type AB has genotype $I^AI^B$, and a person with blood type O has genotype $ii$. The man can contribute either $I^A$ or $I^B$ allele, while the woman contributes an $i$ allele. Thus, offspring will have genotypes $I^Ai$ (Type A) or $I^Bi$ (Type B).",
+  "distractorRationale": {
+    "c": "Incorrectly assumes codominant alleles are passed together or mask the recessive O allele entirely.",
+    "b": "Includes Type AB, which would require both parents to contribute dominant alleles ($I^A$ and $I^B$), impossible with a Type O parent ($ii$).",
+    "d": "Assumes Type O is dominant or ignores the dominant $I^A$ and $I^B$ alleles from the father.",
+    "a": "Includes Type AB and Type O, both of which are genetically impossible given an AB parent and an O parent."
+  },
+  "estimatedSeconds": 80,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for possible blood types of children born from an AB father and an O mother, with five choices ranging from only AB, Type A or Type B, to all four blood groups.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "A type AB parent (IAIB) and a type O parent (ii) produce only IAi (Type A) or IBi (Type B) children."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "division-genetics"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-049",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the exothermic equilibrium reaction: $\\text{N}_2(g) + 3\\text{ H}_2(g) \\rightleftharpoons 2\\text{ NH}_3(g) + \\text{heat}$. Which change will shift the equilibrium position to the left (favoring reactants)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Increasing the concentration of nitrogen ($\\text{N}_2$)"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Increasing the total system pressure"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Adding a suitable iron catalyst"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Removing ammonia ($\\text{NH}_3$) as it forms"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Increasing the reaction temperature"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "According to Le Chatelier's principle, since the forward reaction is exothermic (releases heat), heat can be treated as a product. Increasing the reaction temperature adds thermal energy to the system, causing the equilibrium to shift in the endothermic direction (to the left) to absorb the excess heat.",
+  "distractorRationale": {
+    "a": "Increasing reactant concentration ($\\text{N}_2$) shifts equilibrium to the right to consume the added reactant.",
+    "b": "Increasing pressure shifts equilibrium toward the side with fewer moles of gas (the right side, $2$ moles vs $4$ moles).",
+    "c": "A catalyst increases reaction rates equally in both directions without shifting the equilibrium position.",
+    "d": "Removing a product ($\\text{NH}_3$) shifts the equilibrium to the right to replace the removed substance."
+  },
+  "estimatedSeconds": 80,
+  "stimulusRef": null,
+  "accessibilityText": "Consider exothermic N2 + 3 H2 <=> 2 NH3 + heat. Which change shifts equilibrium to the left? Options describe stress conditions.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For exothermic reaction N2 + 3H2 rightleftharpoons 2NH3 + heat, increasing temperature adds heat, shifting equilibrium to the left favoring reactants per Le Chatelier principle."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "equilibrium",
+    "le-chateliers-principle"
+  ],
+  "translations": {}
+}

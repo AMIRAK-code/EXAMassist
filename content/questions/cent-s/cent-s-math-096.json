@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-096",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of $x$ that satisfies $\\log_3(x) + \\log_9(x) = 6$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$9$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$27$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$81$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$243$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$729$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Change the base of the second logarithmic term to base $3$: $\\log_9(x) = \\frac{\\log_3(x)}{\\log_3(9)} = \\frac{1}{2} \\log_3(x)$. The equation becomes $\\log_3(x) + \\frac{1}{2}\\log_3(x) = 6$, which simplifies to $\\frac{3}{2}\\log_3(x) = 6$. Multiplying by $\\frac{2}{3}$ gives $\\log_3(x) = 4$. Converting to exponential form yields $x = 3^4 = 81$.",
+  "distractorRationale": {
+    "a": "Results from evaluating $3^2 = 9$ due to exponent miscalculation.",
+    "b": "Results from evaluating $3^3 = 27$ instead of $3^4$.",
+    "d": "Results from evaluating $3^5 = 243$ due to arithmetic counting error.",
+    "e": "Results from evaluating $3^6 = 729$ by missing the coefficient $\\frac{3}{2}$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the value of x that satisfies log base 3 of x plus log base 9 of x equals 6? Options: 9, 27, 81, 243, 729.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "converting log_9(x) to (1/2)log_3(x) gives (3/2)log_3(x) = 6, so log_3(x) = 4 and x = 81"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

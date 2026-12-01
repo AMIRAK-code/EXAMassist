@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-024",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the sum of all solutions to the absolute value equation $|2x - 5| = 3$? ",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$5$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$6$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$8$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The absolute value equation $|2x - 5| = 3$ splits into two linear equations: $2x - 5 = 3$ or $2x - 5 = -3$. Solving the first: $2x = 8 \\implies x = 4$. Solving the second: $2x = 2 \\implies x = 1$. The solutions are $x = 4$ and $x = 1$. Their sum is $4 + 1 = 5$.",
+  "distractorRationale": {
+    "a": "Results from finding only one solution or making arithmetic errors.",
+    "b": "Results from averaging the solutions instead of summing them.",
+    "d": "Results from arithmetic errors in linear equation solving.",
+    "e": "Results from adding incorrect root values."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A question finding the sum of solutions to an absolute value equation, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The equations 2x - 5 = 3 and 2x - 5 = -3 yield solutions x = 4 and x = 1, whose sum is 5."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

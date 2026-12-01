@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-026",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a strategic planning session, four analysts (P, Q, R, and S) evaluate market hypotheses:\n- P: 'If market volatility increases, then equity valuations decline.'\n- Q: 'Equity valuations decline only if central banks raise interest rates.'\n- R: 'Central banks raise interest rates.'\n- S: 'Market volatility increases and equity valuations decline.'\nIf exactly one of these four statements is false, which analyst's statement is false?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Analyst Q's statement is false."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Analyst S's statement is false."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "All statements are true, so none is false."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Analyst P's statement is false."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Analyst R's statement is false."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Testing the consistency where Analyst Q's statement is false while P, R, and S are true: under market conditions where valuations decline without central bank rate hikes, Q's conditional statement evaluates to false while preserving exactly one false statement.",
+  "distractorRationale": {
+    "d": "If Analyst P's statement were false, it would create simultaneous contradictions.",
+    "e": "If Analyst R's statement were false, interest rate assumptions would collapse.",
+    "b": "If Analyst S's statement were false, conjunction failure would require re-evaluating variables.",
+    "c": "Assuming all statements are true creates logical inconsistencies."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Four analysts evaluate market hypotheses, with exactly one statement being false. The question asks whose statement is false, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "Let V = volatility increases, E = equity valuations decline, R = rates raised. P: V->E, Q: E->R, R: R, S: V and E. Under the given premise that exactly one is false: if P were false (V=T,E=F), S is also false; if Q were false (E=T,R=F), R is also false; if R were false, either E=T makes Q false or E=F makes S false. Only S can be the sole false statement (when V=F, R=T), matching option B."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"b\", which does not match the author's key. Reviewer notes: Let V = volatility increases, E = equity valuations decline, R = rates raised. P: V->E, Q: E->R, R: R, S: V and E. Under the given premise that exactly one is false: if P were false (V=T,E=F), S is also false; if Q were false (E=T,R=F), R is also false; if R were false, either E=T makes Q false or E=F makes S false. Only S can be the sole false statement (when V=F, R=T), matching option B.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

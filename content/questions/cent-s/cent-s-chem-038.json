@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-chem-038",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "A gaseous hydrocarbon ($\\text{C}_x\\text{H}_y$) undergoes complete combustion with excess oxygen, producing $88\\text{ g}$ of $\\text{CO}_2$ and $54\\text{ g}$ of $\\text{H}_2\\text{O}$. What is the empirical formula of the hydrocarbon? (Atomic masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16$)",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\text{C}_2\\text{H}_4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\text{C}_2\\text{H}_6$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\text{C}_4\\text{H}_{10}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\text{C}_3\\text{H}_8$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\text{CH}_4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Moles of $\\text{CO}_2$ produced = $88\\text{ g} / 44\\text{ g/mol} = 2.0\\text{ mol}$, meaning there are $2.0\\text{ moles}$ of carbon atoms. Moles of $\\text{H}_2\\text{O}$ produced = $54\\text{ g} / 18\\text{ g/mol} = 3.0\\text{ mol}$, meaning there are $3.0 \\times 2 = 6.0\\text{ moles}$ of hydrogen atoms. The mole ratio of $\\text{C} : \\text{H}$ is $2.0 : 6.0 = 1 : 3$, yielding the empirical formula $\\text{C}_2\\text{H}_6$ (ethane).",
+  "distractorRationale": {
+    "e": "Methane would produce only $1\\text{ mol}$ of $\\text{CO}_2$ and $2\\text{ mol}$ of $\\text{H}_2\\text{O}$ per mole burned.",
+    "a": "Ethene would produce $2\\text{ mol}$ of $\\text{CO}_2$ and $2\\text{ mol}$ of $\\text{H}_2\\text{O}$ ($36\\text{ g}$).",
+    "d": "Propane would produce $3\\text{ mol}$ of $\\text{CO}_2$ ($132\\text{ g}$) and $4\\text{ mol}$ of $\\text{H}_2\\text{O}$ ($72\\text{ g}$).",
+    "c": "Butane would produce $4\\text{ mol}$ of $\\text{CO}_2$ ($176\\text{ g}$) and $5\\text{ mol}$ of $\\text{H}_2\\text{O}$ ($90\\text{ g}$)."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "A gaseous hydrocarbon undergoes complete combustion producing 88 g of CO2 and 54 g of H2O. What is its empirical formula? Options show various hydrocarbon formulas.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": false,
+      "workingNotes": "88 g CO2 equals 2 mol CO2 (2 mol C) and 54 g H2O equals 3 mol H2O (6 mol H), giving a simplest whole-number ratio of C:H = 1:3 (CH3), whereas option b gives C2H6."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "The independent solver agreed with the key but found a SECOND defensible answer, so the item is ambiguous regardless of which answer was intended. 88 g CO2 (2 mol C) and 54 g H2O (6 mol H) give a C:H ratio of 2:6 = 1:3, so the true empirical formula is CH3, which is absent from the options; option b (C2H6) is the molecular formula rather than the empirical formula.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "combustion"
+  ],
+  "translations": {}
+}

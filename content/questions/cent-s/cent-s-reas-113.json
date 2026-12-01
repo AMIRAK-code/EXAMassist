@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-113",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a university department, the average score of 25 students on a midterm exam was 72. When the scores of 5 late-submitting students were added, the overall average score for all 30 students became 74. What was the average score of the 5 late students?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "78"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "80"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "82"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "84"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "86"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The total score of the initial 25 students is $25 \\times 72 = 1800$. The total score of all 30 students is $30 \\times 74 = 2220$. The sum of the scores for the 5 late students is the difference: $2220 - 1800 = 420$. Therefore, the average score of the 5 late students is $420 / 5 = 84$.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 84.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for 84.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 84.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for 84."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A word problem asking for the average score of 5 additional students given the initial average of 25 students and the combined average of all 30 students, with five numerical scores in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Initial sum = 25 * 72 = 1800. Total sum for 30 students = 30 * 74 = 2220. Sum of 5 late students = 2220 - 1800 = 420. Their average = 420 / 5 = 84, uniquely matching option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

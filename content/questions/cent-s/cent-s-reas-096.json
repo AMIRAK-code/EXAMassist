@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-096",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Between which two consecutive months was the absolute increase in enzyme output the largest?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Month 2 to Month 3"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Month 3 to Month 4"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The absolute increase is identical across all monthly intervals"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Month 1 to Month 2"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Month 4 to Month 5"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Calculate the monthly increases in enzyme output: Month 1 to 2 is $350 - 300 = 50$; Month 2 to 3 is $400 - 350 = 50$; Month 3 to 4 is $450 - 400 = 50$; Month 4 to 5 is $500 - 450 = 50$; Month 5 to 6 is $550 - 500 = 50$. The absolute increase is identical (50 kg) across every consecutive monthly interval.",
+  "distractorRationale": {
+    "d": "Month 1 to 2 has an increase of 50 kg, but this is equal to all other intervals.",
+    "a": "Month 2 to 3 increase is 50 kg, matching every other interval.",
+    "b": "Month 3 to 4 increase is 50 kg.",
+    "e": "Month 4 to 5 increase is 50 kg."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-014",
+    "version": 1
+  },
+  "accessibilityText": "A question about enzyme output increments. It asks between which consecutive months the absolute increase in output was largest. The choices are Month 1 to 2, Month 2 to 3, Month 3 to 4, Month 4 to 5, and identical across all intervals in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Consecutive monthly enzyme output increases: M1->M2=350-300=50, M2->M3=400-350=50, M3->M4=450-400=50, M4->M5=500-450=50, M5->M6=550-500=50. All intervals increase by 50 kg, option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

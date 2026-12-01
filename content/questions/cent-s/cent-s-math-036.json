@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-036",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the solution set of the quadratic inequality $x^2 - 5x + 6 \\leq 0$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$[2, 3]$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$(-2, -3)$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x \\leq 2$ or $x \\geq 3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$(2, 3)$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$(-3, -2)$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "To solve $x^2 - 5x + 6 \\leq 0$, first factor the quadratic expression: $(x - 2)(x - 3) \\leq 0$. The roots of the corresponding equation are $x = 2$ and $x = 3$. Since the parabola opens upward and we require the expression to be less than or equal to zero, the solution lies between the two roots inclusively, giving the closed interval $[2, 3]$.",
+  "distractorRationale": {
+    "c": "Incorrectly selects the exterior regions where the quadratic is positive.",
+    "b": "Uses incorrect negative signs for the roots.",
+    "e": "Swaps signs and uses open parentheses instead of closed brackets.",
+    "d": "Uses open parentheses, excluding the boundary points where the quadratic equals zero."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "What is the solution set of the quadratic inequality x^2 - 5x + 6 <= 0? The choices are in the order shown: [2, 3], x <= 2 or x >= 3, (-2, -3), (-3, -2), and (2, 3).",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Factoring x^2 - 5x + 6 <= 0 gives (x - 2)(x - 3) <= 0; since the quadratic opens upward, it is non-positive on the closed interval [2, 3], uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "quadratic-inequality"
+  ],
+  "translations": {}
+}

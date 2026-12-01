@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-125",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A store sells laptops. During a promotion, the price of a laptop is discounted by 25%, making its sale price €600. What was the original price of the laptop before the discount?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "€750"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "€900"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "€800"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "€700"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "€850"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "A 25% discount means the sale price is $100\\% - 25\\% = 75\\%$ of the original price. Let $P$ be the original price. We have $0.75P = EUR 600$. Solving for $P$ gives $P = 600 / 0.75 = EUR 800$.",
+  "distractorRationale": {
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for €800.",
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for €800.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for €800.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for €800."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A percentage reverse calculation problem asking for the original price of a laptop given its sale price and discount percentage, with five currency values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "After a 25% discount, the sale price is 75% of the original price P. Thus 0.75P = 600, so P = 600 / 0.75 = €800, matching only option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

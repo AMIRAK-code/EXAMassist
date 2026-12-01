@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-038",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the solution set of the inequality $\\frac{x^2 - 9}{x - 2} > 0$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2 < x < 3$ or $x > 3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$-3 \\leq x \\leq 3$ and $x \\neq 2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x < -3$ or $2 < x < 3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$-3 < x < 2$ or $x > 3$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x < -3$ or $x > 3$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Factor the numerator: $\\frac{(x - 3)(x + 3)}{x - 2} > 0$. The critical points where the expression is zero or undefined are $x = -3$, $x = 2$, and $x = 3$. Testing intervals using test values yields that the expression is positive on $-3 < x < 2$ and $x > 3$.",
+  "distractorRationale": {
+    "c": "Reverses the sign intervals by misinterpreting factor signs.",
+    "b": "Includes closed interval bounds where the expression equals zero or is undefined.",
+    "a": "Misses the negative interval region.",
+    "e": "Misses the interval $-3 < x < 2$ where the product of negative terms over negative denominator is positive."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the solution set of the inequality (x^2 - 9)/(x - 2) > 0? The choices are in the order shown: -3 < x < 2 or x > 3, x < -3 or 2 < x < 3, -3 <= x <= 3 and x != 2, 2 < x < 3 or x > 3, and x < -3 or x > 3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Factoring (x^2 - 9)/(x - 2) > 0 gives (x - 3)(x + 3)/(x - 2) > 0 with critical points -3, 2, 3; sign testing yields positive values on -3 < x < 2 or x > 3, uniquely matching option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "rational-inequality"
+  ],
+  "translations": {}
+}

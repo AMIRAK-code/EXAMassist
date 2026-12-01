@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-005",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-quantities-vectors",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Two perpendicular vectors $\\vec{A}$ and $\\vec{B}$ have magnitudes of $6\\,\\mathrm{units}$ and $8\\,\\mathrm{units}$ respectively. What is the magnitude of their vector sum $\\vec{R} = \\vec{A} + \\vec{B}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$14\\,\\mathrm{units}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$48\\,\\mathrm{units}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$10\\,\\mathrm{units}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$100\\,\\mathrm{units}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2\\,\\mathrm{units}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Since the vectors are perpendicular, the Pythagorean theorem applies: $R = \\sqrt{A^{2} + B^{2}} = \\sqrt{6^{2} + 8^{2}} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\,\\mathrm{units}$.",
+  "distractorRationale": {
+    "e": "This results from subtracting the magnitudes ($8 - 6$), which applies to vectors in opposite directions.",
+    "a": "This results from adding the magnitudes ($6 + 8$), which applies to vectors in the exact same direction.",
+    "b": "This results from multiplying the magnitudes ($6 \\times 8$), which is incorrect for vector addition.",
+    "d": "This results from squaring the sum or miscalculating the square root."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "Two perpendicular vectors A and B have magnitudes of 6 units and 8 units respectively. What is the magnitude of their vector sum R = A + B? 2 units. 10 units. 14 units. 48 units. 100 units.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For perpendicular vectors, magnitude of sum is sqrt(6^2 + 8^2) = 10 units."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "vectors"
+  ],
+  "translations": {}
+}

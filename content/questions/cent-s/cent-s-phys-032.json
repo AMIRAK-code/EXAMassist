@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-032",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "A small block of mass $m = 2.0\\,\\mathrm{kg}$ slides from rest down a frictionless circular loop-the-loop track of radius $R = 1.0\\,\\mathrm{m}$. From what minimum release height $h$ (measured from the bottom of the loop) must the block start so that it just maintains contact with the track at the very top of the loop?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2.5\\,\\mathrm{m}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2.0\\,\\mathrm{m}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3.0\\,\\mathrm{m}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$3.5\\,\\mathrm{m}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.5\\,\\mathrm{m}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "At the highest point of the loop, for the block to just maintain contact, the normal force becomes zero, and gravity alone provides the centripetal force: $mg = \\frac{m v_{\\text{top}}^2}{R} \\implies v_{\\text{top}}^2 = gR$. By conservation of mechanical energy between the release point at height $h$ and the top of the loop (where height is $2R$), we have $mgh = mg(2R) + \\frac{1}{2} m v_{\\text{top}}^2$. Substituting $v_{\\text{top}}^2 = gR$: $mgh = 2mgR + \\frac{1}{2}mgR = \\frac{5}{2}mgR$. Canceling $m$ and $g$ gives $h = 2.5 R$. With $R = 1.0\\,\\mathrm{m}$, the minimum height is $h = 2.5 \\times 1.0 = 2.5\\,\\mathrm{m}$.",
+  "distractorRationale": {
+    "e": "Setting release height equal to $1.5R$ by failing to account for the kinetic energy required at the top of the loop.",
+    "b": "Equating release height to twice the radius $2R$ without accounting for centripetal requirements.",
+    "c": "Using $3R$ due to rounding or miscalculating the fractional kinetic energy term.",
+    "d": "Adding extra height terms or confusing diameter with radius."
+  },
+  "estimatedSeconds": 120,
+  "stimulusRef": null,
+  "accessibilityText": "A 2.0 kg block slides on a loop-the-loop of radius 1.0 m. The choices in the order shown are 1.5 m, 2.0 m, 2.5 m, 3.0 m, and 3.5 m.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "To maintain contact at the top of the loop (height 2R), minimum speed satisfies mg = m * v^2 / R so v^2 = gR. By energy conservation, mgh = mg(2R) + 0.5 * m * gR = 2.5 mgR, giving h = 2.5 * 1.0 = 2.5 m, matching option a uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

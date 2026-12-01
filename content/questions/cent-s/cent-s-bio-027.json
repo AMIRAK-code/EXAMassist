@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-027",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-cells",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the primary biological purpose of fermentation (such as lactic acid or alcoholic fermentation) in cells deprived of oxygen?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "To produce large quantities of ATP through the mitochondrial electron transport chain."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "To regenerate $\\mathrm{NAD^+}$ from $\\mathrm{NADH}$ so that glycolysis can continue producing ATP anaerobically."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "To transport pyruvate molecules across the nuclear envelope into the nucleolus."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "To convert toxic carbon dioxide gas directly into glucose monomers."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "To synthesize complex proteins from free amino acids in the absence of ribosomes."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Under anaerobic conditions, oxygen cannot act as the final electron acceptor, halting oxidative phosphorylation. Fermentation pathways oxidize $\\mathrm{NADH}$ back to $\\mathrm{NAD^+}$ by transferring electrons to organic molecules (like pyruvate or acetaldehyde), allowing glycolysis to sustain a minimal supply of ATP.",
+  "distractorRationale": {
+    "a": "Fermentation yields far less ATP than aerobic respiration and does not utilize the electron transport chain.",
+    "d": "Fermentation produces carbon dioxide in alcoholic fermentation, but does not convert $\\mathrm{CO_2}$ into glucose.",
+    "c": "Pyruvate remains in the cytoplasm for fermentation rather than entering the nucleus.",
+    "e": "Ribosomes are always required for protein synthesis; fermentation does not synthesize proteins."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A question on the purpose of fermentation, with five choices covering NAD+ regeneration for glycolysis, ATP production via electron transport, carbon dioxide conversion, pyruvate transport, and protein synthesis.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Without oxygen as a terminal electron acceptor, the electron transport chain halts and NADH accumulates. Fermentation transfers electrons from NADH onto pyruvate (or acetaldehyde) to regenerate NAD+, allowing glycolysis to continue producing a net 2 ATP per glucose anaerobically."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "cents-bio-cells"
+  ],
+  "translations": {}
+}

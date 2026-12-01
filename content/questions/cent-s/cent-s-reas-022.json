@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-022",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An environmental agency enforces the regulation: 'An industrial plant qualifies for a green tax credit only if it reduces carbon emissions by at least forty percent and installs renewable backup generators.' A plant reduced carbon emissions by forty-five percent, but did not install renewable backup generators. What is the tax credit qualification status of this plant?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The plant qualifies for the green tax credit."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The plant is granted a partial tax credit."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Qualification status is indeterminate because emission reduction exceeded the threshold."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "The plant is placed on administrative review."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The plant does not qualify for the green tax credit."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Qualification requires both emission reduction and backup generators. Since backup generators were not installed, the required conjunction is false, meaning the plant does not qualify.",
+  "distractorRationale": {
+    "a": "This assumes exceeding the emission target alone is sufficient, ignoring backup generators.",
+    "c": "This claims uncertainty, overlooking the fact that failing a necessary condition disqualifies the plant.",
+    "b": "This introduces a partial credit policy not supported by the binary qualification rule.",
+    "d": "This creates an administrative review status not present in the regulation."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "An environmental regulation states plants qualify for a green tax credit only if they reduce carbon emissions by at least forty percent and install renewable backup generators. Given a plant meeting emissions but lacking backup generators, the question asks for its qualification status, with five choices in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The rule Q -> (C >= 40% and R) makes both conditions necessary for Q. Since the plant did not install renewable backup generators (R is false), the conjunction fails and by modus tollens not Q holds, so the plant does not qualify (option E)."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

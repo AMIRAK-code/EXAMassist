@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-127",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Three friends—Alice, Bob, and Charlie—share a prize pool of €1,200. Alice receives twice as much as Bob, and Charlie receives three times as much as Bob. How much money does Alice receive?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "€400"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "€300"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "€200"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "€800"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "€600"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Let Bob's share be $b$. Then Alice's share is $2b$ and Charlie's share is $3b$. The total sum is $b + 2b + 3b = 6b = EUR 1,200$. Solving for $b$ gives $b = EUR 200$. Alice receives $2b = 2 \\times EUR 200 = EUR 400$.",
+  "distractorRationale": {
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for €400.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for €400.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for €400.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for €400."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A proportional division word problem asking for Alice's share of a prize pool given relative proportions, with five currency values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Let Bob = B; then Alice = 2B and Charlie = 3B. Total B + 2B + 3B = 6B = 1200, so B = €200 and Alice = 2 * 200 = €400, matching only option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

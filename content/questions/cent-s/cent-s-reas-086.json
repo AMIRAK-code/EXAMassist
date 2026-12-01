@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-086",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the total cumulative outflow from the reservoir across the entire five-year period from 2022 to 2026?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "1,250 million cubic metres"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "1,220 million cubic metres"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "1,300 million cubic metres"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "1,180 million cubic metres"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "1,200 million cubic metres"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Sum the outflow figures for all five years: $210 + 250 + 230 + 290 + 240$. Adding these values gives $210 + 250 = 460$; $460 + 230 = 690$; $690 + 290 = 980$; $980 + 240 = 1,220$ million cubic metres.",
+  "distractorRationale": {
+    "e": "1,200 is 20 below the exact sum, resulting from a minor addition error.",
+    "a": "1,250 overestimates the total by adding extra volume not supported by the chart.",
+    "d": "1,180 is too low and misses one of the annual outflow increments.",
+    "c": "1,300 overstates total outflow by rounding up all yearly values."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-011",
+    "version": 1
+  },
+  "accessibilityText": "A question about total outflow. It asks for the cumulative outflow across the five-year period. The choices are 1,220 million cubic metres, 1,200 million cubic metres, 1,250 million cubic metres, 1,180 million cubic metres, and 1,300 million cubic metres in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Sum annual outflows from 2022 to 2026: 210 + 250 + 230 + 290 + 240 = 1,220 million cubic metres, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

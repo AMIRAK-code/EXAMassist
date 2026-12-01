@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-128",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a course, homework counts for $20\\%$, midterms for $30\\%$, and the final exam for $50\\%$. A student scores $85$ on homework, $70$ on midterms, and $80$ on the final exam. What is the student's weighted final score?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$77.0$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$78.0$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$79.0$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$80.0$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$81.5$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Calculating the weighted mean: $85(0.20) + 70(0.30) + 80(0.50) = 17.0 + 21.0 + 40.0 = 78.0$.",
+  "distractorRationale": {
+    "c": "Calculates $79.0$ through weight misallocation.",
+    "d": "Calculates $80.0$ by taking a simple unweighted mean.",
+    "e": "Arrives at $81.5$ due to an arithmetic overestimation.",
+    "a": "Arrives at $77.0$ due to an understatement of component weight."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Homework is 20 percent, midterms 30 percent, final 50 percent. Scores are 85, 70, and 80. Find the weighted final score. The choices are 78.0, 79.0, 80.0, 81.5, and 77.0.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Weighted score is 85*0.2 + 70*0.3 + 80*0.5 = 17 + 21 + 40 = 78.0."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

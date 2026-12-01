@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-083",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In which quarter was the absolute difference between R&D spend and Marketing spend the greatest?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Q1 and Q2 are tied"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Q4"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Q3"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Q2"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Q1"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Compute the absolute difference between R&D and Marketing for each quarter: Q1 is $120 - 80 = 40$; Q2 is $135 - 95 = 40$; Q3 is $150 - 110 = 40$; Q4 is $165 - 115 = 50$. The greatest absolute difference is 50, which occurs in Q4.",
+  "distractorRationale": {
+    "e": "Q1 has a difference of 40, which is smaller than the 50 observed in Q4.",
+    "d": "Q2 has a difference of 40, which is smaller than Q4.",
+    "c": "Q3 has a difference of 40, which is smaller than Q4.",
+    "a": "Q1 and Q2 both have differences of 40, but Q4 has a larger difference of 50."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-010",
+    "version": 1
+  },
+  "accessibilityText": "A question about spending differences across quarters. It asks in which quarter the absolute difference between R&D and Marketing spend was the greatest. The choices are Q1, Q2, Q3, Q4, and Q1 and Q2 are tied in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Compute absolute differences |R&D - Marketing|: Q1=|120-80|=40, Q2=|135-95|=40, Q3=|150-110|=40, Q4=|165-115|=50. The greatest difference is 50 in Q4, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

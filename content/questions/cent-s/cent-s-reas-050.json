@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-050",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A poultry farmer has a total of $50$ animals consisting entirely of chickens and sheep. If the total number of legs among these animals is $140$, how many chickens does the farmer have?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$20$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$25$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$30$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$35$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$40$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Let $c$ be the number of chickens and $s$ be the number of sheep. We have two equations: $c + s = 50$ and $2c + 4s = 140$. From the first equation, $s = 50 - c$. Substituting into the second equation: $2c + 4(50 - c) = 140$, which expands to $2c + 200 - 4c = 140$. Thus, $-2c = -60$, yielding $c = 30$.",
+  "distractorRationale": {
+    "a": "Arises from reversing the number of chickens and sheep in the animal leg calculation.",
+    "b": "Obtained by assuming an equal split of 25 animals each, ignoring leg constraints.",
+    "d": "Result of a sign error in solving the simultaneous linear equations.",
+    "e": "Overestimates the number of chickens by failing to account for four-legged sheep."
+  },
+  "estimatedSeconds": 80,
+  "stimulusRef": null,
+  "accessibilityText": "A farmer has 50 chickens and sheep in total, with 140 legs altogether. How many chickens are there? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Animal leg count equation 2c + 4(50-c) = 140 yields 2c = 60, so c = 30 chickens."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "integer-constraints"
+  ],
+  "translations": {}
+}

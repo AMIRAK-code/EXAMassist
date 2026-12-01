@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-072",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the false positive rate (false positives divided by total tested individuals) for Screen E?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "5.0\\%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "8.0\\%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "4.0\\%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "3.0\\%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "2.0\\%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "For Screen E, false positives $(\\text{FP}) = 100$ and total tested = 2500. The false positive rate is $\\frac{100}{2500} \\times 100\\% = \\frac{1}{25} \\times 100\\% = 4.0\\%$.",
+  "distractorRationale": {
+    "e": "Underestimates the false positive rate, corresponding to 50 false positives.",
+    "d": "Incorrect calculation.",
+    "a": "Overestimates the rate, corresponding to 125 false positives.",
+    "b": "Significantly exceeds the actual false positive percentage for Screen E."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-006",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for false positive rate of Screen E, with five percentage choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Screen E false positive rate is false positives 100 divided by total tested 2500, equaling 4.0 percent."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "clinical"
+  ],
+  "translations": {}
+}

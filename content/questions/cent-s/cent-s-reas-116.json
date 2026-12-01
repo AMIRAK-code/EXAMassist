@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-116",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A train travels a distance of 300 kilometers at a constant speed of 80 km/h. On the return trip over the same route, due to track maintenance, the speed is reduced to 60 km/h. What is the average speed of the train for the entire round trip (both ways combined)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "70.00 km/h"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "71.43 km/h"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "75.00 km/h"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "72.00 km/h"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "68.57 km/h"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Average speed for a round trip with equal distances is the harmonic mean of the two speeds: $2 \\times v_1 \\times v_2 / (v_1 + v_2)$. Substituting $v_1 = 80$ and $v_2 = 60$: $2 \\times 80 \\times 60 / (80 + 60) = 9600 / 140 = 68.57$ km/h approximately.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 68.57 km/h.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for 68.57 km/h.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 68.57 km/h.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 68.57 km/h."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A word problem asking for the average speed of a round trip over equal distances at 80 km/h and 60 km/h, with five speed values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Outbound time = 300/80 = 3.75 h; return time = 300/60 = 5.0 h. Total distance = 600 km; total time = 8.75 h. Average speed = 600 / 8.75 = 480/7 = 68.57 km/h, matching only option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

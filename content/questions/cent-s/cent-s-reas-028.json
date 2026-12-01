@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-028",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a university survey of $140$ science students, $65$ students study Physics, $45$ study Chemistry, and $55$ study Biology. Furthermore, $20$ study both Physics and Chemistry, $15$ study both Physics and Biology, and $10$ study both Chemistry and Biology. If $5$ students study all three subjects, how many students study none of these three subjects?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$15$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$20$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$25$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$30$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "To find the number of students studying at least one subject, apply the inclusion-exclusion principle: $|P \\cup C \\cup B| = |P| + |C| + |B| - (|P \\cap C| + |P \\cap B| + |C \\cap B|) + |P \\cap C \\cap B|$. Substituting the numbers: $65 + 45 + 55 - (20 + 15 + 10) + 5 = 165 - 45 + 5 = 125$. The number of students studying none is the total surveyed minus those studying at least one: $140 - 125 = 15$.",
+  "distractorRationale": {
+    "a": "Arises from a minor arithmetic miscalculation in the final subtraction step.",
+    "c": "Obtained by omitting the addition of the triple intersection term in inclusion-exclusion.",
+    "d": "Result of forgetting to subtract pairwise intersections and omitting the triple intersection.",
+    "e": "Result of adding individual set sizes without subtracting any intersections."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "In a survey of 140 science students, 65 study Physics, 45 study Chemistry, and 55 study Biology. Also, 20 study both Physics and Chemistry, 15 study both Physics and Biology, 10 study both Chemistry and Biology, and 5 study all three. How many students study none of these three subjects? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By inclusion-exclusion, |P u C u B| = 65 + 45 + 55 - (20 + 15 + 10) + 5 = 165 - 45 + 5 = 125. Subtracting from 140 total students gives 140 - 125 = 15 studying none, matching option B."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "inclusion-exclusion"
+  ],
+  "translations": {}
+}

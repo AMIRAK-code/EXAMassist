@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-124",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Box $A$ contains $3$ red and $2$ blue pens. Box $B$ contains $2$ red and $4$ blue pens. One pen is drawn at random from Box $A$ and placed into Box $B$. Then, one pen is drawn at random from Box $B$. What is the probability that the pen drawn from Box $B$ is red?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{2}{7}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{13}{35}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{3}{7}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{16}{35}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{18}{35}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Summing the two transfer pathways: $(\\frac{3}{5} \\times \\frac{3}{7}) + (\\frac{2}{5} \\times \\frac{2}{7}) = \\frac{9}{35} + \\frac{4}{35} = \\frac{13}{35}$.",
+  "distractorRationale": {
+    "a": "Considers only one pathway or misweights transfer probabilities.",
+    "d": "Arrives at $\\frac{16}{35}$ via arithmetic addition errors.",
+    "c": "Ignores the initial box composition.",
+    "e": "Double-counts or uses improper fraction combination."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Box A has 3 red and 2 blue pens; Box B has 2 red and 4 blue. A pen is moved from A to B, then one is drawn from B. Find the probability it is red. The choices are thirteen thirty-fifths, two sevenths, sixteen thirty-fifths, three sevenths, and eighteen thirty-fifths.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "law of total probability: (3/5)*(3/7) + (2/5)*(2/7) = 9/35 + 4/35 = 13/35"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

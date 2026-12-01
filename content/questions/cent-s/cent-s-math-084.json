@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-084",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $f(x) = 2x - 3$ and $g(x) = x^2 + 1$, what is the value of $(g \\circ f)(2)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$10$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The composite value $(g \\circ f)(2)$ means $g(f(2))$. First, evaluate the inner function: $f(2) = 2(2) - 3 = 4 - 3 = 1$. Then, substitute this into the outer function: $g(1) = 1^2 + 1 = 1 + 1 = 2$.",
+  "distractorRationale": {
+    "d": "This corresponds to evaluating $(f \\circ g)(2)$ instead of $(g \\circ f)(2)$, where $g(2) = 5$ and $f(5) = 7$ (or similar evaluation error).",
+    "e": "This results from multiplying or squaring intermediate values incorrectly.",
+    "c": "This comes from an arithmetic error in computing $f(2)$ or $g(1)$.",
+    "a": "This assumes a zero result from subtracting terms incorrectly."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "If f of x equals 2 x minus 3 and g of x equals x squared plus 1, what is the value of g circled f of 2? The choices are integers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "(g o f)(2) = g(f(2)). First f(2) = 2(2) - 3 = 1, then g(1) = 1^2 + 1 = 2, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "composition"
+  ],
+  "translations": {}
+}

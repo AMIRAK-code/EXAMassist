@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-025",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the statement: 'No insolvent enterprise is eligible for restructuring.' Which of the following statements represents its exact logical contrapositive?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "An enterprise is eligible for restructuring if and only if it is solvent."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Any enterprise that is eligible for restructuring is not insolvent."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Some enterprises eligible for restructuring are insolvent."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Any enterprise that is not eligible for restructuring is insolvent."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "If an enterprise is insolvent, it is eligible for restructuring."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Converting the universal negative statement to a conditional ('if insolvent, then not eligible for restructuring') and taking the contrapositive yields: any enterprise that is eligible for restructuring is not insolvent.",
+  "distractorRationale": {
+    "d": "This represents an inverse statement rather than a contrapositive.",
+    "e": "This represents the exact negation or converse without proper reversal and negation.",
+    "a": "This converts the conditional rule into a biconditional equivalence.",
+    "c": "This asserts an existential claim that contradicts the universal negative rule."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A statement asserts that no insolvent enterprise is eligible for restructuring. The question asks for its exact logical contrapositive, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Translate 'No insolvent enterprise is eligible for restructuring' as I(x) -> not R(x). Its exact logical contrapositive is R(x) -> not I(x), meaning any enterprise eligible for restructuring is not insolvent, matching option B."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

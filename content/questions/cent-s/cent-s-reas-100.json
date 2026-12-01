@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-100",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which university faculty achieved the highest grant success rate (calculated as successful awards divided by submissions)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Physics"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Chemistry"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Biology"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Engineering"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Mathematics"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Compute success rates for each faculty: Physics is $\\frac{16}{40} = 40.0\\%$; Chemistry is $\\frac{25}{50} = 50.0\\%$; Biology is $\\frac{24}{60} = 40.0\\%$; Engineering is $\\frac{32}{80} = 40.0\\%$; Mathematics is $\\frac{5}{30} = 16.67\\%$. Chemistry has the highest success rate at 50.0%.",
+  "distractorRationale": {
+    "a": "Physics has a success rate of 40.0%, which is lower than Chemistry's 50.0%.",
+    "c": "Biology has a success rate of 40.0%.",
+    "d": "Engineering has a success rate of 40.0%.",
+    "e": "Mathematics has the lowest success rate at 16.67%."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-016",
+    "version": 1
+  },
+  "accessibilityText": "A question about faculty grant success rates. It asks which faculty achieved the highest success rate. The choices are Physics, Chemistry, Biology, Engineering, and Mathematics in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Success rates (awards/submissions): Physics=16/40=40.0%, Chemistry=25/50=50.0%, Biology=24/60=40.0%, Engineering=32/80=40.0%, Mathematics=5/30=16.7%. Highest is Chemistry (50%), option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

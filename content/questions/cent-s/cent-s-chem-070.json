@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-070",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-acids-bases-redox",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What volume of $0.10\\text{ M}$ sodium hydroxide $(\\mathrm{NaOH})$ solution is required to completely neutralize $25.0\\text{ mL}$ of $0.20\\text{ M}$ sulfuric acid $(\\mathrm{H_2SO_4})$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$100.0\\text{ mL}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$75.0\\text{ mL}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$50.0\\text{ mL}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$12.5\\text{ mL}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$25.0\\text{ mL}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "The neutralization reaction is $\\mathrm{H_2SO_4 + 2NaOH \\rightarrow Na_2SO_4 + 2H_2O}$. The number of moles of $\\mathrm{H_2SO_4}$ is $0.0250\\text{ L} \\times 0.20\\text{ mol/L} = 0.0050\\text{ mol}$. Because each mole of sulfuric acid reacts with two moles of sodium hydroxide, the moles of $\\mathrm{NaOH}$ required is $2 \\times 0.0050\\text{ mol} = 0.0100\\text{ mol}$. The volume of $0.10\\text{ M}$ $\\mathrm{NaOH}$ needed is $\\text{Moles} / \\text{Molarity} = 0.0100\\text{ mol} / 0.10\\text{ mol/L} = 0.100\\text{ L} = 100.0\\text{ mL}$.",
+  "distractorRationale": {
+    "e": "Assumes a 1:1 stoichiometric ratio between the diprotic acid and base.",
+    "c": "Results from calculating moles of acid as $0.0025\\text{ mol}$ or omitting the factor of 2 in stoichiometry.",
+    "d": "Results from halving the correct volume due to an inverse stoichiometric ratio error.",
+    "b": "Results from an arithmetic miscalculation during titration stoichiometry."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "What volume of 0.10 M sodium hydroxide solution is required to completely neutralize 25.0 mL of 0.20 M sulfuric acid? Five choices are listed in the order shown: 25.0 mL, 50.0 mL, 100.0 mL, 12.5 mL, and 75.0 mL.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Moles H+ = 2 * 0.20 * 25.0 = 10.0 mmol. NaOH volume needed = 10.0 / 0.10 = 100.0 mL. Option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "acids-bases",
+    "titration"
+  ],
+  "translations": {}
+}

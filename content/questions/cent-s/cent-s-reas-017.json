@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-017",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the statement: 'Every high-performance processor in the inventory has an integrated neural unit or supports quantum-resistant encryption.' If this statement is false, which of the following must be true?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "No high-performance processors in the inventory have integrated neural units or support quantum-resistant encryption."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "There is at least one high-performance processor in the inventory that lacks an integrated neural unit and does not support quantum-resistant encryption."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "There is at least one high-performance processor that has an integrated neural unit and supports quantum-resistant encryption."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "All processors in the inventory are low-performance models."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Every high-performance processor in the inventory has an integrated neural unit and supports quantum-resistant encryption."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The negation of a universal disjunction ('every processor has either a neural unit or quantum encryption') is an existential conjunction: there exists at least one processor lacking both features.",
+  "distractorRationale": {
+    "a": "This incorrectly converts the negation into a universal negative claim across all processors.",
+    "e": "This strengthens the disjunction into a conjunction universally.",
+    "c": "This describes a processor satisfying the original statement rather than its negation.",
+    "d": "This alters the domain of processors from high-performance to low-performance."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A statement claims that every high-performance processor has an integrated neural unit or supports quantum-resistant encryption. Given that this statement is false, the question asks what must be true, with five choices in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The statement is ForAll x (H(x) -> (N(x) or Q(x))). Its falsity means its negation holds: Exists x (H(x) and not N(x) and not Q(x)), meaning at least one high-performance processor lacks both features, matching option B."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

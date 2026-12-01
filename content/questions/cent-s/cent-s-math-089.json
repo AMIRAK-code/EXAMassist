@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-089",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of the product $\\log_2(3) \\cdot \\log_3(4) \\cdot \\log_4(5) \\cdot \\ldots \\cdot \\log_{31}(32)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$5$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$16$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$32$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Using the change-of-base formula with natural logarithms, each term $\\log_b(a)$ can be written as $\\frac{\\ln a}{\\ln b}$. The product becomes $\\frac{\\ln 3}{\\ln 2} \\cdot \\frac{\\ln 4}{\\ln 3} \\cdot \\frac{\\ln 5}{\\ln 4} \\cdot \\ldots \\cdot \\frac{\\ln 32}{\\ln 31}$. All intermediate terms telescope, leaving $\\frac{\\ln 32}{\\ln 2} = \\log_2(32)$. Since $32 = 2^5$, this evaluates to $5$.",
+  "distractorRationale": {
+    "a": "Results from miscounting the telescoping sequence length or incorrect base evaluation.",
+    "b": "Results from evaluating $\\log_2(16)$ instead of $\\log_2(32)$.",
+    "d": "Results from taking half of the final value $32$ due to algebraic confusion.",
+    "e": "Results from stopping at the upper limit $32$ without taking the logarithm base $2$."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "What is the value of the product log base 2 of 3 times log base 3 of 4 times log base 4 of 5 up to log base 31 of 32? Options: 3, 4, 5, 16, 32.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By change of base, each factor log_k(k+1) = ln(k+1)/ln(k). The product telescopes from k = 2 to 31 to ln(32)/ln(2) = log_2(32) = 5, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

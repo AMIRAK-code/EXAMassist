@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-031",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the sum of all real solutions to the equation $|3x - 5| = 7$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{5}{3}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{10}{3}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{14}{3}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The absolute value equation $|3x - 5| = 7$ splits into two linear equations: $3x - 5 = 7$ or $3x - 5 = -7$. For the first equation, $3x = 12 \\implies x = 4$. For the second equation, $3x = -2 \\implies x = -\\frac{2}{3}$. The sum of these solutions is $4 + \\left(-\\frac{2}{3}\\right) = \\frac{12}{3} - \\frac{2}{3} = \\frac{10}{3}$.",
+  "distractorRationale": {
+    "e": "Results from adding incorrect roots or miscalculating the negative branch.",
+    "d": "Mistakes one of the individual solutions for the final sum.",
+    "b": "Arrives at an incorrect value through arithmetic errors when combining fractions.",
+    "a": "Represents the midpoint or shift parameter rather than the sum of solutions."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the sum of all real solutions to the equation absolute value of (3x - 5) = 7? The choices are in the order shown: 10/3, 14/3, 4, 2, and 5/3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Solving |3x - 5| = 7 gives 3x - 5 = 7 (x = 4) and 3x - 5 = -7 (x = -2/3); the sum of the two real solutions is 4 + (-2/3) = 10/3, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "absolute-value"
+  ],
+  "translations": {}
+}

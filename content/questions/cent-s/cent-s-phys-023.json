@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-023",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "A ball of mass $m = 0.50\\,\\mathrm{kg}$ is traveling horizontally at $v_1 = 12\\,\\mathrm{m\\,s^{-1}}$ when it strikes a vertical wall and rebounds horizontally in the opposite direction at $v_2 = 8.0\\,\\mathrm{m\\,s^{-1}}$. If the impact lasts for $\\Delta t = 0.020\\,\\mathrm{s}$, what is the magnitude of the average force exerted by the wall on the ball?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$400\\,\\mathrm{N}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$500\\,\\mathrm{N}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$250\\,\\mathrm{N}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$350\\,\\mathrm{N}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$200\\,\\mathrm{N}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The average force exerted on the ball equals the rate of change of its linear momentum: $F_{\\text{avg}} = \\frac{\\Delta p}{\\Delta t} = \\frac{m(v_f - v_i)}{\\Delta t}$. Taking the initial direction of motion as positive ($v_i = +12\\,\\mathrm{m\\,s^{-1}}$), the final rebound velocity is in the opposite direction ($v_f = -8.0\\,\\mathrm{m\\,s^{-1}}$). The change in velocity is $\\Delta v = -8.0 - 12 = -20\\,\\mathrm{m\\,s^{-1}}$. The magnitude of the change in momentum is $|\\Delta p| = 0.50\\,\\mathrm{kg} \\times 20\\,\\mathrm{m\\,s^{-1}} = 10\\,\\mathrm{N\\,s}$. Dividing by the contact time gives $F_{\\text{avg}} = \\frac{10\\,\\mathrm{N\\,s}}{0.020\\,\\mathrm{s}} = 500\\,\\mathrm{N}$.",
+  "distractorRationale": {
+    "e": "Subtracting velocities rather than adding their magnitudes during the rebound, yielding $0.5 \\times (12 - 8) / 0.02 = 100\\,\\mathrm{N}$ or similar.",
+    "c": "Using an incorrect time interval or miscalculating the mass product.",
+    "d": "Failing to account for the vector reversal properly, resulting in an intermediate impulse calculation.",
+    "a": "Multiplying the initial velocity by mass without accounting for the final velocity change."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "A 0.50 kg ball hits a wall at 12 m/s and rebounds at 8.0 m/s in 0.020 s. The choices in the order shown are 200 N, 250 N, 350 N, 400 N, and 500 N.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the impulse-momentum theorem, the magnitude of average force is F = |delta_p| / delta_t = m * (v1 + v2) / delta_t = 0.50 * (12 + 8.0) / 0.020 = 10 / 0.020 = 500 N, matching option b uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

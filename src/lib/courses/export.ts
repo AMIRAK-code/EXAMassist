@@ -1,5 +1,5 @@
 import { canonicalLessonPaths, lessonLang, listCourses } from './index';
-import type { Course, CourseLang, Lesson } from './types';
+import type { Course, CourseLang, CourseSlideDeck, Lesson } from './types';
 import type { CourseData, CourseOf, LessonEntry } from './view';
 
 /**
@@ -18,8 +18,22 @@ export function courseData(mode: 'light' | 'full'): CourseData {
     return { slug, title, ...(metaTitle ? { metaTitle } : {}), summary, minutes, practice, review, lang };
   };
   const course = (source: Course): CourseOf<LessonEntry> => {
-    const { translations: _translations, units, ...rest } = source;
-    return { ...rest, units: units.map((unit) => ({ ...unit, lessons: unit.lessons.map(lesson) })) };
+    const { translations: _translations, units, slideDeck, ...rest } = source;
+    const slideDeckSummary =
+      slideDeck && slideDeck.slides.length > 0
+        ? {
+            slideCount: slideDeck.slides.length,
+            title: slideDeck.title,
+            metaTitle: slideDeck.metaTitle,
+            description: slideDeck.description,
+            updatedOn: slideDeck.updatedOn,
+          }
+        : undefined;
+    return {
+      ...rest,
+      ...(slideDeckSummary ? { slideDeckSummary } : {}),
+      units: units.map((unit) => ({ ...unit, lessons: unit.lessons.map(lesson) })),
+    };
   };
   const courses = listCourses();
   const canonical = Object.fromEntries([...canonicalLessonPaths(courses)].filter(([path, target]) => path !== target));
@@ -32,4 +46,15 @@ export function courseData(mode: 'light' | 'full'): CourseData {
     })),
     canonical,
   };
+}
+
+/** Full slide decks keyed by course slug, exported to .course-data/slides.json for build-time prerendering. */
+export function slideDeckData(): Record<string, CourseSlideDeck> {
+  const out: Record<string, CourseSlideDeck> = {};
+  for (const course of listCourses()) {
+    if (course.slideDeck && course.slideDeck.slides.length > 0) {
+      out[course.slug] = course.slideDeck;
+    }
+  }
+  return out;
 }

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-060",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a triangle $ABC$, side $a = 7$, side $b = 8$, and the included angle $\\gamma = 60^\\circ$. What is the length of side $c$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\sqrt{85}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\sqrt{57}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\sqrt{113}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$7$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Applying the law of cosines $c^2 = a^2 + b^2 - 2ab\\cos\\gamma$, we substitute $a=7$, $b=8$, and $\\gamma = 60^\\circ$ (where $\\cos 60^\\circ = \\frac{1}{2}$). We get $c^2 = 7^2 + 8^2 - 2(7)(8)\\left(\\frac{1}{2}\\right) = 49 + 64 - 56 = 113 - 56 = 57$. Thus, $c = \\sqrt{57}$.",
+  "distractorRationale": {
+    "c": "This results from adding the product term $2ab\\cos\\gamma$ instead of subtracting it in the law of cosines.",
+    "d": "This comes from arithmetic miscalculation of the squares and cross-product subtraction.",
+    "a": "This corresponds to substituting an incorrect cosine value such as $\\cos 30^\\circ$ or $\\cos 45^\\circ$.",
+    "e": "This erroneously assumes the triangle is equilateral or isosceles with side matching $a$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "In a triangle ABC, side a is 7, side b is 8, and angle gamma is 60 degrees. What is the length of side c? The choices are radical expressions and integers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the law of cosines, c^2 = a^2 + b^2 - 2ab*cos(gamma) = 7^2 + 8^2 - 2(7)(8)cos(60 deg) = 49 + 64 - 56 = 57. Taking the positive square root gives c = sqrt(57), uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "trigonometry"
+  ],
+  "translations": {}
+}

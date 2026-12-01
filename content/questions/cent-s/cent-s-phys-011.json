@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-011",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A car accelerates uniformly from rest at a rate of $2\\,\\mathrm{m\\,s^{-2}}$ over a straight distance of $100\\,\\mathrm{meters}$. What is the final speed of the car?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$14.1\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$400\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$200\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$20\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Using the kinematic formula $v^2 = v_0^2 + 2a\\Delta s$, with $v_0 = 0$, $a = 2\\,\\mathrm{m\\,s^{-2}}$, and $\\Delta s = 100\\,\\mathrm{m}$: $v^2 = 0 + 2(2)(100) = 400$, so $v = \\sqrt{400} = 20\\,\\mathrm{m\\,s^{-1}}$.",
+  "distractorRationale": {
+    "a": "This results from taking the square root prematurely or miscalculating $2as$.",
+    "c": "This is $v^2$ ($400$), failing to take the square root for final speed.",
+    "b": "This approximates $\\sqrt{200}$, using only half the acceleration distance product.",
+    "d": "This is $2as$ without taking the square root ($2 \\times 2 \\times 100 = 400$, halved incorrectly)."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A car accelerates uniformly from rest at a rate of 2 m s^-2 over a straight distance of 100 meters. What is the final speed of the car? 10 m s^-1. 20 m s^-1. 400 m s^-1. 14.1 m s^-1. 200 m s^-1.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Using v^2 = u^2 + 2as = 0 + 2(2)(100) = 400, final speed is 20 m/s."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "kinematics"
+  ],
+  "translations": {}
+}

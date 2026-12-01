@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-057",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What percentage of the total applications across all five faculties were received by the Medicine faculty (rounded to the nearest whole percentage)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "38\\%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "30\\%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "33\\%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "27\\%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "24\\%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Summing all applications: $2400 + 3000 + 1800 + 1500 + 1200 = 9900$. Medicine received 3000 applications. The percentage is $\\frac{3000}{9900} \\times 100\\% = \\frac{100}{33}\\% \\approx 30.3\\%$, which rounds to 30\\%.",
+  "distractorRationale": {
+    "e": "Underestimates the proportion, corresponding to roughly 2400 applications out of 9900.",
+    "d": "Calculates an incorrect proportion not matching the ratio of Medicine to total sum.",
+    "c": "Overestimates by dividing by a smaller total base or approximating $\\frac{1}{3}$ without adjusting for the exact denominator 9900.",
+    "a": "Significantly overestimates the share of applications received by Medicine."
+  },
+  "estimatedSeconds": 105,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-001",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for the percentage of total applications received by Medicine, with five percentage choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Medicine applications 3000 out of total 9900 is 30.3 percent, rounding to 30 percent."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "proportions"
+  ],
+  "translations": {}
+}

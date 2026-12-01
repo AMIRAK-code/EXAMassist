@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-phys-021",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A block of mass $m = 2.0\\,\\mathrm{kg}$ is placed on a rough inclined plane making an angle of $\\theta = 30^\\circ$ with the horizontal (with $\\sin 30^\\circ = 0.50$ and $\\cos 30^\\circ = 0.866$). The block remains at rest. Taking $g = 10\\,\\mathrm{m\\,s^{-2}}$, what is the minimum static friction force required to keep the block from sliding down?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10.0\\,\\mathrm{N}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5.0\\,\\mathrm{N}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$15.0\\,\\mathrm{N}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$17.3\\,\\mathrm{N}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$8.7\\,\\mathrm{N}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "For a block at rest on an inclined plane, the component of gravitational force pulling the block down the incline is balanced by the static friction force acting up the incline. This parallel component is $F_{\\parallel} = mg \\sin \\theta$. Substituting the given values: $m = 2.0\\,\\mathrm{kg}$, $g = 10\\,\\mathrm{m\\,s^{-2}}$, and $\\sin 30^\\circ = 0.50$, we find $f_s = 2.0 \\times 10 \\times 0.50 = 10 \\times 0.50 = 5.0\\,\\mathrm{N}$.",
+  "distractorRationale": {
+    "e": "Using the cosine of the angle instead of the sine, calculating $mg \\cos 30^\\circ = 20 \\times 0.866 \\approx 17.3\\,\\mathrm{N}$ and scaling incorrectly.",
+    "a": "Multiplying the mass directly by the gravitational acceleration without factoring in the angle of inclination.",
+    "c": "Adding the parallel and perpendicular gravitational components together instead of analyzing them independently.",
+    "d": "Using the full normal force multiplied by the tangent of the angle without proper trigonometric setup."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A 2.0 kg block rests on a 30 degree incline with g = 10 m/s^2. The choices in the order shown are 5.0 N, 8.7 N, 10.0 N, 15.0 N, and 17.3 N.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "Friction equals mg sin(30) = 2 * 10 * 0.5 = 10.0 N."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"a\", which does not match the author's key. Reviewer notes: Friction equals mg sin(30) = 2 * 10 * 0.5 = 10.0 N.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

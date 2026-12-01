@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-054",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Two similar spheres have volumes in the ratio $8 : 27$. What is the ratio of their surface areas?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "2 : 3"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "16 : 81"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "1 : 3"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4 : 9$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "8 : 27"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The linear scale factor is $k = \\sqrt[3]{\\frac{8}{27}} = \\frac{2}{3}$. The surface area ratio is $k^2 = \\left(\\frac{2}{3}\\right)^2 = \\frac{4}{9}$, or $4 : 9$.",
+  "distractorRationale": {
+    "a": "Gives the linear scale factor ratio instead of the surface area ratio.",
+    "b": "Squares the volume ratio directly.",
+    "e": "Repeats the volume ratio incorrectly.",
+    "c": "Arrives at an incorrect ratio."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "Two similar spheres have volumes in the ratio 8 to 27. What is the ratio of their surface areas? The choices are in the order shown: 4 : 9, 2 : 3, 16 : 81, 8 : 27, and 1 : 3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "A volume ratio of 8 : 27 = (2/3)^3 implies a linear scale factor of 2 : 3, so the surface area ratio is (2/3)^2 = 4 : 9, uniquely matching option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "similarity"
+  ],
+  "translations": {}
+}

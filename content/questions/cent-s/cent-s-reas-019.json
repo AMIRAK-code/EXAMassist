@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-019",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the proposition: 'An economic stimulus package is approved if and only if inflation remains below three percent and employment figures exceed ninety-five percent.' Which of the following conditions is necessary for the stimulus package to be approved?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The stimulus package is approved regardless of inflation or employment figures."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Employment figures exceed ninety-five percent, but inflation rate is irrelevant."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Inflation remains below three percent or employment figures exceed ninety-five percent, but not both."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Inflation remains below three percent and employment figures exceed ninety-five percent."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Inflation exceeds three percent and employment figures fall below ninety-five percent."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "In a biconditional proposition, both terms are mutually necessary and sufficient. Therefore, low inflation and high employment jointly constitute a necessary condition for approval.",
+  "distractorRationale": {
+    "c": "This replaces the required conjunction with an exclusive disjunction.",
+    "e": "This presents the exact opposite economic conditions, violating necessary criteria.",
+    "a": "This asserts approval is unconditional, ignoring the governing rule.",
+    "b": "This drops the inflation criterion, violating the conjunctive requirement."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A proposition states an economic stimulus package is approved if and only if inflation is below three percent and employment exceeds ninety-five percent. The question asks for a necessary condition for approval, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The biconditional A <-> (I and E) implies both A -> (I and E) and (I and E) -> A. Therefore, (I and E) is a necessary condition for approval A, matching option D."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

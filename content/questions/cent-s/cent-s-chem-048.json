@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-048",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "For the gas-phase reaction $\\text{N}_2\\text{O}_4(g) \\rightleftharpoons 2\\text{ NO}_2(g)$, the equilibrium constant is $K_c = 0.36$ at a certain temperature. If at a given moment the concentrations are $[\\text{N}_2\\text{O}_4] = 0.50\\text{ M}$ and $[\\text{NO}_2] = 0.30\\text{ M}$, how will the system respond?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Both forward and reverse rates will stop entirely."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The system is at equilibrium; no shift occurs."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The reaction will shift to the right (toward products)."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "The forward rate will immediately drop to zero."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The reaction will shift to the left (toward reactants)."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "We calculate the reaction quotient $Q_c$: $Q_c = \\frac{[\\text{NO}_2]^2}{[\\text{N}_2\\text{O}_4]} = \\frac{(0.30)^2}{0.50} = \\frac{0.09}{0.50} = 0.18$. Since $Q_c (0.18) < K_c (0.36)$, the system is not at equilibrium and contains an excess of reactants relative to products. To reach equilibrium ($Q_c = K_c$), the reaction must proceed in the forward direction, shifting to the right.",
+  "distractorRationale": {
+    "b": "The system is not at equilibrium because $Q_c \\neq K_c$.",
+    "e": "A shift to the left occurs when $Q_c > K_c$, which is opposite to the calculated condition here.",
+    "d": "Reaction rates do not drop to zero unless equilibrium is attained with zero kinetic activity.",
+    "a": "Dynamic equilibrium involves active forward and reverse rates, neither of which stops."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "For N2O4 <=> 2 NO2 with Kc = 0.36, if [N2O4] = 0.50 M and [NO2] = 0.30 M, how will the system respond? Options describe equilibrium shifts.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Reaction N2O4 rightleftharpoons 2NO2 with Kc = 0.36. Given [N2O4] = 0.50 M and [NO2] = 0.30 M, reaction quotient Qc = (0.30)^2 / 0.50 = 0.18. Since Qc < Kc (0.18 < 0.36), the reaction shifts to the right toward products."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "equilibrium",
+    "reaction-quotient"
+  ],
+  "translations": {}
+}

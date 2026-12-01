@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-061",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In triangle $ABC$, $\\alpha = 45^\\circ$, $\\beta = 60^\\circ$, and the side opposite to $\\alpha$ is $a = 6$. What is the length of side $b$ opposite to $\\beta$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2\\sqrt{3}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$6\\sqrt{3}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$2\\sqrt{6}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$3\\sqrt{6}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$3\\sqrt{2}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Using the law of sines $\\frac{a}{\\sin\\alpha} = \\frac{b}{\\sin\\beta}$, we substitute $a = 6$, $\\alpha = 45^\\circ$, and $\\beta = 60^\\circ$: $\\frac{6}{\\sin 45^\\circ} = \\frac{b}{\\sin 60^\\circ}$. Since $\\sin 45^\\circ = \\frac{\\sqrt{2}}{2}$ and $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, we have $\\frac{6}{\\sqrt{2}/2} = \\frac{b}{\\sqrt{3}/2}$, which simplifies to $\\frac{12}{\\sqrt{2}} = \\frac{2b}{\\sqrt{3}}$. Solving for $b$ gives $b = \\frac{6\\sqrt{3}}{\\sqrt{2}} = \\frac{6\\sqrt{6}}{2} = 3\\sqrt{6}$.",
+  "distractorRationale": {
+    "a": "This results from inverting the sine ratio proportions or miscalculating radical simplification.",
+    "e": "This corresponds to solving for a side using $\\sin 30^\\circ$ instead of $\\sin 60^\\circ$.",
+    "b": "This doubles the correct coefficient due to an error in rationalizing the denominator.",
+    "c": "This is an arithmetic error in simplifying the fraction with $\\sqrt{2}$ and $\\sqrt{3}$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "In triangle ABC, angle alpha is 45 degrees, angle beta is 60 degrees, and side a is 6. What is side b? The choices are products of integers and square roots.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the law of sines, b / sin(60 deg) = a / sin(45 deg). Thus b = 6 * (sqrt(3)/2) / (sqrt(2)/2) = 6*sqrt(3)/sqrt(2) = 3*sqrt(6), uniquely matching option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "trigonometry"
+  ],
+  "translations": {}
+}

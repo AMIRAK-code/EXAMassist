@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-chem-022",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-periodic-atoms",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Element X consists of two naturally occurring isotopes with the following masses and abundances: Isotope 1 has a mass of $10.00\\,\\mathrm{amu}$ with a fractional abundance of $0.20$ ($20\\%$), and Isotope 2 has a mass of $11.00\\,\\mathrm{amu}$ with a fractional abundance of $0.80$ ($80\\%$). What is the calculated average atomic mass of Element X?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": " $11.00\\,\\mathrm{amu}$ "
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": " $10.50\\,\\mathrm{amu}$ "
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": " $10.20\\,\\mathrm{amu}$ "
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": " $10.80\\,\\mathrm{amu}$ "
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": " $10.90\\,\\mathrm{amu}$ "
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The average atomic mass is calculated as the sum of each isotope's mass multiplied by its fractional abundance: $(10.00 \\times 0.20) + (11.00 \\times 0.80) = 2.00 + 8.80 = 10.80\\,\\mathrm{amu}$.",
+  "distractorRationale": {
+    "c": " $10.20\\,\\mathrm{amu}$ incorrectly weights Isotope 1 by $0.80$ and Isotope 2 by $0.20$.",
+    "b": " $10.50\\,\\mathrm{amu}$ assumes a simple unweighted arithmetic mean of $10$ and $11$.",
+    "e": " $10.90\\,\\mathrm{amu}$ uses incorrect weighting.",
+    "a": " $11.00\\,\\mathrm{amu}$ ignores the contribution of the lighter isotope."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "Element X consists of two naturally occurring isotopes: Isotope one has a mass of ten point zero amu with twenty percent abundance, and Isotope two has a mass of eleven point zero amu with eighty percent abundance. What is the calculated average atomic mass? Ten point two zero amu; Ten point five zero amu; Ten point eight zero amu; Ten point nine zero amu; Eleven point zero amu.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Weighted average atomic mass = (10.00 * 0.20) + (11.00 * 0.80) = 2.00 + 8.80 = 10.80 amu."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "periodic-atoms"
+  ],
+  "translations": {}
+}

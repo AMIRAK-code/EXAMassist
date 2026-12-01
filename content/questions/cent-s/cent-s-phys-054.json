@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-054",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Two point charges, $+q$ and $+4q$, are fixed at a distance $L$ apart on a straight line. Where should a third point charge be placed on the line between them so that it experiences zero net electrostatic force?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "At the exact midpoint $\\frac{1}{2}L$ from either charge"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "At a distance $\\frac{1}{3}L$ from the $+q$ charge"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "At a distance $\\frac{2}{3}L$ from the $+q$ charge"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "At a distance $\\frac{3}{4}L$ from the $+q$ charge"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "At a distance $\\frac{1}{4}L$ from the $+q$ charge"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Let the third charge $Q$ be placed at a distance $x$ from the $+q$ charge along the line joining them, so its distance from the $+4q$ charge is $L - x$. For zero net force, the repulsive forces exerted by $+q$ and $+4q$ must be equal in magnitude: $k \\frac{q Q}{x^2} = k \\frac{4q Q}{(L - x)^2}$. Canceling common terms yields $\\frac{1}{x^2} = \\frac{4}{(L - x)^2}$. Taking the square root of both sides gives $\\frac{1}{x} = \\frac{2}{L - x}$. Cross-multiplying gives $L - x = 2x$, which simplifies to $3x = L$, so $x = \\frac{1}{3}L$.",
+  "distractorRationale": {
+    "e": "Results from an incorrect square root ratio calculation.",
+    "a": "Assumes the equilibrium position is the midpoint, which only holds if both charges are equal.",
+    "c": "Places the charge closer to the larger charge rather than the smaller charge.",
+    "d": "Results from an inverted distance proportion."
+  },
+  "estimatedSeconds": 105,
+  "stimulusRef": null,
+  "accessibilityText": "Two point charges +q and +4q are fixed at distance L apart. Five options give positions for a third charge to experience zero net force.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For zero net force at distance x from +q between +q and +4q separated by L, k*q/x^2 = k*(4q)/(L-x)^2 gives (L-x)/x = 2, so 3x = L and x = (1/3)L from +q, matching option b uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "electrostatic-equilibrium"
+  ],
+  "translations": {}
+}

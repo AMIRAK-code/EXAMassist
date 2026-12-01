@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-034",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "When the chemical equation $\\text{a NH}_3 + \\text{b O}_2 \\rightarrow \\text{c NO} + \\text{d H}_2\\text{O}$ is balanced with the smallest whole-number coefficients, what is the coefficient $\\text{b}$ for oxygen?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$5$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$6$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$7$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Balancing the oxidation of ammonia: $4\\text{ NH}_3 + 5\\text{ O}_2 \\rightarrow 4\\text{ NO} + 6\\text{ H}_2\\text{O}$. Checking atoms on both sides: nitrogen has $4$ atoms, hydrogen has $12$ atoms ($6 \\times 2$), and oxygen has $10$ atoms ($4 \\times 1 + 6 \\times 1$). The smallest whole-number coefficient for $\\text{O}_2$ is $5$.",
+  "distractorRationale": {
+    "a": "A coefficient of $3$ for oxygen leaves insufficient oxygen atoms to balance the products on the right side.",
+    "b": "A coefficient of $4$ results in an unbalanced number of oxygen atoms between the nitric oxide and water products.",
+    "d": "A coefficient of $6$ overcounts the oxygen required, creating an imbalance in hydrogen and nitrogen scaling.",
+    "e": "A coefficient of $7$ is excessively high and violates the minimum whole-number stoichiometry rule."
+  },
+  "estimatedSeconds": 70,
+  "stimulusRef": null,
+  "accessibilityText": "When the chemical equation for ammonia oxidation is balanced with smallest whole-number coefficients, what is the coefficient b for oxygen? Options show integer values.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Balancing a NH3 + b O2 -> c NO + d H2O with smallest integers gives 4 NH3 + 5 O2 -> 4 NO + 6 H2O, so coefficient b = 5."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "balancing-equations"
+  ],
+  "translations": {}
+}

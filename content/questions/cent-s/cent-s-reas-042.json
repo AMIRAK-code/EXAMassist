@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-042",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A chemist has $400\\,\\text{g}$ of an aqueous solution containing $15\\%$ salt by mass. How many grams of pure water must be evaporated so that the remaining solution contains $25\\%$ salt by mass?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$120$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$140$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$160$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$180$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$200$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The mass of pure salt in the solution is constant: $400\\,\\text{g} \\times 0.15 = 60\\,\\text{g}$. When water evaporates, let the final total mass of the solution be $M$. We want the salt concentration to be $25\\%$, so $\\frac{60}{M} = 0.25$. Solving for $M$: $M = \\frac{60}{0.25} = 240\\,\\text{g}$. The mass of water evaporated is the initial total mass minus the final total mass: $400 - 240 = 160\\,\\text{g}$.",
+  "distractorRationale": {
+    "a": "Arises from calculating final mass incorrectly as $280\\,\\text{g}$.",
+    "b": "Results from a minor subtraction error in mass difference.",
+    "d": "Obtained by using an incorrect percentage proportion for salt mass.",
+    "e": "Represents half the original total mass without accounting for salt mass conservation."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A chemist has 400 g of 15 percent salt solution. How many grams of water must be evaporated to yield a 25 percent salt solution? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Salt mass is 0.15 * 400 g = 60 g. Let x be evaporated water; then 60 / (400 - x) = 0.25, giving 400 - x = 240 and x = 160 g of water evaporated, matching option C."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "mixtures"
+  ],
+  "translations": {}
+}

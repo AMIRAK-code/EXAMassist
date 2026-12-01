@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-033",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In an office of $90$ employees, $50$ drink coffee, $40$ drink tea, and $15$ drink neither coffee nor tea. What is the number of employees who drink both coffee and tea?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$15$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$20$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$25$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$30$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Total employees = $90$. Those who drink neither = $15$, so the number who drink at least one beverage is $90 - 15 = 75$. By the inclusion-exclusion principle: $|C \\cup T| = |C| + |T| - |C \\cap T|$. Substituting the values: $75 = 50 + 40 - |C \\cap T|$. Thus, $75 = 90 - |C \\cap T|$, which gives $|C \\cap T| = 90 - 75 = 15$.",
+  "distractorRationale": {
+    "a": "Arises from miscalculating the union of coffee and tea drinkers.",
+    "c": "Result of an incorrect subtraction in the inclusion-exclusion balance.",
+    "d": "Obtained by failing to subtract the neither count from the total.",
+    "e": "Results from adding rather than subtracting the individual components."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "In an office of 90 employees, 50 drink coffee, 40 drink tea, and 15 drink neither. How many drink both coffee and tea? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Out of 90 employees, 15 drink neither, so |C u T| = 90 - 15 = 75. By inclusion-exclusion, |C intersect T| = 50 + 40 - 75 = 15 employees drink both coffee and tea, matching option B."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "inclusion-exclusion"
+  ],
+  "translations": {}
+}

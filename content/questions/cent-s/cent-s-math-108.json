@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-108",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A bag contains $5$ red marbles, $3$ green marbles, and $2$ blue marbles. If one marble is drawn at random, what is the probability that it is NOT green?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{3}{10}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{5}{10}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{7}{10}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{8}{10}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{9}{10}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Total number of marbles is $5 + 3 + 2 = 10$. There are $3$ green marbles, so the number of marbles that are NOT green is $10 - 3 = 7$ (red and blue marbles: $5 + 2 = 7$). The probability is therefore $\\frac{7}{10}$.",
+  "distractorRationale": {
+    "a": "Represents the probability of drawing a green marble ($\\frac{3}{10}$), not the complement.",
+    "b": "Represents the probability of drawing a red marble ($\\frac{5}{10}$), ignoring blue and green.",
+    "d": "Results from miscounting non-green marbles as $8$.",
+    "e": "Results from arithmetic errors in complement calculation."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A bag contains 5 red marbles, 3 green marbles, and 2 blue marbles. If one marble is drawn at random, what is the probability that it is NOT green? Options: 3/10, 5/10, 7/10, 8/10, 9/10.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "probability of not green equals (5 red + 2 blue) / 10 total = 7/10"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "combinatorics-prob"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-100",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of $x$ satisfying $9^x - 4 \\cdot 3^x + 3 = 0$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x = 1$ or $x = 3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x = 0$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x = 1$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x = 0$ or $x = 3$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x = 0$ or $x = 1$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Let $u = 3^x$. Then $9^x = (3^x)^2 = u^2$. The equation rewrites as $u^2 - 4u + 3 = 0$. Factoring gives $(u-1)(u-3) = 0$, so $u = 1$ or $u = 3$. Substituting back $3^x = 1$ gives $x = 0$, and $3^x = 3$ gives $x = 1$. Thus, $x = 0$ or $x = 1$.",
+  "distractorRationale": {
+    "b": "Only accounts for the first root while missing the second.",
+    "c": "Only accounts for the second root while missing the first.",
+    "a": "Confuses the substitution values $u = 3$ with the final exponent solution $x = 3$.",
+    "d": "Results from incorrect exponent conversion for the first root."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the value of x satisfying 9 to the power of x minus 4 times 3 to the power of x plus 3 equals 0? Options: x = 0, x = 1, x = 0 or x = 1, x = 1 or x = 3, x = 0 or x = 3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "substituting u = 3^x gives u^2 - 4u + 3 = 0, so u=1 or u=3, meaning x=0 or x=1"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-006",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a corporate strategy evaluation, three executives (X, Y, and Z) make statements about project approval:\n- Executive X: 'If project Alpha is funded, then project Beta is canceled.'\n- Executive Y: 'Project Beta is canceled only if project Gamma is restructured.'\n- Executive Z: 'Project Gamma is not restructured.'\nIf all three statements are true, what must be true regarding project Alpha?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Project Alpha is funded."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Project Beta is canceled and project Gamma is restructured."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Project Alpha funding status cannot be determined."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Project Alpha is not funded."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Project Beta is not canceled."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "From Z, Gamma is not restructured. By contrapositive of Y, since Gamma is not restructured, project Beta is not canceled. From X, if Alpha is funded, Beta must be canceled. Since Beta is not canceled, by contrapositive, project Alpha is not funded.",
+  "distractorRationale": {
+    "a": "This asserts Alpha is funded, which would require Beta to be canceled.",
+    "e": "This asserts Beta is not canceled while incorrectly concluding Alpha status is independent.",
+    "b": "This contradicts Executive Z's true statement that Gamma is not restructured.",
+    "c": "This claims uncertainty, overlooking the deterministic logical chain from Z through Y and X."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Three executives make conditional statements about projects Alpha, Beta, and Gamma. Given that Executive Z states Gamma is not restructured and all statements are true, the question asks what must be true about project Alpha, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-006: selected option d based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

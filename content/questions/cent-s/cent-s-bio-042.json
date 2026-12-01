@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-042",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-division-genetics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "Red-green color blindness is an X-linked recessive trait. If a color-blind male marries a homozygous normal-vision female, what percentage of their daughters are expected to be carriers for color blindness?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "0%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "25%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "50%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "75%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "100%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "A color-blind male has genotype $X^cY$, and a homozygous normal female has genotype $X^NX^N$. Daughters receive one X chromosome from each parent; therefore, every daughter will inherit the father's affected $X^c$ chromosome and one normal $X^N$ from the mother, making $100\\%$ of the daughters heterozygous carriers ($X^NX^c$).",
+  "distractorRationale": {
+    "a": "Assumes X-linked traits are passed exclusively along paternal lines rather than from fathers to daughters.",
+    "c": "Assumes only half of the daughters inherit the father's single X chromosome, ignoring standard sex chromosome inheritance.",
+    "d": "Arbitrarily assigns a three-quarters probability without genetic basis.",
+    "b": "Underestimates carrier frequency by treating X-linked recessive inheritance like autosomal recessive segregation."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the percentage of daughters who are carriers when a color-blind male marries a homozygous normal female, with five choices: 0%, 50%, 75%, 100%, and 25%.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "A color-blind male (XbY) and homozygous normal female (XBXB) pass Xb and XB respectively to every daughter, so 100% of daughters are XBXb carriers."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "division-genetics"
+  ],
+  "translations": {}
+}

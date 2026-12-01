@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-019",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the solution set of the quadratic inequality $x^2 - 5x - 6 \\leq 0$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$-6 \\leq x \\leq 1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2 \\leq x \\leq 3$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x \\leq -6 \\text{ or } x \\geq 1$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$-1 \\leq x \\leq 6$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x \\leq -1 \\text{ or } x \\geq 6$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Factor the quadratic expression: $x^2 - 5x - 6 = (x - 6)(x + 1)$. We seek the region where $(x - 6)(x + 1) \\leq 0$. The roots of the corresponding equation are $x = -1$ and $x = 6$. Since the parabola opens upward ($a > 0$), the expression is less than or equal to zero between the roots. Thus, the solution set is $-1 \\leq x \\leq 6$.",
+  "distractorRationale": {
+    "e": "Represents the exterior region ($> 0$), which corresponds to the inequality $x^2 - 5x - 6 \\geq 0$.",
+    "a": "Arises from incorrect root sign assignments during factorization.",
+    "c": "Represents the exterior region with incorrect roots.",
+    "b": "Results from incorrect vertex or interval estimation."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question solving a quadratic inequality, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Factoring the quadratic as (x-6)(x+1) <= 0 yields the solution set -1 <= x <= 6."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

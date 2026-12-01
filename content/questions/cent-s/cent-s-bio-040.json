@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-040",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-division-genetics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In snapdragons, flower color exhibits incomplete dominance. Crossing a homozygous red-flowered plant ($CRCR$) with a homozygous white-flowered plant ($CWCW$) produces pink-flowered offspring ($CRCW$). If two pink-flowered plants are crossed, what is the expected phenotypic ratio among their progeny?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "All pink"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "1 red : 1 white"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "2 red : 1 pink : 1 white"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "3 red : 1 white"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "1 red : 2 pink : 1 white"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "With incomplete dominance, heterozygotes display an intermediate phenotype. Crossing two heterozygotes ($CRCW \\times CRCW$) produces genotypic and phenotypic ratios of $1 CRCR$ (red) : $2 CRCW$ (pink) : $1 CWCW$ (white).",
+  "distractorRationale": {
+    "d": "Assumes complete dominance where heterozygotes resemble one homozygous parent rather than blending.",
+    "a": "Assumes the cross yields only intermediate heterozygotes, ignoring homozygous segregation.",
+    "b": "Fails to include the intermediate pink heterozygous phenotype category.",
+    "c": "Incorrectly weights the red homozygous category as twice as frequent as the heterozygotes."
+  },
+  "estimatedSeconds": 85,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the phenotypic ratio of crossing two pink snapdragons with incomplete dominance, with five choices: 1 red to 2 pink to 1 white, 3 red to 1 white, all pink, 1 red to 1 white, and 2 red to 1 pink to 1 white.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Under incomplete dominance, crossing two pink heterozygotes (CRCW x CRCW) yields 1 CRCR (red) : 2 CRCW (pink) : 1 CWCW (white)."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "division-genetics"
+  ],
+  "translations": {}
+}

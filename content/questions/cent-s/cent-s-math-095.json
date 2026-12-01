@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-095",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the solution to the exponential equation $2^{x+2} + 2^x = 40$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x = 6$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x = 2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x = 3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x = 5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x = 4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Factor the expression on the left-hand side: $2^{x+2} + 2^x = 2^x(2^2 + 1) = 2^x(4 + 1) = 5 \\cdot 2^x$. Setting this equal to $40$ gives $5 \\cdot 2^x = 40$. Dividing by $5$ yields $2^x = 8$. Since $8 = 2^3$, we find $x = 3$.",
+  "distractorRationale": {
+    "b": "Results from evaluating $5 \\cdot 2^x = 40$ and incorrectly concluding $2^x = 4$.",
+    "e": "Results from arithmetic errors in dividing $40$ by $5$ or factoring.",
+    "d": "Results from confusing the base power with $32$.",
+    "a": "Results from assuming $2^x = 32$ or adding exponents incorrectly."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the solution to the exponential equation 2 to the power of x plus 2 plus 2 to the power of x equals 40? Options: x = 2, x = 3, x = 4, x = 5, x = 6.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "factoring 2^x gives 2^x(4 + 1) = 40, so 5 * 2^x = 40, 2^x = 8, and x = 3"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

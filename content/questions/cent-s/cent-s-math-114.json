@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-114",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A fair coin is tossed $4$ times. What is the probability of getting at least one head?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{1}{16}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{7}{16}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{11}{16}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{3}{4}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{15}{16}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "To find the probability of getting at least one head in $4$ coin tosses, we use the complement rule: $1 - P(\\text{no heads})$. The only outcome with no heads is $4$ tails, which has a probability of $\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$. Thus, the probability is $1 - \\frac{1}{16} = \\frac{15}{16}$.",
+  "distractorRationale": {
+    "a": "Represents the probability of getting all tails or a single specific outcome out of $16$.",
+    "b": "Incorrectly calculates combinations, confusing partial counts.",
+    "c": "Results from an arithmetic error in subtracting the complement from $1$.",
+    "d": "Mistakenly assumes the probability equals $3/4$ based on linear intuition rather than exponential sample space growth."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A fair coin is tossed 4 times. What is the probability of getting at least one head? The choices are one sixteenth, seven sixteenths, eleven sixteenths, fifteen sixteenths, and three quarters.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "probability of at least one head is 1 minus probability of all tails (1/16), giving 15/16"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-chem-023",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-periodic-atoms",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the full ground-state electron configuration of a neutral chlorine atom (atomic number $Z = 17$)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": " $\\mathrm{1s^2 2s^2 2p^6 3s^2 3p^4}$ "
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": " $\\mathrm{1s^2 2s^2 2p^6 3s^1 3p^6}$ "
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": " $\\mathrm{1s^2 2s^2 2p^6 3s^2 3p^6}$ "
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": " $\\mathrm{1s^2 2s^2 2p^5 3s^2 3p^6}$ "
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": " $\\mathrm{1s^2 2s^2 2p^6 3s^2 3p^5}$ "
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "With atomic number $17$, a neutral chlorine atom has 17 electrons. Filling orbitals according to the Aufbau principle ($\\mathrm{1s}$ then $\\mathrm{2s}$, $\\mathrm{2p}$, $\\mathrm{3s}$, and finally $\\mathrm{3p}$) gives $2 + 2 + 6 + 2 + 5 = 17$, which corresponds to $\\mathrm{1s^2 2s^2 2p^6 3s^2 3p^5}$.",
+  "distractorRationale": {
+    "c": " $\\mathrm{1s^2 2s^2 2p^6 3s^2 3p^6}$ has 18 electrons, corresponding to a chloride anion ($\\mathrm{Cl^-}$) or argon.",
+    "b": " This configuration has incorrect orbital occupancy.",
+    "d": " This prematurely fills the $2p$ orbital with 5 electrons instead of 6.",
+    "a": " This configuration has only 16 electrons, corresponding to sulfur."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "What is the full ground-state electron configuration of a neutral chlorine atom? One s two two s two two p six three s two three p five; One s two two s two two p six three s two three p six; One s two two s two two p six three s one three p six; One s two two s two two p five three s two three p six; One s two two s two two p six three s two three p four.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Neutral chlorine has Z = 17 electrons filled by Aufbau order as 1s2 2s2 2p6 3s2 3p5."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "periodic-atoms"
+  ],
+  "translations": {}
+}

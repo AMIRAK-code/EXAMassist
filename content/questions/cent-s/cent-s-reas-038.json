@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-038",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a survey of $150$ literary readers, $80$ read historical fiction, $70$ read science fiction, and $60$ read biographies. Furthermore, $30$ read both historical and science fiction, $25$ read both historical fiction and biographies, and $20$ read both science fiction and biographies. If $10$ readers read all three genres, how many readers read at least one of these three genres?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$105$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$115$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$125$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$135$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$145$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "To find the number of readers reading at least one genre, apply the three-set inclusion-exclusion formula: $|H \\cup S \\cup B| = |H| + |S| + |B| - (|H \\cap S| + |H \\cap B| + |S \\cap B|) + |H \\cap S \\cap B|$. Substituting the values: $80 + 70 + 60 - (30 + 25 + 20) + 10 = 210 - 75 + 10 = 145$.",
+  "distractorRationale": {
+    "a": "Arises from omitting the triple intersection addition term.",
+    "b": "Results from subtracting pairwise intersections twice by mistake.",
+    "c": "Obtained by omitting pairwise intersection subtractions entirely.",
+    "d": "Arises from a minor arithmetic addition error in the intermediate sum."
+  },
+  "estimatedSeconds": 100,
+  "stimulusRef": null,
+  "accessibilityText": "In a survey of 150 readers, 80 read historical fiction, 70 read science fiction, and 60 read biographies. 30 read historical and science fiction, 25 read historical fiction and biographies, 20 read science fiction and biographies, and 10 read all three. How many read at least one genre? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By inclusion-exclusion for three sets, |H u S u B| = 80 + 70 + 60 - (30 + 25 + 20) + 10 = 210 - 75 + 10 = 145 readers read at least one genre, matching option E."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "inclusion-exclusion"
+  ],
+  "translations": {}
+}

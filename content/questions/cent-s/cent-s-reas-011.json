@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-011",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A university admissions department publishes the rule: 'Applicants are admitted to the honors program only if they achieve a GPA of 3.8 or higher and submit an exemplary research portfolio.' An applicant did not submit an exemplary research portfolio, but did achieve a GPA of 3.9. According to the rule, what is the admission status of this applicant?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Admission status cannot be determined because GPA exceeds the threshold."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The applicant is not admitted to the honors program."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The applicant is placed on the waitlist."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "The applicant is admitted to the honors program."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Admission status is deferred pending portfolio review."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Admission requires both a high GPA and an exemplary portfolio. Since the portfolio condition failed, the required conjunction is false, meaning the applicant cannot be admitted.",
+  "distractorRationale": {
+    "d": "This assumes a high GPA alone is sufficient, ignoring the mandatory conjunctive requirement for an exemplary portfolio.",
+    "a": "This claims uncertainty, overlooking the fact that failing a necessary condition in a conjunction disqualifies the applicant entirely.",
+    "e": "This introduces an administrative deferral policy not supported by the strict logical rule.",
+    "c": "This creates a waitlist category that is absent from the binary admission rule."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "An admissions rule states that applicants are admitted to the honors program only if they achieve a GPA of 3.8 or higher and submit an exemplary research portfolio. Given an applicant with high GPA but no exemplary portfolio, the question asks for their admission status, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-011: selected option b based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

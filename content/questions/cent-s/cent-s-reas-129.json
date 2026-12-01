@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-129",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A cylindrical water tank has a radius of 2 meters and a height of 5 meters. If water is pumped into the empty tank at a constant rate of $0.5 \\pi$ cubic meters per minute, how many minutes will it take to fill the tank completely?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "50 minutes"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "20 minutes"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "30 minutes"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "60 minutes"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "40 minutes"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "The volume of a cylinder is given by $V = \\pi r^2 h$. Substituting $r = 2$ and $h = 5$: $V = \\pi (2^2) (5) = 20\\pi$ cubic meters. The pumping rate is $0.5\\pi$ cubic meters per minute. The time required to fill the tank is $V / \\text{rate} = 20\\pi / 0.5\\pi = 40$ minutes.",
+  "distractorRationale": {
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for 40 minutes.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 40 minutes.",
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 40 minutes.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 40 minutes."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A geometric volume and rate word problem asking for the time required to fill a cylindrical tank, with five time durations in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cylinder volume V = pi * r^2 * h = pi * 2^2 * 5 = 20*pi m^3. At 0.5*pi m^3/min, filling time = 20*pi / (0.5*pi) = 40 minutes, matching only option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-045",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "Worker A can complete a landscaping project in $12$ days, while Worker B can complete the same project in $15$ days. If Worker A works alone for $4$ days and is then joined by Worker B, how many additional days will both workers take together to finish the remaining project?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4\\frac{4}{9}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$5$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$6$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$5\\frac{1}{3}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Worker A completes $\\frac{1}{12}$ of the project per day, and Worker B completes $\\frac{1}{15}$ per day. In $4$ days, Worker A completes $4 \\times \\frac{1}{12} = \\frac{1}{3}$ of the project. The remaining work is $1 - \\frac{1}{3} = \\frac{2}{3}$. Their combined rate is $\\frac{1}{12} + \\frac{1}{15} = \\frac{5}{60} + \\frac{4}{60} = \\frac{9}{60} = \\frac{3}{20}$ of the project per day. The time needed to complete the remaining $\\frac{2}{3}$ of the project together is $\\frac{2}{3} \\div \\frac{3}{20} = \\frac{2}{3} \\times \\frac{20}{3} = \\frac{40}{9} = 4\\frac{4}{9}$ days.",
+  "distractorRationale": {
+    "a": "Arises from underestimating the remaining workload fraction.",
+    "c": "Obtained by rounding to a whole number incorrectly.",
+    "e": "Result of an arithmetic error in dividing the remaining fraction by the combined rate.",
+    "d": "Overestimates the required days by miscalculating Worker A's initial contribution."
+  },
+  "estimatedSeconds": 100,
+  "stimulusRef": null,
+  "accessibilityText": "Worker A can complete a project in 12 days, Worker B in 15 days. Worker A works alone for 4 days, then Worker B joins. How many additional days to finish? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Worker A does 1/12 per day, so in 4 days A finishes 4/12 = 1/3, leaving 2/3. Combined rate is 1/12 + 1/15 = 9/60 = 3/20 per day. Remaining time = (2/3) / (3/20) = 40/9 = 4 4/9 days, matching option B."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "work-rates"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-050",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the area of a regular hexagon with a side length of $4\\text{ cm}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$24\\sqrt{3}\\text{ cm}^2$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$24\\text{ cm}^2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$36\\sqrt{3}\\text{ cm}^2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$48\\sqrt{3}\\text{ cm}^2$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$12\\sqrt{3}\\text{ cm}^2$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "A regular hexagon consists of 6 congruent equilateral triangles of side 4. The area of one is $4\\sqrt{3}\\text{ cm}^2$, so the total area is $6 \\times 4\\sqrt{3} = 24\\sqrt{3}\\text{ cm}^2$.",
+  "distractorRationale": {
+    "d": "Doubles the area incorrectly.",
+    "e": "Halves the correct area.",
+    "c": "Multiplies by an incorrect scaling factor.",
+    "b": "Omits the $\\sqrt{3}$ factor."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the area of a regular hexagon with a side length of 4 cm? The choices are in the order shown: 24 square root of 3 cm^2, 48 square root of 3 cm^2, 12 square root of 3 cm^2, 36 square root of 3 cm^2, and 24 cm^2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "A regular hexagon of side length s = 4 cm consists of 6 equilateral triangles, giving area 6 * (sqrt(3)/4) * 4^2 = 24*sqrt(3) cm^2, uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "hexagon-area"
+  ],
+  "translations": {}
+}

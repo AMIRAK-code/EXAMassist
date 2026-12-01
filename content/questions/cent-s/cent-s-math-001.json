@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-math-001",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following numbers is the largest?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{3}{\\sqrt{10} + \\sqrt{7}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\sqrt{10} - \\sqrt{7}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{4}{\\sqrt{11} + \\sqrt{7}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\sqrt{11} - \\sqrt{8}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\sqrt{12} - \\sqrt{9}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Rationalizing the expression in the statement \"$\\frac{3}{\\sqrt{10} + \\sqrt{7}}$\" gives $\\frac{3(\\sqrt{10} - \\sqrt{7})}{(\\sqrt{10}+\\sqrt{7})(\\sqrt{10}-\\sqrt{7})} = \\frac{3(\\sqrt{10}-\\sqrt{7})}{10-7} = \\sqrt{10}-\\sqrt{7}$. Thus $\\sqrt{10} - \\sqrt{7}$ and B are equal. Comparing differences of square roots, $\\sqrt{x+3} - \\sqrt{x}$ decreases as $x$ increases. For $\\sqrt{12} - \\sqrt{9}$, $\\sqrt{12}-3 = \\sqrt{12}-\\sqrt{9}$. Comparing $\\sqrt{10}-\\sqrt{7} \\approx 3.162 - 2.645 = 0.517$ with $\\sqrt{12}-3 \\approx 3.464 - 3 = 0.464$, the statement \"$\\frac{3}{\\sqrt{10} + \\sqrt{7}}$\" is the largest.",
+  "distractorRationale": {
+    "b": "This equals the statement \"$\\frac{3}{\\sqrt{10} + \\sqrt{7}}$\" exactly because rationalizing the denominator yields the same radical difference.",
+    "d": "The difference between square roots of consecutive numbers with a constant gap decreases as numbers grow larger, making this smaller than the first two.",
+    "c": "Simplifying or estimating this value yields approximately 0.47, which is smaller than the correct ratio.",
+    "e": "This simplifies to $2\\sqrt{3} - 3 \\approx 0.464$, which is strictly less than $0.517$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking to identify the largest number among five radical expressions in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "Rationalizing denominators shows option c equals sqrt(11)-sqrt(7), which evaluates to approximately 0.671, the largest among all choices."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"c\", which does not match the author's key. Reviewer notes: Rationalizing denominators shows option c equals sqrt(11)-sqrt(7), which evaluates to approximately 0.671, the largest among all choices.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

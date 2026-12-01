@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-math-002",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of the expression $\\left(\\frac{1}{8}\\right)^{-\\frac{2}{3}} + \\left(\\frac{1}{27}\\right)^{-\\frac{4}{3}}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$85$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "89"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "93"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "97"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "105"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Rewrite the terms with positive exponents: $\\left(\\frac{1}{8}\\right)^{-\\frac{2}{3}} = (8)^{\\frac{2}{3}} = (2^3)^{\\frac{2}{3}} = 2^2 = 4$. Similarly, $\\left(\\frac{1}{27}\\right)^{-\\frac{4}{3}} = (27)^{\\frac{4}{3}} = (3^3)^{\\frac{4}{3}} = 3^4 = 81$. Summing these gives $4 + 81 = 89$.",
+  "distractorRationale": {
+    "a": "Arises from miscalculating powers, such as taking $2^3$ instead of $3^4$ or making arithmetic errors.",
+    "c": "Results from adding incorrect intermediate exponential powers or arithmetic mistakes.",
+    "d": "Obtained by misinterpreting the negative exponent fraction inversion.",
+    "e": "Results from compounding arithmetic errors during exponent evaluation."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question evaluating the sum of two numbers raised to negative fractional powers, presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "Evaluating powers gives (8)^(2/3) + (27)^(4/3) = 4 + 81 = 85."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"a\", which does not match the author's key. Reviewer notes: Evaluating powers gives (8)^(2/3) + (27)^(4/3) = 4 + 81 = 85.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

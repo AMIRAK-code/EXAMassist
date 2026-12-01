@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-028",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "A bullet of mass $m = 0.020\\,\\mathrm{kg}$ is fired horizontally with a speed of $v = 300\\,\\mathrm{m\\,s^{-1}}$ into a stationary wooden block of mass $M = 1.98\\,\\mathrm{kg}$ resting on a frictionless surface. The bullet embeds itself completely in the block. What is the common speed of the bullet and block immediately after the collision?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1.5\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$2.5\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2.0\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "This is a completely inelastic collision where total linear momentum is conserved: $p_{\\text{initial}} = p_{\\text{final}} \\implies mv = (m + M)V$. Substituting the given values: $m = 0.020\\,\\mathrm{kg}$, $v = 300\\,\\mathrm{m\\,s^{-1}}$, and $M = 1.98\\,\\mathrm{kg}$, we have $0.020 \\times 300 = (0.020 + 1.98) V \\implies 6.0 = 2.0 V$. Solving for the final velocity $V$ yields $V = \\frac{6.0}{2.0} = 3.0\\,\\mathrm{m\\,s^{-1}}$.",
+  "distractorRationale": {
+    "a": "Dividing the initial momentum by twice the total mass or making a decimal placement error.",
+    "e": "Using only the heavy block mass in the denominator without adding the bullet mass.",
+    "d": "Applying an incorrect ratio between the bullet mass and the combined mass.",
+    "b": "Equating the final speed directly to the bullet speed divided by the mass ratio without proper momentum balance."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "A 0.020 kg bullet at 300 m/s hits and embeds in a 1.98 kg stationary block. The choices in the order shown are 1.5 m/s, 2.0 m/s, 2.5 m/s, 3.0 m/s, and 5.0 m/s.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By conservation of linear momentum in a perfectly inelastic collision, m * v = (m + M) * V, so 0.020 * 300 = (0.020 + 1.98) * V, giving 6.0 = 2.00 * V and V = 3.0 m/s, matching option c uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

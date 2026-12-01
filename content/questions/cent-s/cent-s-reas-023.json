@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-023",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the statement: 'There is at least one sovereign bond in the portfolio that does not maintain an investment-grade rating or offer a coupon above four percent.' Which of the following is the exact logical negation of this statement?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Every sovereign bond in the portfolio fails to maintain an investment-grade rating and fails to offer a coupon above four percent."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Every sovereign bond in the portfolio maintains an investment-grade rating and offers a coupon above four percent."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "There is at least one sovereign bond in the portfolio that maintains an investment-grade rating and offers a coupon above four percent."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "No sovereign bonds in the portfolio maintain investment-grade ratings or offer coupons above four percent."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Some sovereign bonds maintain investment-grade ratings but offer coupons below four percent."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Negating an existential disjunction yields a universal conjunction: every sovereign bond in the portfolio maintains an investment-grade rating and offers a coupon above four percent.",
+  "distractorRationale": {
+    "d": "This asserts a universal negative, misinterpreting quantifier and negation structure.",
+    "c": "This restates an existential proposition rather than its logical negation.",
+    "a": "This claims that every bond fails both criteria universally.",
+    "e": "This provides a partial conjunction that fails to cover all portfolio bonds universally."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A statement claims that at least one sovereign bond in the portfolio lacks an investment-grade rating or a coupon above four percent. The question asks for the logical negation of this statement, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The statement is Exists x (not I(x) or not C(x)). Applying quantifier negation and De Morgan's law yields ForAll x (I(x) and C(x)), meaning every bond maintains investment-grade rating and offers a coupon above 4%, matching option B."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-140",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "Let $x_1, x_2, \\dots, x_n$ be a dataset with mean $\\mu = 20$ and variance $\\sigma^2 = 9$. A new dataset is formed by transforming each value as $y_i = 3 - 2x_i$. What are the mean and the variance of the new dataset $y_i$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Mean $43$, Variance $36$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Mean $-37$, Variance $18$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Mean $-37$, Variance $36$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Mean $-43$, Variance $12$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Mean $-43$, Variance $36$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "For $y_i = -2x_i + 3$, the new mean is $-2(20) + 3 = -37$ and the new variance is $(-2)^2 \\times 9 = 36$.",
+  "distractorRationale": {
+    "e": "Subtracts the shift constant instead of adding it.",
+    "b": "Multiplies variance by $2$ instead of squaring the scaling factor.",
+    "d": "Multiplies variance by $\\sqrt{9}$.",
+    "a": "Fails to account for the negative sign on the mean transformation."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A dataset has mean 20 and variance 9. Each value is transformed as y = 3 - 2x. Find the new mean and variance. The choices are Mean -37, Variance 36; Mean -43, Variance 36; Mean -37, Variance 18; Mean -43, Variance 12; and Mean 43, Variance 36.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "New mean is 3 - 2(20) = -37. New variance is (-2)^2 * 9 = 36."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

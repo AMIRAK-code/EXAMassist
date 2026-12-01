@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-092",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which day of the week recorded the highest combined passenger ridership across both lines?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Thursday"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Monday"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Tuesday"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Wednesday"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Friday"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Sum both lines for each day: Monday is $1200 + 900 = 2100$; Tuesday is $1400 + 1100 = 2500$; Wednesday is $1300 + 1050 = 2350$; Thursday is $1500 + 1250 = 2750$; Friday is $1100 + 850 = 1950$. Thursday has the highest combined total of 2,750.",
+  "distractorRationale": {
+    "b": "Monday has a combined total of 2,100, which is lower than Thursday.",
+    "c": "Tuesday has 2,500 passengers, which is high but below Thursday.",
+    "d": "Wednesday total is 2,350, ranking behind Thursday.",
+    "e": "Friday has the lowest total ridership of 1,950."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-013",
+    "version": 1
+  },
+  "accessibilityText": "A question about daily ridership peaks. It asks which day of the week recorded the highest combined passenger count across both lines. The choices are Monday, Tuesday, Wednesday, Thursday, and Friday in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Combined daily ridership: Mon=1200+900=2100, Tue=1400+1100=2500, Wed=1300+1050=2350, Thu=1500+1250=2750, Fri=1100+850=1950. Highest is Thursday (2,750), option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

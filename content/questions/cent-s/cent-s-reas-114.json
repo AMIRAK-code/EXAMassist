@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-114",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A box contains 12 red marbles, 15 blue marbles, and 13 green marbles. What is the minimum number of marbles that must be drawn blindly from the box to guarantee that at least 4 marbles of the same color are obtained?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "9"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "10"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "11"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "12"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "13"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Using the Pigeonhole Principle, to guarantee 4 marbles of the same color among 3 colors (red, blue, green), we consider the worst-case scenario where we draw the maximum possible number of marbles without reaching 4 of any color. That is 3 red, 3 blue, and 3 green marbles, totaling $3 + 3 + 3 = 9$ marbles. Drawing one more marble forces one of the colors to reach 4. Thus, $9 + 1 = 10$ marbles must be drawn.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 10.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 10.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 10.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for 10."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A combinatorial reasoning problem asking for the minimum number of marble draws to guarantee 4 of the same color from a box of three colored sets, with five integer counts in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the pigeonhole principle across 3 colors, worst case without 4 of one color is 3 red + 3 blue + 3 green = 9 marbles. The 10th marble guarantees at least 4 of one color, option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

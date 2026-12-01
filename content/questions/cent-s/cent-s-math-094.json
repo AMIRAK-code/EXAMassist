@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-094",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a laboratory culture, bacteria population $P(t)$ doubles every $3$ hours according to the model $P(t) = P_0 2^{\\frac{t}{3}}$. If the population reaches $64$ times its initial size $P_0$, how many hours $t$ have elapsed?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$12$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$15$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$18$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$21$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$24$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "We set $P(t) = 64 P_0$, so $P_0 2^{\\frac{t}{3}} = 64 P_0$. Dividing by $P_0$ gives $2^{\\frac{t}{3}} = 64$. Since $64 = 2^6$, we equate the exponents: $\\frac{t}{3} = 6$. Multiplying both sides by $3$ gives $t = 18$ hours.",
+  "distractorRationale": {
+    "a": "Results from equating $64$ to $2^4$ instead of $2^6$.",
+    "b": "Results from miscalculating the exponent factor ($5 \\times 3 = 15$).",
+    "d": "Results from multiplying $7$ doubling periods instead of $6$.",
+    "e": "Results from multiplying $8$ doubling periods instead of $6$ ($8 \\times 3 = 24$)."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "In a laboratory culture, bacteria population doubles every 3 hours according to P(t) = P0 * 2^(t/3). If population reaches 64 times P0, how many hours have elapsed? Options: 12, 15, 18, 21, 24.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "2^(t/3) = 64 = 2^6, so t/3 = 6 which gives t = 18 hours"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

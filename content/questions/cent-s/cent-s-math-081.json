@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-081",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the range of the function $f(x) = 3^{x^2 - 1}$ for $x \\in \\mathbb{R}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$[1, +\\infty)$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$(-\\infty, +\\infty)$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\left[\\frac{1}{3}, +\\infty\\right]$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$[3, +\\infty)$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$(0, +\\infty)$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The exponent $x^2 - 1$ has a minimum value of $-1$ when $x = 0$, and as $x \\to \\pm\\infty$, $x^2 - 1 \\to +\\infty$. Thus, the range of the exponent is $[-1, +\\infty)$. Since $f(u) = 3^u$ is an increasing exponential function, its minimum value is $3^{-1} = \\frac{1}{3}$, and it increases without bound. Therefore, the range is $\\left[\\frac{1}{3}, +\\infty\\right]$.",
+  "distractorRationale": {
+    "e": "This assumes standard exponential functions without accounting for the minimum bound imposed by $x^2 - 1 \\ge -1$.",
+    "a": "This assumes the exponent minimum is 0 instead of $-1$.",
+    "d": "This assumes the exponent minimum is 1 instead of $-1$.",
+    "b": "This assumes exponential functions take all real values, ignoring their strictly positive and bounded nature."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the range of f of x equals 3 to the power x squared minus 1 for real x? The choices are intervals of real numbers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Since x^2 >= 0 for all real x, the exponent satisfies x^2 - 1 >= -1 and takes all values in [-1, +inf). Thus 3^(x^2 - 1) takes all values in [3^-1, +inf) = [1/3, +inf). Option c is the only choice with lower bound 1/3 (noting the minor closing bracket typo ] instead of ) after +inf)."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "range"
+  ],
+  "translations": {}
+}

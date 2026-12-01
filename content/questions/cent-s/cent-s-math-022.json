@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-022",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Find all real solutions to the equation $\\sqrt{x+5} + \\sqrt{x} = 5$.",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x = 2$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x = 4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x = 6$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x = 5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x = 3$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Isolate one radical: $\\sqrt{x+5} = 5 - \\sqrt{x}$. Square both sides: $x + 5 = (5 - \\sqrt{x})^2 = 25 - 10\\sqrt{x} + x$. Subtract $x$ from both sides: $5 = 25 - 10\\sqrt{x} \\implies 10\\sqrt{x} = 20 \\implies \\sqrt{x} = 2$. Squaring again gives $x = 4$. Check solution: $\\sqrt{4+5} + \\sqrt{4} = 3 + 2 = 5$, which is correct.",
+  "distractorRationale": {
+    "a": "Results from arithmetic errors during radical isolation and squaring.",
+    "e": "Results from approximation or minor calculation mistakes.",
+    "d": "Results from incorrect squaring expansion.",
+    "c": "Results from substitution errors."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A question solving an irrational radical equation, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Testing x = 4 gives sqrt(9) + sqrt(4) = 3 + 2 = 5, which satisfies the equation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

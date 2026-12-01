@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-117",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An urn contains $5$ red marbles and $3$ green marbles. Two marbles are drawn at random one after the other without replacement. What is the probability that both drawn marbles are red?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{3}{28}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{2}{7}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{5}{14}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{25}{64}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{10}{21}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Total marbles initially = $8$. The probability that the first marble is red is $\\frac{5}{8}$. After drawing one red marble, $4$ red marbles and $3$ green marbles remain $(\\text{total } 7$). The probability that the second marble is also red is $\\frac{4}{7}$. Multiplying these gives $\\frac{5}{8} \\times \\frac{4}{7} = \\frac{20}{56} = \\frac{5}{14}$.",
+  "distractorRationale": {
+    "d": "Assumes sampling with replacement.",
+    "e": "Inverts the fraction or miscalculates the remaining marble count.",
+    "b": "Arrives at $\\frac{2}{7}$ through incorrect cancellation.",
+    "a": "Calculates the probability of drawing red then green or similar error."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "An urn contains 5 red marbles and 3 green marbles. Two marbles are drawn without replacement. Find the probability that both are red. The choices are twenty-five sixty-fourths, five fourteenths, ten twenty-firsts, two sevenths, and three twenty-eighths.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "probability both drawn are red is (5/8) * (4/7) = 20/56 = 5/14"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

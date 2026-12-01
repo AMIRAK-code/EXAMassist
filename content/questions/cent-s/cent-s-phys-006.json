@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-006",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-quantities-vectors",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Two vectors $\\vec{P}$ and $\\vec{Q}$ each have a magnitude of $10\\,\\mathrm{units}$ and act at an angle of $60^{\\circ}$ to each other. What is the magnitude of their resultant vector?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$20\\,\\mathrm{units}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$10\\sqrt{3}\\,\\mathrm{units}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$10\\sqrt{2}\\,\\mathrm{units}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$5\\sqrt{3}\\,\\mathrm{units}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$10\\,\\mathrm{units}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Using the law of cosines for vectors: $R = \\sqrt{P^{2} + Q^{2} + 2PQ\\cos\\theta}$. Here $P=10$, $Q=10$, and $\\theta = 60^{\\circ}$ ($\\cos 60^{\\circ} = 0.5$). Thus, $R = \\sqrt{100 + 100 + 2(10)(10)(0.5)} = \\sqrt{300} = 10\\sqrt{3}\\,\\mathrm{units}$.",
+  "distractorRationale": {
+    "e": "This would be the magnitude if the angle were $120^{\\circ}$ rather than $60^{\\circ}$.",
+    "a": "This is the magnitude if the two vectors were parallel ($0^{\\circ}$).",
+    "c": "This would be the magnitude if the angle were $90^{\\circ}$.",
+    "d": "This is half the correct magnitude due to an error in the cosine term."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Two vectors P and Q each have a magnitude of 10 units and act at an angle of 60 degrees to each other. What is the magnitude of their resultant vector? 10 units. 10 sqrt(3) units. 20 units. 10 sqrt(2) units. 5 sqrt(3) units.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Resultant magnitude is sqrt(10^2 + 10^2 + 2*10*10*cos(60)) = sqrt(300) = 10*sqrt(3) units."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "vectors"
+  ],
+  "translations": {}
+}

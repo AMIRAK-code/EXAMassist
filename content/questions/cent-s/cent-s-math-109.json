@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-109",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A club has $6$ men and $4$ women. A subcommittee of $4$ members is to be formed containing exactly $2$ men and $2$ women. How many such subcommittees can be formed?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$30$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$60$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$90$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$120$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$210$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Choose $2$ men from $6$ in $\\binom{6}{2} = \\frac{6 \\cdot 5}{2 \\cdot 1} = 15$ ways. Choose $2$ women from $4$ in $\\binom{4}{2} = \\frac{4 \\cdot 3}{2 \\cdot 1} = 6$ ways. By the fundamental counting principle, the total number of subcommittees is $15 \\cdot 6 = 90$.",
+  "distractorRationale": {
+    "a": "Results from adding combinations instead of multiplying ($15 + 6 = 21$, adjusted incorrectly).",
+    "b": "Results from calculating $\\binom{6}{2}$ incorrectly or multiplying by a wrong factor.",
+    "d": "Results from calculating permutations instead of combinations or arithmetic error.",
+    "e": "Results from calculating total combinations $\\binom{10}{4} = 210$ without gender constraints."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A club has 6 men and 4 women. A subcommittee of 4 members is to be formed containing exactly 2 men and 2 women. How many such subcommittees can be formed? Options: 30, 60, 90, 120, 210.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "number of ways is C(6,2) * C(4,2) = 15 * 6 = 90"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "combinatorics-prob"
+  ],
+  "translations": {}
+}

@@ -239,3 +239,37 @@ export function lessonSchema(options: {
     publisher: { '@id': `${options.siteUrl}#organization` },
   };
 }
+
+/** A multi-slide revision deck paired with a free course. */
+export function slideDeckSchema(options: {
+  siteUrl: string;
+  url: string;
+  name: string;
+  description: string;
+  courseUrl: string;
+  courseName: string;
+  slideCount: number;
+  teaches: string[];
+  datePublished: string;
+  dateModified: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'LearningResource',
+    '@id': options.url,
+    name: options.name,
+    description: options.description,
+    url: options.url,
+    inLanguage: 'en',
+    learningResourceType: 'Presentation',
+    educationalUse: 'Revision and self-study',
+    teaches: options.teaches,
+    timeRequired: `PT${Math.max(30, options.slideCount * 2)}M`,
+    isAccessibleForFree: true,
+    datePublished: options.datePublished,
+    dateModified: options.dateModified,
+    isPartOf: { '@type': 'Course', '@id': options.courseUrl, name: options.courseName },
+    author: { '@type': 'Organization', '@id': `${options.siteUrl}#organization`, name: 'UniExamer' },
+    publisher: { '@id': `${options.siteUrl}#organization` },
+  };
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-003",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the statement: 'Every active member in the research group has published at least one peer-reviewed paper or has secured an external grant.' If this statement is strictly false, which of the following must be true?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "There is at least one active member who has published a paper and secured an external grant."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Every active member in the research group has published a paper and secured a grant."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "There is at least one active member in the research group who has neither published a peer-reviewed paper nor secured an external grant."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "No active members in the research group have published papers or secured grants."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "All members of the research group are inactive."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The negation of a universal statement ('for all members, either published or secured a grant') is an existential statement: there exists at least one member for whom both conditions fail (neither published nor secured a grant).",
+  "distractorRationale": {
+    "d": "This claims that no active members have published or secured grants, which is an over-negation.",
+    "b": "This replaces the disjunction with a conjunction for every member, which is a stronger claim than negation requires.",
+    "a": "This describes a situation that satisfies the original statement rather than its negation.",
+    "e": "This alters the domain from active members to all members being inactive, which is unwarranted."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A statement claims that every active member in the research group has published at least one peer-reviewed paper or secured an external grant. Given that this statement is false, the question asks which must be true, presented with five choices in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-003: selected option c based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

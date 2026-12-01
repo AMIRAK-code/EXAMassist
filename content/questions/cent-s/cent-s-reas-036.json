@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-036",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a delegation of $60$ diplomats, $35$ speak German, $30$ speak French, and $10$ speak neither language. How many diplomats speak both German and French?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$12$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$15$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$18$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$20$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Total diplomats = $60$. Diplomats speaking neither = $10$, so the number speaking at least one language is $60 - 10 = 50$. Using the inclusion-exclusion principle: $|G \\cup F| = |G| + |F| - |G \\cap F|$. Substituting: $50 = 35 + 30 - |G \\cap F|$, which gives $50 = 65 - |G \\cap F|$. Thus, $|G \\cap F| = 65 - 50 = 15$.",
+  "distractorRationale": {
+    "a": "Arises from failing to subtract the neither count correctly from the total.",
+    "b": "Result of an arithmetic miscalculation in the final subtraction.",
+    "d": "Obtained by adding rather than subtracting the union from the sum of individual sets.",
+    "e": "Results from assuming zero individuals speak neither language."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "In a delegation of 60 diplomats, 35 speak German, 30 speak French, and 10 speak neither. How many speak both languages? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Out of 60 diplomats, 10 speak neither, so |G u F| = 60 - 10 = 50. Thus |G intersect F| = 35 + 30 - 50 = 15 diplomats speak both German and French, matching option C."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "inclusion-exclusion"
+  ],
+  "translations": {}
+}

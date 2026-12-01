@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-031",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "How many atoms of oxygen are present in $2.0\\text{ moles}$ of calcium carbonate, $\\text{CaCO}_3$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1.81 \\times 10^{24}$ oxygen atoms"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$6.02 \\times 10^{23}$ oxygen atoms"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3.61 \\times 10^{24}$ oxygen atoms"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$6.02 \\times 10^{24}$ oxygen atoms"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.20 \\times 10^{24}$ oxygen atoms"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Each formula unit of calcium carbonate ($\\text{CaCO}_3$) contains $3\\text{ oxygen atoms}$. In $2.0\\text{ moles}$ of $\\text{CaCO}_3$, the total number of moles of oxygen atoms is $2.0 \\times 3 = 6.0\\text{ moles}$. Multiplying by Avogadro's number ($6.02 \\times 10^{23}\\text{ atoms/mol}$) gives $6.0 \\times 6.02 \\times 10^{23} = 3.61 \\times 10^{24}\\text{ oxygen atoms}$.",
+  "distractorRationale": {
+    "b": "This represents Avogadro's number for a single mole without multiplying by the number of moles or oxygen atoms per formula unit.",
+    "e": "This value multiplies $2.0\\text{ moles}$ by Avogadro's number but forgets to account for the $3$ oxygen atoms in each $\\text{CaCO}_3$ unit.",
+    "d": "This calculation incorrectly multiplies by $10$ instead of scaling by the $3$ oxygen atoms per mole of compound.",
+    "a": "This multiplies $1.0\\text{ mole}$ by $3$ and Avogadro's number, but uses an incorrect multiplier for the $2.0\\text{ moles}$ given."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "How many atoms of oxygen are present in 2.0 moles of calcium carbonate, CaCO3? Options show different totals of oxygen atoms calculated using Avogadro's number.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "2.0 moles of CaCO3 contain 2.0 * 3 = 6.0 moles of O atoms. Multiplying by Avogadro's number (6.02e23) gives 3.61e24 oxygen atoms."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "moles"
+  ],
+  "translations": {}
+}

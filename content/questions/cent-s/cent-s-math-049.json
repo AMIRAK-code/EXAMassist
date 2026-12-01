@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-049",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the area of a triangle with side lengths $5\\text{ cm}$, $5\\text{ cm}$, and $6\\text{ cm}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$15\\text{ cm}^2$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$12\\text{ cm}^2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$24\\text{ cm}^2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$10\\text{ cm}^2$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$20\\text{ cm}^2$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The altitude to the base of length 6 divides the isosceles triangle into right triangles with hypotenuse 5 and base leg 3. The height is $h = \\sqrt{5^2 - 3^2} = 4\\text{ cm}$. The area is $\\frac{1}{2} \\cdot 6 \\cdot 4 = 12\\text{ cm}^2$.",
+  "distractorRationale": {
+    "a": "Arrives at an incorrect value through arithmetic errors.",
+    "d": "Underestimates the height or base components.",
+    "c": "Forgets to multiply by $\\frac{1}{2}$.",
+    "e": "Results from incorrect application of formula."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the area of a triangle with side lengths 5 cm, 5 cm, and 6 cm? The choices are in the order shown: 12 cm^2, 15 cm^2, 10 cm^2, 24 cm^2, and 20 cm^2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For an isosceles triangle with sides 5, 5, and base 6, the altitude to the base is sqrt(5^2 - 3^2) = 4 cm; the area is 0.5 * 6 * 4 = 12 cm^2, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "triangle-area"
+  ],
+  "translations": {}
+}

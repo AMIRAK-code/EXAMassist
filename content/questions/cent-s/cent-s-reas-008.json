@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-008",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the argument: 'All certified auditors are detail-oriented. Some risk analysts are not detail-oriented. Therefore, some risk analysts are not certified auditors.' Is this argument valid, and why?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Valid; because the conclusion merely restates the second premise in terms of certification."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Invalid; the term 'detail-oriented' is distributed in both premises, leading to an illicit minor term fallacy."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Valid; because risk analysts and certified auditors belong to mutually exclusive professional categories."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Valid; if all auditors are detail-oriented, anyone who lacks detail-orientation cannot be an auditor, so a risk analyst who lacks detail-orientation cannot be certified."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Invalid; some risk analysts might be certified auditors even if they are not detail-oriented."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "By the contrapositive of the first premise, anyone who is not detail-oriented cannot be a certified auditor. Since some risk analysts are not detail-oriented, those same analysts cannot be certified auditors, making the argument valid.",
+  "distractorRationale": {
+    "b": "This incorrectly claims the argument is invalid due to a distribution fallacy.",
+    "c": "This asserts mutual exclusivity, which is stronger than necessary.",
+    "e": "This contradicts the premise that risk analysts in question lack detail-orientation while assuming they could still be auditors.",
+    "a": "This mischaracterizes the conclusion as a mere restatement, ignoring the deductive bridge."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A syllogistic argument posits that all certified auditors are detail-oriented and some risk analysts are not detail-oriented, concluding that some risk analysts are not certified auditors. The question asks whether this argument is valid and why, with five choices in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-008: selected option d based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

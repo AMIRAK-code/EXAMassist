@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-039",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-division-genetics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a dihybrid cross of pea plants involving round/wrinkled seeds ($R/r$) and yellow/green seeds ($Y/y$), two plants heterozygous for both traits ($RrYy \\times RrYy$) are crossed. According to Mendel's Law of Independent Assortment, what fraction of the offspring will exhibit both recessive phenotypes (wrinkled and green seeds)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{1}{16}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{3}{16}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{1}{4}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{1}{2}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{9}{16}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "By applying the product rule for independent loci, the probability of homozygous recessive for round/wrinkled ($rr$) is $\\frac{1}{4}$ and for yellow/green ($yy$) is $\\frac{1}{4}$. Multiplying these probabilities ($\\frac{1}{4} \\times \\frac{1}{4}$) gives $\\frac{1}{16}$ for offspring exhibiting both recessive traits.",
+  "distractorRationale": {
+    "e": "Represents the proportion of offspring showing both dominant phenotypes ($\\frac{9}{16}$).",
+    "b": "Represents the proportion of offspring showing one dominant and one recessive phenotype ($\\frac{3}{16}$).",
+    "c": "Represents the single-locus recessive probability ($\\frac{1}{4}$), failing to account for the second independent gene.",
+    "d": "Overestimates the joint probability by assuming incomplete segregation."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the fraction of offspring exhibiting both recessive phenotypes in a dihybrid cross of double heterozygotes, with five choices: 9/16, 3/16, 1/16, 1/4, and 1/2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In RrYy x RrYy under independent assortment, P(rr) = 1/4 and P(yy) = 1/4, so P(rryy) = 1/4 * 1/4 = 1/16."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "division-genetics"
+  ],
+  "translations": {}
+}

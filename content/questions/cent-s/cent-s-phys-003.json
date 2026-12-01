@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-003",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-quantities-vectors",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A train travels at a constant speed of $90\\,\\mathrm{km\\,h^{-1}}$. What is its speed expressed in SI base units ($\\mathrm{m\\,s^{-1}}$)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$90\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$324\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$15\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$32.4\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$25\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "To convert from $\\mathrm{km\\,h^{-1}}$ to $\\mathrm{m\\,s^{-1}}$, divide by $3.6$: $90 / 3.6 = 25\\,\\mathrm{m\\,s^{-1}}$ (since $90 \\times 1000\\,\\mathrm{m} / 3600\\,\\mathrm{s} = 90 \\times \\frac{5}{18} = 25$).",
+  "distractorRationale": {
+    "d": "This results from multiplying or dividing incorrectly by factors of 10 or pi.",
+    "a": "This fails to convert the units and incorrectly keeps the numerical value unchanged.",
+    "b": "This results from multiplying $90$ by $3.6$ instead of dividing.",
+    "c": "This is an underestimate resulting from an incorrect conversion factor."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A train travels at a constant speed of 90 km h^-1. What is its speed expressed in SI base units (m s^-1)? 25 m s^-1. 32.4 m s^-1. 90 m s^-1. 324 m s^-1. 15 m s^-1.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Converting 90 km/h to m/s by dividing by 3.6 yields 25 m/s."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "conversions"
+  ],
+  "translations": {}
+}

@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
-import { courseLessons, courseMinutes, coursePath, courseUpdatedOn, getCourse, lessonCount, lessonLang, lessonPath, listCourses } from '@/lib/courses/catalogue';
+import { courseLessons, courseMinutes, coursePath, courseUpdatedOn, getCourse, lessonCount, lessonLang, lessonPath, listCourses, slidesPath } from '@/lib/courses/catalogue';
 import { getHub } from '@/lib/exams/registry';
 import { freeTestPath } from '@/lib/billing/config';
 import { CONTENT_LANG, pageAlternates } from '@/i18n/alternates';
@@ -85,7 +85,12 @@ export default async function CoursePage({ params }: Props) {
             dateModified: courseUpdatedOn(course),
             minutes: courseMinutes(course),
             syllabus: course.units.map((unit) => ({ name: unit.title, description: unit.summary })),
-            lessons: lessons.map((lesson) => ({ name: lesson.title, url: absoluteUrl(lessonPath(course, lesson)) })),
+            lessons: [
+              ...(course.slideDeckSummary
+                ? [{ name: course.slideDeckSummary.title, url: absoluteUrl(slidesPath(course)) }]
+                : []),
+              ...lessons.map((lesson) => ({ name: lesson.title, url: absoluteUrl(lessonPath(course, lesson)) })),
+            ],
           }),
         ]}
       />
@@ -96,6 +101,11 @@ export default async function CoursePage({ params }: Props) {
           <p className="text-sm text-ink-subtle">{summary}</p>
           <div className="mt-4 flex flex-wrap gap-3">
             {lessons[0] ? <ButtonLink href={lessonPath(course, lessons[0])}>{t('course.start')}</ButtonLink> : null}
+            {course.slideDeckSummary ? (
+              <ButtonLink href={slidesPath(course)} variant="secondary">
+                {t('course.openSlides', { count: course.slideDeckSummary.slideCount })}
+              </ButtonLink>
+            ) : null}
             {hub ? (
               <ButtonLink href={`/exams/${hub.slug}`} variant="secondary">
                 {t('course.examGuide', { exam: hub.label })}
@@ -105,6 +115,19 @@ export default async function CoursePage({ params }: Props) {
         </PageHeader>
 
         <Markdown source={course.introMd} className="prose-academic font-serif" />
+
+        {course.slideDeckSummary ? (
+          <Card className="mt-6">
+            <p className="eyebrow">{t('slides.eyebrow', { count: course.slideDeckSummary.slideCount, exam: hub?.label ?? course.examPublisher })}</p>
+            <h2 className="mt-1 font-heading text-lg font-semibold">{course.slideDeckSummary.title}</h2>
+            <p className="mt-1 text-sm text-ink-muted">{course.slideDeckSummary.description}</p>
+            <div className="mt-4">
+              <ButtonLink href={slidesPath(course)} size="sm">
+                {t('course.openSlides', { count: course.slideDeckSummary.slideCount })}
+              </ButtonLink>
+            </div>
+          </Card>
+        ) : null}
 
         {course.interactive ? (
           <div className="mt-6">

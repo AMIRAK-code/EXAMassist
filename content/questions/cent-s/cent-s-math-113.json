@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-113",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A standard six-sided die is rolled once. What is the probability that the resulting number is either an even number or a multiple of $3$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{1}{6}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{1}{3}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{1}{2}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{2}{3}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{5}{6}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The sample space of a fair six-sided die is $\\{1, 2, 3, 4, 5, 6\\}$. The even numbers are $\\{2, 4, 6\\}$ (probability $\\frac{3}{6} = \\frac{1}{2}$), and the multiples of $3$ are $\\{3, 6\\}$ (probability $\\frac{2}{6} = \\frac{1}{3}$). Their intersection, numbers that are both even and multiples of $3$, is $\\{6\\}$ (probability $\\frac{1}{6}$). Using the inclusion-exclusion principle, the probability of the union is $\\frac{3}{6} + \\frac{2}{6} - \\frac{1}{6} = \\frac{4}{6} = \\frac{2}{3}$.",
+  "distractorRationale": {
+    "a": "Confuses the intersection with the union or miscalculates, yielding only the single overlapping outcome $\\{6\\}$.",
+    "b": "Accounts only for the multiples of $3$ or incorrectly adds probabilities without accounting for the sample space overlap.",
+    "c": "Accounts only for the even numbers, omitting the multiple of $3$ that is $3$.",
+    "e": "Assumes five out of six numbers qualify, failing to correctly identify which numbers are neither even nor multiples of $3$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A standard six-sided die is rolled once. Find the probability that the result is an even number or a multiple of 3. The choices are one sixth, one third, two thirds, one half, and five sixths.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "favorable outcomes for even or multiple of 3 are {2,3,4,6}, which is 4 out of 6, simplifying to 2/3"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-043",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-division-genetics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A point mutation in the coding region of a gene changes a codon from $UUA$ (which codes for Leucine) to $UUG$ (which also codes for Leucine). What type of mutation is this classified as?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Deletion mutation"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Frameshift mutation"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Silent mutation"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Missense mutation"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Nonsense mutation"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Due to the degeneracy of the genetic code, multiple codons can specify the same amino acid. A substitution mutation that alters a codon to a synonymous one encoding the identical amino acid has no effect on the protein sequence and is termed a silent mutation.",
+  "distractorRationale": {
+    "e": "A nonsense mutation introduces a premature stop codon, resulting in a truncated polypeptide.",
+    "d": "A missense mutation changes a codon to specify a different amino acid, altering protein structure.",
+    "b": "A frameshift mutation involves insertions or deletions of nucleotides not in multiples of three, shifting the reading frame.",
+    "a": "A deletion mutation removes one or more nucleotides from the DNA sequence."
+  },
+  "estimatedSeconds": 70,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the classification of a point mutation that results in the same amino acid due to code degeneracy, with five choices: Nonsense, Missense, Silent, Frameshift, and Deletion.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "A point mutation from UUA to UUG still encodes Leucine without altering the polypeptide sequence, making it a silent mutation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "division-genetics"
+  ],
+  "translations": {}
+}

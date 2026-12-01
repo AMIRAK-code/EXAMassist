@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-045",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A parallel-plate capacitor has a capacitance $C$. If the separation between the plates is doubled while keeping the plate area and dielectric constant unchanged, what is the new capacitance?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4C$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{1}{4}C$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{1}{2}C$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$C$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2C$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The capacitance of a parallel-plate capacitor is given by $C = \\varepsilon_0 \\frac{A}{d}$, where $A$ is area and $d$ is plate separation. Capacitance is inversely proportional to plate separation ($C \\propto \\frac{1}{d}$). Doubling the separation $d$ halves the capacitance to $\\frac{1}{2}C$.",
+  "distractorRationale": {
+    "b": "Assumes an inverse-square dependence on plate separation ($1/d^2$).",
+    "d": "Assumes capacitance does not depend on plate separation.",
+    "e": "Assumes capacitance is directly proportional to plate separation.",
+    "a": "Assumes a direct square dependence on plate separation."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A parallel-plate capacitor has capacitance C. Plate separation is doubled. Five options give the new capacitance in terms of C.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For a parallel-plate capacitor, C = epsilon * A / d; doubling plate separation d halves the capacitance to (1/2)C, matching option c uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "capacitance"
+  ],
+  "translations": {}
+}

@@ -1,6 +1,6 @@
 import { EXAM_HUBS, getConfigsForHub } from '@/lib/exams/registry';
 import { listGuides } from '@/lib/content/guides';
-import { canonicalLessonPath, courseLessons, coursePath, lessonCount, listCourses } from '@/lib/courses/catalogue';
+import { canonicalLessonPath, courseLessons, coursePath, lessonCount, listCourses, slidesPath } from '@/lib/courses/catalogue';
 import { INDEPENDENCE_NOTICE, SITE, absoluteUrl } from '@/lib/site';
 import { SUPPORT } from '@/lib/support';
 
@@ -53,6 +53,9 @@ export function llmsTxt(): string {
     link('Courses', '/courses', `${listCourses().length} free, structured courses with worked examples, common traps and quick checks, each listed below with its lessons.`),
     ...listCourses().flatMap((course) => [
       link(course.title, coursePath(course), `${course.description} ${lessonCount(course)} lessons.`),
+      ...(course.slideDeckSummary
+        ? [`  ${link(course.slideDeckSummary.title, slidesPath(course), course.slideDeckSummary.description)}`]
+        : []),
       ...courseLessons(course).map((lesson) => `  ${link(lesson.title, canonicalLessonPath(course, lesson), lesson.summary)}`),
     ]),
     '',

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-041",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-fluids-thermo",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "How much heat is required to completely melt $200\\,\\text{g}$ of ice at $0^\\circ\\text{C}$ into water at $0^\\circ\\text{C}$? (The specific latent heat of fusion for water is $L_f = 3.34 \\times 10^5\\,\\text{J/kg}$)",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3.34 \\times 10^5\\,\\text{J}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$6.68 \\times 10^4\\,\\text{J}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$6.68 \\times 10^5\\,\\text{J}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$3.34 \\times 10^4\\,\\text{J}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$3.34 \\times 10^3\\,\\text{J}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The heat required for a phase change is given by $Q = m L_f$. First, convert the mass from grams to kilograms: $m = 200\\,\\text{g} = 0.200\\,\\text{kg}$. Then calculate $Q = 0.200\\,\\text{kg} \\times 3.34 \\times 10^5\\,\\text{J/kg} = 6.68 \\times 10^4\\,\\text{J}$.",
+  "distractorRationale": {
+    "e": "Results from a factor of 100 error in unit conversion of grams to kilograms.",
+    "d": "Results from using $m = 0.02\\,\\text{kg}$ instead of $0.200\\,\\text{kg}$.",
+    "a": "Uses mass equal to $1\\,\\text{kg}$ or forgets to multiply by the mass $0.2\\,\\text{kg}$.",
+    "c": "Results from using $m = 2.0\\,\\text{kg}$ instead of $0.200\\,\\text{kg}$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Heat required to melt 200 grams of ice at 0 degrees Celsius. Latent heat of fusion is 3.34 times 10 to the fifth Joules per kilogram. Five options give heat values in Joules.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Heat needed to melt the ice is Q = m * L_f = 0.200 kg * 3.34e5 J/kg = 6.68e4 J, matching option b uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "thermodynamics",
+    "latent-heat"
+  ],
+  "translations": {}
+}

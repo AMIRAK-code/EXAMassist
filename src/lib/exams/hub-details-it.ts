@@ -63,6 +63,23 @@ const IT: Readonly<Record<string, ExamDetailsTranslation>> = {
     admissionsCycle: TOLC_CYCLE_IT,
     sections: { mathematics: 'Matematica', logic: 'Logica', sciences: 'Scienze', 'verbal-comprehension': 'Comprensione verbale' },
   },
+  'cent-s': {
+    name: 'CISIA CEnT-S (Scienze, in lingua inglese)',
+    scaleLabel: 'Punteggio grezzo (non normalizzato) del CEnT-S su 65',
+    summary:
+      'Il CEnT-S (CISIA English Test - Sciences) è il test di ammissione unificato in lingua inglese del CISIA per i corsi di laurea triennale e a ciclo unico erogati in inglese in ingegneria, scienze, economia, farmacia, biologia, psicologia e aree affini nelle università pubbliche italiane, al posto degli ex English TOLC-I, English TOLC-E ed English TOLC-F. Prevede sei sezioni consecutive, ciascuna con un proprio tempo: Lettura e comprensione 10 domande in 30 minuti, Matematica 15 in 30, Ragionamento su testi e dati 15 in 30, Biologia 10 in 20, Chimica 10 in 20 e Fisica 5 in 10, per un totale di 65 domande a cinque opzioni in 140 minuti, senza calcolatrice. Il punteggio grezzo assegna 1 punto per ogni risposta esatta, 0 per ogni risposta non data e −0,25 per ogni risposta errata; a fine macro-periodo il CISIA pubblica anche un punteggio normalizzato corretto per la difficoltà del modulo, e ogni ateneo pondera le sezioni e fissa la propria soglia nel bando. Si sostiene nelle aule universitarie (CEnT@UNI) o a distanza su Webex (CEnT@HOME), al massimo una volta per macro-periodo (contributo 55 €).',
+    versionLabel:
+      'CISIA CEnT-S secondo gli aggiornamenti di ottobre 2026 per il ciclo 1° novembre 2026 – 31 ottobre 2027, verificato direttamente sulla pagina struttura e sillabo del CISIA e sul regolamento Rules-CEnT.pdf.',
+    admissionsCycle: '1° novembre 2026 – 31 ottobre 2027 (cinque macro-periodi; al massimo un tentativo per macro-periodo)',
+    sections: {
+      'reading-and-comprehension': 'Lettura e comprensione',
+      mathematics: 'Matematica',
+      'reasoning-on-texts-and-data': 'Ragionamento su testi e dati',
+      biology: 'Biologia',
+      chemistry: 'Chimica',
+      physics: 'Fisica',
+    },
+  },
   imat: {
     name: 'IMAT - test di ammissione ai corsi di Medicina in lingua inglese',
     scaleLabel: 'Punteggio IMAT su 90',

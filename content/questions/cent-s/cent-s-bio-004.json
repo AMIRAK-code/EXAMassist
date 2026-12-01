@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-004",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-molecules",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "During the formation of a polypeptide chain from 15 individual amino acid monomers via condensation reactions, how many water molecules are released?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "15 water molecules are released."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "16 water molecules are released."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Zero water molecules are released because condensation consumes water."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "14 water molecules are released."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "30 water molecules are released."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Each peptide bond formed between two amino acids is a condensation reaction that releases one molecule of water ($\\mathrm{H_2O}$). To link $n$ amino acids into a single linear chain, exactly $n - 1$ peptide bonds are formed. Therefore, linking 15 amino acids requires 14 peptide bonds, resulting in the release of 14 water molecules.",
+  "distractorRationale": {
+    "a": "Releasing 15 water molecules would incorrectly assume one water molecule is released per amino acid rather than per peptide bond linkage.",
+    "e": "Releasing 30 water molecules overestimates the count, confusing it with twice the number of monomers.",
+    "b": "Releasing 16 water molecules would correspond to linking 17 amino acids, not 15.",
+    "c": "Condensation reactions release water molecules during bond formation, whereas hydrolysis reactions consume water to break bonds."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the number of water molecules released when 15 amino acids form a polypeptide chain, with five choices listing 14, 15, 30, 16, and zero.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Linking N amino acid monomers into a linear polypeptide requires N - 1 peptide bonds, and each peptide bond forms via a condensation reaction releasing one H2O molecule. For N = 15 amino acids, 15 - 1 = 14 water molecules are released. Therefore option D is uniquely correct."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "cents-bio-molecules"
+  ],
+  "translations": {}
+}

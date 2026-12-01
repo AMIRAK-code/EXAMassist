@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-031",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A block of mass $m = 4.0\\,\\mathrm{kg}$ is attached to a horizontal spring of spring constant $k = 100\\,\\mathrm{N\\,m^{-1}}$ and undergoes simple harmonic motion on a frictionless surface with an amplitude $A = 0.20\\,\\mathrm{m}$. What is the maximum speed of the block during its oscillation?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2.5\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$0.5\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.0\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "In simple harmonic motion, total mechanical energy is conserved. The maximum kinetic energy at the equilibrium position equals the maximum elastic potential energy stored at maximum displacement (amplitude): $\\frac{1}{2} k A^2 = \\frac{1}{2} m v_{\\max}^2$. Solving for maximum speed: $v_{\\max} = A \\sqrt{\\frac{k}{m}}$. Substituting the values: $A = 0.20\\,\\mathrm{m}$, $k = 100\\,\\mathrm{N\\,m^{-1}}$, and $m = 4.0\\,\\mathrm{kg}$, we get $v_{\\max} = 0.20 \\sqrt{\\frac{100}{4.0}} = 0.20 \\sqrt{25} = 0.20 \\times 5.0 = 1.0\\,\\mathrm{m\\,s^{-1}}$.",
+  "distractorRationale": {
+    "c": "Halving the amplitude or making an error in the square root calculation.",
+    "b": "Multiplying by an incorrect frequency factor or squaring the amplitude twice.",
+    "a": "Using an incorrect ratio between mass and spring constant.",
+    "d": "Equating maximum speed to the product of spring constant and amplitude without mass scaling."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A 4.0 kg block on a spring with k = 100 N/m oscillates with amplitude 0.20 m. The choices in the order shown are 0.5 m/s, 1.0 m/s, 2.0 m/s, 2.5 m/s, and 4.0 m/s.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In simple harmonic motion, maximum speed is v_max = A * omega = A * sqrt(k / m) = 0.20 * sqrt(100 / 4.0) = 0.20 * 5.0 = 1.0 m/s, matching option e uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

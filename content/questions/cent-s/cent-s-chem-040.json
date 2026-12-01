@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-040",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the mass of a single molecule of water, $\\text{H}_2\\text{O}$? (Atomic masses: $\\text{H} = 1$, $\\text{O} = 16$; Avogadro's number $N_A = 6.02 \\times 10^{23}\\text{ mol}^{-1}$)",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3.00 \\times 10^{-22}\\text{ g}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1.00 \\times 10^{-24}\\text{ g}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$1.80 \\times 10^{-22}\\text{ g}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$3.00 \\times 10^{-23}\\text{ g}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.80 \\times 10^{-23}\\text{ g}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The molar mass of $\\text{H}_2\\text{O}$ is $18\\text{ g/mol}$. The mass of a single molecule is found by dividing the molar mass by Avogadro's number: $18\\text{ g/mol} / (6.02 \\times 10^{23}\\text{ mol}^{-1}) \\approx 2.99 \\times 10^{-23}\\text{ g}$, which rounds to $3.00 \\times 10^{-23}\\text{ g}$ for single molecule mass.",
+  "distractorRationale": {
+    "e": "This results from an arithmetic error in dividing $18$ by $6.02$, yielding an incorrect exponent scale.",
+    "c": "This shifts the decimal place incorrectly, resulting in a tenfold overestimation of the molecular mass.",
+    "a": "This overestimates the mass by a factor of ten due to exponent miscalculation.",
+    "b": "This is an arbitrary small mass value unrelated to the molar mass of water and Avogadro's number."
+  },
+  "estimatedSeconds": 70,
+  "stimulusRef": null,
+  "accessibilityText": "What is the mass of a single molecule of water? Options show very small gram values.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Molar mass of H2O = 18 g/mol. Mass of one molecule = 18 / (6.02e23) = 2.99e-23 g, which rounds to 3.00e-23 g."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "molecular-mass"
+  ],
+  "translations": {}
+}

@@ -52,6 +52,7 @@ describe('page titles', () => {
       ['courses', 'page.tsx'],
       ['courses', '[course]', 'page.tsx'],
       ['courses', '[course]', '[lesson]', 'page.tsx'],
+      ['courses', '[course]', 'slides', 'page.tsx'],
     ]) {
       const source = fs.readFileSync(path.join(app, ...file), 'utf8');
       const metadata = source.slice(source.indexOf('export async function generateMetadata'));

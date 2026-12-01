@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-033",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "For what value of the parameter $k$ does the linear system \\begin{cases} kx + 2y = 6 \\\\ 8x + ky = 12 \\end{cases} have no solution?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$k = 0$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$k = 4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$k = -2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$k = \\pm 4$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$k = -4$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "A linear system has no solution when the lines are parallel and distinct, which occurs when the determinant of the coefficient matrix is zero and the constant ratio is inconsistent. The determinant is $\\begin{vmatrix} k & 2 \\\\ 8 & k \\end{vmatrix} = k^2 - 16 = 0$, giving $k = 4$ or $k = -4$. Testing $k = 4$: the system becomes $4x + 2y = 6$ and $8x + 4y = 12$, which represent the exact same line, yielding infinitely many solutions. Testing $k = -4$: the system becomes $-4x + 2y = 6$ and $8x - 4y = 12$, which simplify to $-2x + y = 3$ and $-2x + y = -3$. These are distinct parallel lines with different intercepts, yielding no solution. Thus, $k = -4$ is the correct value.",
+  "distractorRationale": {
+    "b": "Yields infinitely many solutions because the equations become dependent multiples.",
+    "d": "Includes both determinant roots without checking consistency of the constant terms.",
+    "a": "Assumes zero parameter produces parallel lines without evaluating the resulting equations.",
+    "c": "Arrives at an incorrect parameter value through arithmetic error in the cross-product."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "For what value of the parameter k does the linear system kx + 2y = 6 and 8x + ky = 12 have no solution? The choices are in the order shown: k = -4, k = 4, k = plus or minus 4, k = 0, and k = -2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For no solution, coefficient ratios must match while constant ratio differs: k/8 = 2/k gives k = +/-4; k = 4 yields 1/2 = 1/2 = 6/12 (infinite solutions), whereas k = -4 yields -1/2 = -1/2 != 1/2 (no solution), uniquely matching option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "linear-system"
+  ],
+  "translations": {}
+}

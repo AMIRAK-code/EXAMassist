@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-031",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-division-genetics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A diploid somatic cell of an organism contains $2n = 16$ chromosomes and a DNA content of $2c$ in the $G_1$ phase of interphase. What are the chromosome number and DNA content of this cell when it enters the $G_2$ phase of interphase?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "16 chromosomes and $4c$ DNA content"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "32 chromosomes and $4c$ DNA content"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "8 chromosomes and $2c$ DNA content"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "16 chromosomes and $2c$ DNA content"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "32 chromosomes and $2c$ DNA content"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "During the S phase of interphase, DNA replication occurs, doubling the cellular DNA content from $2c$ to $4c$ while sister chromatids are formed. However, the centromere number does not change during replication, so the chromosome count remains at $16$ (each now consisting of two sister chromatids) entering the $G_2$ phase.",
+  "distractorRationale": {
+    "d": "Fails to account for DNA replication during the S phase, incorrectly assuming DNA content remains unchanged.",
+    "b": "Incorrectly doubles the chromosome count; chromosomes replicate their DNA but do not separate at their centromeres until anaphase.",
+    "e": "Doubles the chromosome number while keeping DNA content at the pre-replication level, which violates the mechanics of DNA synthesis.",
+    "c": "Halves the chromosome count as if meiosis had occurred instead of standard interphase preparation for mitosis."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the chromosome number and DNA content in G2 phase given 2n equals 16 and 2c DNA in G1 phase, with five choices ranging across chromosome counts of 16, 32, or 8 and DNA contents of 2c or 4c.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In G1, the cell has 2n = 16 unduplicated chromosomes and 2c DNA. During S phase, DNA replication doubles the DNA content from 2c to 4c, producing 16 duplicated chromosomes each made of two sister chromatids joined at one centromere. Thus in G2, chromosome number stays 16 while DNA content is 4c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "division-genetics"
+  ],
+  "translations": {}
+}

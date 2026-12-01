@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-024",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In an organizational workflow, four departments (P, Q, R, and S) are subject to operational dependencies:\n1. If Department P implements automation, then Department Q upgrades its software.\n2. Department Q upgrades its software only if Department R secures additional budget.\n3. Department R secures additional budget if and only if Department S expands its personnel.\nIf Department S does not expand its personnel, what can be deduced about Department P?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Department P implements automation."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Department R secures additional budget."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Department P implementation status cannot be determined."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Department P does not implement automation."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Department Q upgrades its software."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Tracing backward: S does not expand personnel $\\rightarrow$ R does not secure budget $\\rightarrow$ Q does not upgrade software $\\rightarrow$ P does not implement automation.",
+  "distractorRationale": {
+    "a": "This concludes Department P implements automation, violating the reverse chain.",
+    "e": "This asserts Department Q upgrades software, ignoring the blocking effect of R's lack of budget.",
+    "c": "This claims uncertainty, overlooking the strict deterministic deduction chain.",
+    "b": "This claims Department R secures budget, contradicting the biconditional link when S does not expand."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Four departments have conditional and biconditional workflow dependencies. Given that Department S does not expand personnel, the question asks what can be deduced about Department P, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Dependencies: P -> Q, Q -> R, R <-> S. Given not S, the biconditional gives not R; modus tollens on Q -> R gives not Q; modus tollens on P -> Q gives not P (Department P does not implement automation), matching option D."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

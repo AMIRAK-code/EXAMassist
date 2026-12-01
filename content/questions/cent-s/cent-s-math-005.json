@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-005",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the greatest common divisor (GCD) of $1080$ and $756$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$36$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$72$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "108"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "216"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "252"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Prime factorize both numbers: $1080 = 10 \\times 108 = (2 \\times 5) \\times (2^2 \\times 3^3) = 2^3 \\times 3^3 \\times 5^1$. For $756$: $756 \\div 4 = 189$, $189 = 9 \\times 21 = 3^3 \\times 7$, so $756 = 2^2 \\times 3^3 \\times 7^1$. The GCD takes the minimum exponent for each common prime factor: $2^2 \\times 3^3 = 4 \\times 27 = 108$.",
+  "distractorRationale": {
+    "a": "Half of the correct GCD, resulting from missing a factor of 2 or 3.",
+    "b": "Results from taking $2^3 \\times 3^2$ or stopping Euclidean algorithm prematurely.",
+    "d": "Double the correct GCD, representing the LCM or an error in prime factor selection.",
+    "e": "Equals $756 \\div 3$, which is a common divisor but not the greatest common divisor."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the greatest common divisor of 1080 and 756, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Prime factorizations are 1080 = 2^3 * 3^3 * 5 and 756 = 2^2 * 3^3 * 7, giving GCD = 2^2 * 3^3 = 108."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-026",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "A small block of mass $m = 1.0\\,\\mathrm{kg}$ slides down a frictionless, curved ramp starting from rest at a height $h = 5.0\\,\\mathrm{m}$ above the ground. At the bottom of the ramp, it enters a rough horizontal track where the coefficient of kinetic friction is $\\mu_k = 0.20$. Taking $g = 10\\,\\mathrm{m\\,s^{-2}}$, what distance $d$ does the block travel on the horizontal track before coming to a complete stop?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$20\\,\\mathrm{m}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$15\\,\\mathrm{m}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$25\\,\\mathrm{m}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$50\\,\\mathrm{m}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$10\\,\\mathrm{m}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "By conservation of mechanical energy, the gravitational potential energy at the top of the ramp is entirely converted into kinetic energy: $E_k = mgh$. As the block moves along the rough horizontal track, all of this kinetic energy is dissipated by friction: $W_{\\text{friction}} = f_k d = \\mu_k mg d$. Equating the initial potential energy to the work done by friction: $mgh = \\mu_k mg d$, which simplifies to $h = \\mu_k d$. Solving for the stopping distance $d$: $d = \\frac{h}{\\mu_k} = \\frac{5.0\\,\\mathrm{m}}{0.20} = 25\\,\\mathrm{m}$.",
+  "distractorRationale": {
+    "e": "Multiplying height by friction coefficient instead of dividing, yielding $5.0 \\times 0.2 = 1.0\\,\\mathrm{m}$ or similar.",
+    "b": "Using an incorrect energy conservation ratio or arithmetic division error.",
+    "a": "Dividing height by half the friction coefficient.",
+    "d": "Failing to account for the mass cancellation and equating distance directly to height times gravity."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "A 1.0 kg block slides from a 5.0 m high ramp onto a track with friction coefficient 0.20 and g = 10 m/s^2. The choices in the order shown are 10 m, 15 m, 20 m, 25 m, and 50 m.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Initial gravitational potential energy mgh converts to kinetic energy and is dissipated by friction: mgh = mu_k * m * g * d, so d = h / mu_k = 5.0 / 0.20 = 25 m, matching option c uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

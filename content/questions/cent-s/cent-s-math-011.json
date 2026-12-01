@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-011",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the remainder when $3^{2026}$ is divided by $7$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$6$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Examine the powers of $3$ modulo $7$: $3^1 \\equiv 3 \\pmod 7$, $3^2 \\equiv 2 \\pmod 7$, $3^3 \\equiv 6 \\equiv -1 \\pmod 7$. Since $3^3 \\equiv -1 \\pmod 7$, we have $3^6 \\equiv 1 \\pmod 7$. The exponent $2026$ is divided by $6$: $2026 = 6 \\times 337 + 4$. Thus, $3^{2026} \\equiv (3^6)^{337} \\times 3^4 \\equiv 1^{337} \\times 81 \\equiv 4 \\pmod 7$.",
+  "distractorRationale": {
+    "a": "Arises from assuming Fermat's Little Theorem applies with exponent 6 yielding 1 directly.",
+    "b": "Results from arithmetic errors in modular exponentiation cycles.",
+    "c": "Results from an off-by-one error in cycle remainder indexing.",
+    "e": "Results from incorrect modular multiplication."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A modular arithmetic question asking for the remainder of a large power divided by 7, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Powers of 3 modulo 7 repeat every 6 terms. Since 2026 = 6(337) + 4, 3^2026 = 3^4 = 81 = 4 mod 7."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

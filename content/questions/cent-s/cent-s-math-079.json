@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-079",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $f(x) = 5^x$, which of the following expressions is equal to $f(x + 2) - f(x)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$25 \\cdot 5^x$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5^2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$24 \\cdot 5^{2x}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$24 \\cdot 5^x$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2 \\cdot 5^x$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Using exponent rules, $f(x + 2) = 5^{x+2} = 5^x \\cdot 5^2 = 25 \\cdot 5^x$. Substituting this into the expression gives $25 \\cdot 5^x - 5^x = (25 - 1) \\cdot 5^x = 24 \\cdot 5^x$.",
+  "distractorRationale": {
+    "e": "This subtracts the exponent addition value linearly instead of using exponential expansion.",
+    "a": "This evaluates only $f(x+2)$ without subtracting the original $f(x)$ term.",
+    "b": "This evaluates $5^2$ without retaining the exponential factor $5^x$.",
+    "c": "This incorrectly squares the exponent term when factoring."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "If f of x equals 5 to the power x, which expression equals f of x plus 2 minus f of x? The choices are algebraic expressions involving powers of 5.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "f(x + 2) - f(x) = 5^(x + 2) - 5^x = 25*5^x - 5^x = 24*5^x, uniquely matching option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "algebra"
+  ],
+  "translations": {}
+}

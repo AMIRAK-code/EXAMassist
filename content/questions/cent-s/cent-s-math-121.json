@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-121",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A single card is drawn at random from a standard $52$-card deck. What is the probability that the card is either a face card $(\\text{Jack, Queen, King})$ or a spade?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{15}{52}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{4}{13}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{11}{26}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{25}{52}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{7}{13}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "There are $12$ face cards and $13$ spades, with $3$ overlapping face spades. Using inclusion-exclusion: $\\frac{12 + 13 - 3}{52} = \\frac{22}{52} = \\frac{11}{26}$.",
+  "distractorRationale": {
+    "b": "Calculates $\\frac{16}{52} = \\frac{4}{13}$ by miscounting.",
+    "a": "Calculates $\\frac{15}{52}$ by adding face cards and non-face spades.",
+    "d": "Calculates $\\frac{25}{52}$ without subtracting the $3$ overlapping cards.",
+    "e": "Arrives at $\\frac{28}{52} = \\frac{7}{13}$ through an incorrect set union calculation."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A card is drawn from a standard 52-card deck. Find the probability it is a face card or a spade. The choices are four thirteenths, eleven twenty-sixths, fifteen fifty-seconds, twenty-five fifty-seconds, and seven thirteenths.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "using inclusion-exclusion: (12 face cards + 13 spades - 3 face spades) / 52 = 22/52 = 11/26"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

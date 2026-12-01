@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-027",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A car of mass $m = 1000\\,\\mathrm{kg}$ is traveling at a speed of $v = 20\\,\\mathrm{m\\,s^{-1}}$ on a flat horizontal road. The driver applies the brakes, generating a constant braking force of $F = 4000\\,\\mathrm{N}$. What distance does the car travel before coming to a complete halt?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$80\\,\\mathrm{m}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$25\\,\\mathrm{m}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$100\\,\\mathrm{m}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$50\\,\\mathrm{m}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$40\\,\\mathrm{m}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "According to the work-energy theorem, the work done by the braking force removes the entire kinetic energy of the car: $\\frac{1}{2} m v^2 = F d$. Substituting the values: $m = 1000\\,\\mathrm{kg}$, $v = 20\\,\\mathrm{m\\,s^{-1}}$, and $F = 4000\\,\\mathrm{N}$, we get $\\frac{1}{2}(1000)(20^2) = 4000 d \\implies 500 \\times 400 = 4000 d \\implies 200000 = 4000 d$. Solving for $d$ gives $d = \\frac{200000}{4000} = 50\\,\\mathrm{m}$.",
+  "distractorRationale": {
+    "b": "Failing to square the velocity term properly or using linear velocity in the work equation.",
+    "e": "Using half the braking force or miscalculating the kinetic energy factor.",
+    "a": "Multiplying kinetic energy by two instead of dividing.",
+    "c": "Equating momentum instead of kinetic energy to the work done by the braking force."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A 1000 kg car at 20 m/s brakes with 4000 N of force. The choices in the order shown are 25 m, 40 m, 50 m, 80 m, and 100 m.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the work-energy theorem, braking work equals initial kinetic energy: F * d = 0.5 * m * v^2, so 4000 * d = 0.5 * 1000 * 20^2 = 200,000 J, giving d = 50 m, matching option d uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

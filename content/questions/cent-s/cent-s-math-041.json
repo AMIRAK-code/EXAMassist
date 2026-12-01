@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-041",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the sum of the interior angles of a regular convex heptagon (7-sided polygon)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$540^\\circ$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$900^\\circ$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$720^\\circ$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$1080^\\circ$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1260^\\circ$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The sum of the interior angles of any $n$-sided convex polygon is given by $(n - 2) \\cdot 180^\\circ$. For a heptagon, $n = 7$, yielding $(7 - 2) \\cdot 180^\\circ = 5 \\cdot 180^\\circ = 900^\\circ$.",
+  "distractorRationale": {
+    "d": "Uses $n = 8$ (octagon formula calculation).",
+    "e": "Uses $n = 9$ (nonagon formula calculation).",
+    "c": "Uses $n = 6$ (hexagon formula calculation).",
+    "a": "Uses $n = 5$ (pentagon formula calculation)."
+  },
+  "estimatedSeconds": 45,
+  "stimulusRef": null,
+  "accessibilityText": "What is the sum of the interior angles of a regular convex heptagon (7-sided polygon)? The choices are in the order shown: 900 degrees, 1080 degrees, 1260 degrees, 720 degrees, and 540 degrees.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For a 7-sided polygon (n = 7), the sum of interior angles is (n - 2) * 180 degrees = 5 * 180 = 900 degrees, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "polygon"
+  ],
+  "translations": {}
+}

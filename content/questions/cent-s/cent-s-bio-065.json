@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-065",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-plants-ecology",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In logistic population growth models, what happens to population growth rate as population size ($N$) approaches the carrying capacity ($K$)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The growth rate becomes negative and instantly exterminates the species."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The growth rate slows down and approaches zero as $N$ nears $K$."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The growth rate remains completely constant regardless of population density."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "The growth rate accelerates exponentially without any upper limit."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The growth rate oscillates wildly between positive infinity and negative infinity."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "In logistic growth, the term $(K - N)/K$ acts as a density-dependent braking factor. As $N$ approaches $K$, this factor approaches zero, causing the overall population growth rate to slow down and plateau at carrying capacity.",
+  "distractorRationale": {
+    "d": "Exponential growth occurs when resources are unlimited, not when approaching carrying capacity.",
+    "a": "Population growth rate approaches zero (plateauing), rather than dropping precipitously to total extinction.",
+    "c": "Constant growth rate characterizes unconstrained linear or exponential models, not density-dependent logistic growth.",
+    "e": "Logistic growth models produce a smooth sigmoidal curve without wild infinite oscillations."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Stem asks about logistic population growth as N approaches K. Five choices are presented in the order shown: accelerates exponentially, slows down and approaches zero, becomes negative, remains constant, and oscillates wildly.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In logistic growth dN/dt = rN(1 - N/K), as N approaches carrying capacity K, (1 - N/K) approaches 0, so the growth rate slows toward zero."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "ecology"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-116",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A club has $8$ distinct members. In how many ways can a subcommittee of $3$ members be chosen?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$24$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$56$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$70$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$336$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$512$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Since the order of members in the subcommittee does not matter, we use combinations: $\\binom{8}{3} = \\frac{8!}{3!(8-3)!} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$.",
+  "distractorRationale": {
+    "a": "Multiplies $8 \\times 3 = 24$, treating it as a simple product rather than combinations.",
+    "d": "Calculates the arrangement permutation where order matters instead of combinations.",
+    "e": "Calculates an incorrect exponential power.",
+    "c": "Arrives at $70$, which is $\\binom{8}{4}$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A club has 8 distinct members. In how many ways can a subcommittee of 3 members be chosen? The choices are 24, 56, 336, 512, and 70.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "combinations C(8,3) = (8*7*6)/6 = 56"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

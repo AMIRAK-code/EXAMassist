@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-039",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-fluids-thermo",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A closed rigid container holds a fixed mass of ideal gas. If $500\\,\\text{J}$ of thermal energy is added to the gas, what is the change in the internal energy $\\Delta U$ of the gas?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0\\,\\text{J}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1000\\,\\text{J}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$250\\,\\text{J}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$500\\,\\text{J}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$-500\\,\\text{J}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "According to the First Law of Thermodynamics, $\\Delta U = Q - W$. Since the container is rigid, the volume cannot change, meaning the work done by the gas is zero ($W = p\\Delta V = 0$). Thus, all the added thermal energy goes into increasing the internal energy: $\\Delta U = Q = 500\\,\\text{J}$.",
+  "distractorRationale": {
+    "a": "Assumes internal energy does not change when heat is added.",
+    "c": "Halves the added heat arbitrarily, confusing work partitioning in isobaric expansions.",
+    "e": "Assumes internal energy decreases when heat is added.",
+    "b": "Doubles the heat added, assuming work equal to heat was also added."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A closed rigid container holds an ideal gas. 500 Joules of thermal energy are added. Five options give possible values for the change in internal energy.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In a rigid container delta_V = 0 so work W = 0; by the first law of thermodynamics, delta_U = Q - W = 500 J - 0 = 500 J, matching option d uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "thermodynamics",
+    "first-law"
+  ],
+  "translations": {}
+}

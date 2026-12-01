@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-020",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a philosophical debate, four speakers (W, X, Y, and Z) make statements about epistemological truth:\n- Speaker W: 'Speaker X or Speaker Y speaks the truth.'\n- Speaker X: 'If Speaker Z is truthful, then Speaker W is not truthful.'\n- Speaker Y: 'Speaker Z is not truthful.'\n- Speaker Z: 'Speaker W and Speaker X are both truthful.'\nSuppose exactly two of the four speakers are telling the truth. Which speakers are telling the truth?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Speakers W and X"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Speakers W and Z"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Speakers Y and Z"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Speakers X and Z"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Speakers X and Y"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Testing the assignment where Speakers X and Y tell the truth while W and Z lie: Y's statement means Z is not truthful, making X's conditional statement vacuously true, consistent with exactly two true speakers.",
+  "distractorRationale": {
+    "b": "Assuming W and Z are truthful leads to contradictions in conjunction evaluations.",
+    "a": "If W and X were truthful, Y's statement truth value conflicts with Z's veracity status.",
+    "c": "If Y and Z were truthful, Z's assertion of truthfulness is violated.",
+    "d": "If X and Z were truthful, Z's claim requires W to be truthful as well, exceeding the limit."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Four speakers make statements about epistemological truth, with exactly two telling the truth. The question asks which two speakers are telling the truth, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": false,
+      "uniquenessChecked": false,
+      "workingNotes": "Formalize W: X or Y, X: Z -> not W, Y: not Z, Z: W and X. If Z=T then W=T and X=T, contradicting X (T -> F = F). If Z=F then Y=T, forcing W=T and X=T (since Z=F makes Z -> not W true), which forces Z=W and X=T, contradicting Z=F. Thus zero of the five options are valid."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"a\", which does not match the author's key. Reviewer notes: Formalize W: X or Y, X: Z -> not W, Y: not Z, Z: W and X. If Z=T then W=T and X=T, contradicting X (T -> F = F). If Z=F then Y=T, forcing W=T and X=T (since Z=F makes Z -> not W true), which forces Z=W and X=T, contradicting Z=F. Thus zero of the five options are valid.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

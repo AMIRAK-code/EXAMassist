@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-052",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A light ray travels from air (refractive index $n_1 \\approx 1.0$) into a transparent medium with a refractive index of $n_2 = \\sqrt{2}$. If the angle of incidence in air is $45^\\circ$, what is the angle of refraction in the medium?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$90^\\circ$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$30^\\circ$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$60^\\circ$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$45^\\circ$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$75^\\circ$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Snell's law is $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$. Substituting the values: $1.0 \\times \\sin(45^\\circ) = \\sqrt{2} \\times \\sin\\theta_2$. Since $\\sin(45^\\circ) = \\frac{\\sqrt{2}}{2}$, we have $\\frac{\\sqrt{2}}{2} = \\sqrt{2} \\sin\\theta_2$. Dividing both sides by $\\sqrt{2}$ gives $\\sin\\theta_2 = \\frac{1}{2}$, which corresponds to an angle of refraction $\\theta_2 = 30^\\circ$.",
+  "distractorRationale": {
+    "d": "Assumes the angle of refraction equals the angle of incidence, ignoring refraction.",
+    "c": "Inverts the refractive indices or trigonometric values incorrectly.",
+    "e": "Results from summing or misapplying trigonometric identities.",
+    "a": "Assumes total internal reflection or grazing emergence incorrectly."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A light ray passes from air into a medium of refractive index square root of 2 at 45 degrees incidence angle. Five options give refraction angles.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By Snell's law, n1 * sin(theta1) = n2 * sin(theta2), so 1.0 * sin(45 deg) = sqrt(2) * sin(theta2), giving sin(theta2) = (sqrt(2)/2) / sqrt(2) = 0.5 and theta2 = 30 deg, matching option b uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "waves",
+    "snells-law"
+  ],
+  "translations": {}
+}

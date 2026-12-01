@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-008",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An item's price is first increased by $25\\%$, then decreased by $20\\%$, and finally increased by $10\\%$. What is the net percentage change in the item's price from its original value?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\text{Increase of } 15\\%$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\text{Increase of } 20\\%$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$0\\%$ (no change)"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\text{Increase of } 5\\%$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\text{Increase of } 10\\%$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Let the original price be $P$. Successive multipliers are $1.25$ ($+25\\%$), $0.80$ ($-20\\%$), and $1.10$ ($+10\\%$). The final price is $P \\times 1.25 \\times 0.80 \\times 1.10$. Since $1.25 \\times 0.80 = \\frac{5}{4} \\times \\frac{4}{5} = 1$, the product simplifies to $P \\times 1 \\times 1.10 = 1.10P$. This represents a net increase of $10\\%$.",
+  "distractorRationale": {
+    "c": "Assumes the percentage increases and decreases cancel out algebraically.",
+    "d": "Results from miscalculating the net compounding effect as $5\\%$.",
+    "a": "Results from adding nominal percentages directly instead of multiplying factors.",
+    "b": "Results from arithmetic errors in successive percentage compounding."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A word problem asking for the net percentage change after three successive price adjustments, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Successive multipliers are 1.25 * 0.80 * 1.10 = 1.10, representing a net increase of 10%."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-math-093",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of $\\log_4\\left(\\frac{1}{64}\\right) + \\log_9(27)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$-\\frac{9}{2}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$-\\frac{5}{2}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$-\\frac{3}{2}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{3}{2}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{5}{2}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Evaluate the first term: $\\log_4\\left(\\frac{1}{64}\\right) = \\log_4(4^{-3}) = -3$. Evaluate the second term: $\\log_9(27) = \\log_{3^2}(3^3) = \\frac{3}{2} \\log_3(3) = \\frac{3}{2}$. Summing them gives $-3 + \\frac{3}{2} = -\\frac{6}{2} + \\frac{3}{2} = -\\frac{5}{2}$.",
+  "distractorRationale": {
+    "a": "Results from adding both terms as negatives or miscalculating the second logarithm.",
+    "c": "Results from arithmetic sign errors when combining $-3$ and $\\frac{3}{2}$.",
+    "d": "Results from treating the first logarithmic value as positive ($3 + \\frac{3}{2} = \\frac{9}{2}$).",
+    "e": "Results from incorrect fraction addition or sign reversal."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the value of log base 4 of one sixty-fourth plus log base 9 of 27? Options: -9/2, -5/2, -3/2, 3/2, 5/2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": false,
+      "uniquenessChecked": true,
+      "workingNotes": "log_4(1/64) = -3 and log_9(27) = 3/2, sum is -3 + 1.5 = -1.5 = -3/2"
+    },
+    "notes": "Author verified key uniqueness and distractor rationales."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"c\", which does not match the author's key. Reviewer notes: log_4(1/64) = -3 and log_9(27) = 3/2, sum is -3 + 1.5 = -1.5 = -3/2",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

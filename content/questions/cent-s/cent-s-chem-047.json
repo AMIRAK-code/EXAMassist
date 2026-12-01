@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-047",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following correctly expresses the equilibrium constant expression $K_c$ for the heterogeneous equilibrium:\\n$\\text{CaCO}_3(s) \\rightleftharpoons \\text{CaO}(s) + \\text{CO}_2(g)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$K_c = \\frac{[\\text{CaCO}_3]}{[\\text{CaO}][\\text{CO}_2]}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$K_c = [\\text{CaO}][\\text{CO}_2]$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$K_c = \\frac{[\\text{CaO}][\\text{CO}_2]}{[\\text{CaCO}_3]}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$K_c = \\frac{1}{[\\text{CO}_2]}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$K_c = [\\text{CO}_2]$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "In heterogeneous equilibria, pure solids ($\\text{CaCO}_3(s)$, $\\text{CaO}(s))$ have constant activities and are omitted from the equilibrium constant expression. Only gaseous and aqueous species appear. Therefore, the equilibrium expression depends solely on the concentration of carbon dioxide gas: $K_c = [\\text{CO}_2]$.",
+  "distractorRationale": {
+    "c": "This incorrectly includes pure solid substances in the equilibrium fraction.",
+    "a": "This inverts the reaction quotient ratio and includes solid phases.",
+    "d": "This places the gaseous product in the denominator, which is incorrect for products.",
+    "b": "This incorrectly includes the solid calcium oxide while omitting solid calcium carbonate."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "Which expression correctly gives Kc for CaCO3(s) <=> CaO(s) + CO2(g)? Options show mathematical fractions involving concentrations.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For heterogeneous equilibrium CaCO3(s) rightleftharpoons CaO(s) + CO2(g), pure solids have activity of 1, so Kc = [CO2], which corresponds to option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "equilibrium",
+    "equilibrium-constant"
+  ],
+  "translations": {}
+}

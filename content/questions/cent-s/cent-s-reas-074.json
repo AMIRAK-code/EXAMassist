@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-074",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the irrigation water consumption per tonne of harvested yield for Sector Barley?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "1.25 ML/t"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "0.25 ML/t"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "0.50 ML/t"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "0.75 ML/t"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "1.00 ML/t"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "For Sector Barley, irrigation water = 1800 ML and harvest yield = 3600 tonnes. Dividing water by yield gives $1800 \\div 3600 = 0.50$ ML/t.",
+  "distractorRationale": {
+    "b": "Underestimates the water-to-yield ratio.",
+    "d": "Overestimates the water per tonne ratio.",
+    "e": "Overestimates the ratio; $1.00$ ML/t would require 3600 ML for 3600 tonnes.",
+    "a": "Significantly exceeds the correct water intensity ratio."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-007",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for water consumption per tonne for Sector Barley, with five rate values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Sector Barley irrigation water consumption per tonne is 1800 ML divided by 3600 tonnes, equaling 0.50 ML/t."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "water-intensity"
+  ],
+  "translations": {}
+}

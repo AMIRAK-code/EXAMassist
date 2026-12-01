@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-047",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the radius of the circle given by the equation $x^2 + y^2 - 4x + 6y - 12 = 0$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$5$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\sqrt{12}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$7$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$25$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\sqrt{17}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Completing the square for $x^2 - 4x + y^2 + 6y = 12$ yields $(x - 2)^2 + (y + 3)^2 = 25$. Since $r^2 = 25$, the radius is $r = 5$.",
+  "distractorRationale": {
+    "d": "Mistakenly gives $r^2$ instead of the radius.",
+    "b": "Takes the constant term directly without completing the square.",
+    "c": "Arrives at an incorrect value through arithmetic errors.",
+    "e": "Fails to add complete square constants correctly."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the radius of the circle given by the equation x^2 + y^2 - 4x + 6y - 12 = 0? The choices are in the order shown: 5, 25, square root of 12, 7, and square root of 17.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Completing the square on x^2 - 4x + y^2 + 6y = 12 yields (x - 2)^2 + (y + 3)^2 = 12 + 4 + 9 = 25, so the radius is sqrt(25) = 5, uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "circle-equation"
+  ],
+  "translations": {}
+}

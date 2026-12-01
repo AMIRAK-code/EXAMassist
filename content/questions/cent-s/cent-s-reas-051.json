@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-051",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A cistern can be filled by an inlet pipe in $4$ hours and emptied by a drain pipe in $6$ hours. If both pipes are opened simultaneously when the cistern is empty, how many hours will it take for the cistern to be completely filled?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$8$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$10$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$12$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$14$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$16$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The inlet pipe fills $\\frac{1}{4}$ of the cistern per hour, and the drain pipe empties $\\frac{1}{6}$ of the cistern per hour. Working together, the net filling rate is $\\frac{1}{4} - \\frac{1}{6} = \\frac{3}{12} - \\frac{2}{12} = \\frac{1}{12}$ of the cistern per hour. The total time required to fill the cistern completely is the reciprocal of the net rate: $\\frac{1}{1/12} = 12$ hours.",
+  "distractorRationale": {
+    "a": "Arises from adding rather than subtracting the drain rate from the inlet rate.",
+    "b": "Result of an arithmetic error in fractional subtraction.",
+    "d": "Obtained by miscalculating the common denominator difference.",
+    "e": "Overestimates the time required by assuming a slower net filling rate."
+  },
+  "estimatedSeconds": 85,
+  "stimulusRef": null,
+  "accessibilityText": "An inlet pipe fills a cistern in 4 hours while a drain empties it in 6 hours. If both are open, how many hours to fill it? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Net filling rate is 1/4 - 1/6 = 1/12 per hour, taking exactly 12 hours to fill."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "work-rates"
+  ],
+  "translations": {}
+}

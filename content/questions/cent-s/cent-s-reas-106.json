@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-106",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the total combined number of consultations (in-person plus tele-consultations) in the month of March?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "6,500"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "7,000"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "7,500"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "8,000"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "8,500"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "In March, in-person visits are 45 (hundreds) and tele-consultations are 30 (hundreds). The sum in hundreds is $45 + 30 = 75$. Converting to actual consultations by multiplying by 100 gives $75 \\times 100 = 7,500$.",
+  "distractorRationale": {
+    "b": "7,000 underestimates March consultations by 500.",
+    "d": "8,000 overestimates March consultations.",
+    "a": "This choice proposes 6,500, which results from misapplying the condition or calculation in the problem.",
+    "e": "8,500 exceeds the correct March total."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-018",
+    "version": 1
+  },
+  "accessibilityText": "A question about March consultations. It asks for the total combined in-person and tele-consultations in March. The choices are 7,500, 7,000, 8,000, 6,500, and 8,500 in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In March, in-person visits = 45 hundred and tele-consultations = 30 hundred. Combined total = (45 + 30) * 100 = 7,500 consultations, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

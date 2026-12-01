@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-102",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the value of $x$ satisfying $\\log_2(x) + \\log_2(x-2) = 3$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x = 4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x = -2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x = -2$ or $x = 4$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x = 2$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x = 8$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Combine logarithms: $\\log_2(x(x-2)) = 3$. Convert to exponential form: $x(x-2) = 2^3 = 8$. Expanding gives $x^2 - 2x - 8 = 0$. Factoring yields $(x-4)(x+2) = 0$, giving potential roots $x = 4$ and $x = -2$. Checking domain constraints ($x > 0$ and $x - 2 > 0$), $x = -2$ is extraneous because $\\log_2(-2)$ is undefined. Thus, only $x = 4$ is valid.",
+  "distractorRationale": {
+    "b": "Accepts the extraneous negative root while missing the valid positive root.",
+    "c": "Includes both algebraic roots without checking logarithmic domain restrictions.",
+    "d": "Results from evaluating argument constraints incorrectly.",
+    "e": "Results from equating the right-hand side directly to the solution without solving the quadratic."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the value of x satisfying log base 2 of x plus log base 2 of x minus 2 equals 3? Options: x = 4, x = -2, x = -2 or x = 4, x = 2, x = 8.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "log_2(x(x-2)) = 3 implies x(x-2) = 8, x^2 - 2x - 8 = 0, giving x = 4 since domain requires x > 2"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

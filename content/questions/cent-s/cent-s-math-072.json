@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-072",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following describes the monotonicity of the function $f(x) = x^3 - 3x$ on the interval $[-1, 1]$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "It is first decreasing, then increasing on $[-1, 1]$."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "It is strictly increasing on $[-1, 1]$."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "It is strictly decreasing on $[-1, 1]$."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "It is constant on $[-1, 1]$."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "It is increasing on $[-1, 0]$ and decreasing on $[0, 1]$."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "To analyze monotonicity, we examine the derivative $f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$. Setting $f'(x) = 0$ gives critical points at $x = -1$ and $x = 1$. On the interval $(-1, 1)$, $f'(x) < 0$ because $x^2 < 1$, making $3x^2 - 3$ negative. Therefore, the function is strictly decreasing on the entire interval $[-1, 1]$.",
+  "distractorRationale": {
+    "b": "This incorrectly assumes cubic functions are always increasing across any symmetric interval around the origin.",
+    "d": "This assumes zero derivative everywhere, confusing critical points with constant functions.",
+    "e": "This reverses the sign of the derivative behavior on the subintervals.",
+    "a": "This reverses the actual behavior; the function decreases between the local max at $-1$ and local min at $1$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Which of the following describes the monotonicity of f of x equals x cubed minus 3 x on interval from negative 1 to 1? The choices describe whether the function is increasing or decreasing.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For f(x) = x^3 - 3x, the derivative is f_prime(x) = 3x^2 - 3 = 3(x^2 - 1). On (-1, 1), x^2 < 1 so f_prime(x) < 0, and f is continuous on [-1, 1]. Thus f is strictly decreasing on [-1, 1], uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "monotonicity"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-063",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the volume-weighted average purity percentage across all five reagents (rounded to one decimal place)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "98.1\\%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "96.8\\%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "97.5\\%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "95.8\\%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "96.2\\%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Total volume = $250 + 500 + 100 + 1000 + 200 = 2050$ mL. Weighted sum of purity = $(99.5\\times250) + (98.0\\times500) + (99.9\\times100) + (95.0\\times1000) + (97.5\\times200) = 24875 + 49000 + 9990 + 95000 + 19500 = 198365$. Dividing by 2050 gives $198365 \\div 2050 \\approx 96.76\\%$, rounding to 96.8\\%.",
+  "distractorRationale": {
+    "d": "Underestimates the weighted average, failing to account for high-purity volumes correctly.",
+    "e": "Calculates an incorrect weighted average.",
+    "c": "Represents an unweighted mean or incorrect weighting.",
+    "a": "Overestimates the average by underweighting the large volume of Reagent D."
+  },
+  "estimatedSeconds": 120,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-003",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for volume-weighted average purity, with five percentage choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Volume-weighted average purity across all five reagents is 96.8 percent."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "weighted-average"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-018",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Simplify the algebraic expression: $\\frac{x^2 - x}{x^2 - 4} \\times \\frac{x + 2}{x}$ for $x$ in its valid domain.",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{x}{x-2}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{x-1}{x-2}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{x-1}{x+2}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{1}{x-2}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Factor each polynomial component: $x^2 - x = x(x-1)$. $x^2 - 4 = (x-2)(x+2)$. Substituting these into the expression: $\\frac{x(x-1)}{(x-2)(x+2)} \\times \\frac{x+2}{x}$. Cancel common factors $x$ and $(x+2)$ from numerator and denominator, leaving $\\frac{x-1}{x-2}$.",
+  "distractorRationale": {
+    "b": "Results from failing to factor out the $-1$ term in the numerator.",
+    "d": "Results from canceling denominator factors incorrectly.",
+    "e": "Results from omitting the leading $x$ factor in numerator expansion.",
+    "a": "Results from assuming all factors cancel out to unity."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question simplifying a rational algebraic expression involving polynomial multiplication, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Factoring numerator and denominator simplifies the expression to (x-1)/(x-2)."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

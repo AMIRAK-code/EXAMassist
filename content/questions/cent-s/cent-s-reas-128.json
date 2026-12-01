@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-128",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A contractor estimates that 8 workers can complete a landscaping project in 15 days. Assuming all workers work at the same constant rate, how many days would it take 12 workers to complete the exact same project?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "12 days"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "10 days"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "14 days"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "8 days"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "16 days"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "This is an inverse proportionality problem. The total worker-days required to complete the project is $8 \\text{ workers} \\times 15 \\text{ days} = 120 \\text{ worker-days}$. With 12 workers, the number of days required is $120 \\text{ worker-days} / 12 \\text{ workers} = 10 \\text{ days}$.",
+  "distractorRationale": {
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 10 days.",
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 10 days.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 10 days.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for 10 days."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "An inverse proportionality word problem asking for the number of days needed by 12 workers given an 8-worker baseline, with five duration values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Total work required = 8 workers * 15 days = 120 worker-days. With 12 workers at the same rate, time = 120 / 12 = 10 days, matching only option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-118",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A basketball player successfully makes a free throw with a probability of $0.8$. If the player takes $3$ independent free throws, what is the probability that they make exactly $2$ of them?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0.096$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$0.192$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$0.384$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$0.512$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$0.640$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Using the binomial probability formula $\\binom{3}{2} (0.8)^2 (0.2)^1 = 3 \\times 0.64 \\times 0.2 = 0.384$.",
+  "distractorRationale": {
+    "b": "Forgets the binomial coefficient factor.",
+    "d": "Calculates $(0.8)^3 = 0.512$, representing making all $3$ free throws.",
+    "e": "Calculates $0.8 \\times 0.8 = 0.64$ or misinterprets the product.",
+    "a": "Calculates $3 \\times 0.8 \\times (0.2)^2 = 0.096$, representing making only $1$ free throw."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A basketball player makes free throws with probability 0.8. In 3 independent attempts, find the probability of making exactly 2. The choices are 0.192, 0.384, 0.512, 0.640, and 0.096.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "binomial probability C(3,2)*(0.8)^2*(0.2) = 3 * 0.64 * 0.2 = 0.384"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

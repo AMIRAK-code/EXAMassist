@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-019",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A block of mass $m = 5.0\\,\\mathrm{kg}$ rests on a horizontal floor. A horizontal pulling force $F = 24\\,\\mathrm{N}$ is applied, and the block moves with a constant acceleration of $a = 2.0\\,\\mathrm{m\\,s^{-2}}$. Taking the gravitational acceleration to be $g = 10\\,\\mathrm{m\\,s^{-2}}$, what is the coefficient of kinetic friction $\\mu_k$ between the block and the floor?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0.12$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$0.18$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$0.24$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$0.28$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$0.32$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "According to Newton's second law, the net force acting on the block in the horizontal direction is equal to the product of its mass and acceleration: $F - f_k = ma$. The kinetic friction force is given by $f_k = \\mu_k N$, where the normal force on a flat horizontal floor is $N = mg = 5.0\\,\\mathrm{kg} \\times 10\\,\\mathrm{m\\,s^{-2}} = 50\\,\\mathrm{N}$. Substituting the known values: $24\\,\\mathrm{N} - \\mu_k (50\\,\\mathrm{N}) = (5.0\\,\\mathrm{kg})(2.0\\,\\mathrm{m\\,s^{-2}}) = 10\\,\\mathrm{N}$. Solving for the friction force yields $f_k = 24 - 10 = 14\\,\\mathrm{N}$. Thus, the coefficient of kinetic friction is $\\mu_k = 14 / 50 = 0.28$.",
+  "distractorRationale": {
+    "a": "Failing to subtract mass times acceleration from the applied force, leading to an incorrect friction estimate of $24 / 50 = 0.48$ or similar calculation errors.",
+    "b": "Using an incorrect net force difference resulting from arithmetic errors in the subtraction of inertial forces.",
+    "c": "Inverting the mass and force terms or miscalculating the normal force component incorrectly.",
+    "e": "Dividing the applied force by half the normal force or making a proportional scaling mistake."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A 5.0 kg block rests on a horizontal floor with g = 10 m/s^2. A horizontal force of 24 N causes a constant acceleration of 2.0 m/s^2. The choices in the order shown are 0.12, 0.18, 0.24, 0.28, and 0.32.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Friction force f_k = 24 - 5(2) = 14 N. Since N = 50 N, mu_k = 14/50 = 0.28."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

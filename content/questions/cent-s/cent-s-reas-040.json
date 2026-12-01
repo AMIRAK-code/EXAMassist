@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-040",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Pipe A can fill an empty water reservoir in $6$ hours, and Pipe B can fill the same reservoir in $9$ hours. If both pipes are opened simultaneously when the reservoir is empty, how many hours will it take to fill the reservoir completely?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3.0$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$3.6$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$4.2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4.5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$5.0$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Pipe A fills $\\frac{1}{6}$ of the reservoir per hour, and Pipe B fills $\\frac{1}{9}$ per hour. Working together, their combined rate is $\\frac{1}{6} + \\frac{1}{9} = \\frac{3}{18} + \\frac{2}{18} = \\frac{5}{18}$ of the reservoir per hour. The total time required to fill the reservoir is the reciprocal of the combined rate: $\\frac{18}{5} = 3.6$ hours.",
+  "distractorRationale": {
+    "a": "Arises from taking half of the smaller pipe's time rather than computing combined reciprocal rates.",
+    "c": "Result of an incorrect addition of fractions in the combined rate calculation.",
+    "d": "Obtained by taking the arithmetic average of the two filling times $(6 + 9) / 2 = 7.5$, or similar miscalculation.",
+    "e": "Results from approximating rates without proper fractional common denominators."
+  },
+  "estimatedSeconds": 85,
+  "stimulusRef": null,
+  "accessibilityText": "Pipe A can fill a reservoir in 6 hours, and Pipe B in 9 hours. How many hours will it take if both are opened together? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Pipe A fills 1/6 reservoir/hour and Pipe B fills 1/9 reservoir/hour. Combined rate is 1/6 + 1/9 = 5/18 reservoir/hour, so time to fill completely is 18/5 = 3.6 hours, matching option B."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "work-rates"
+  ],
+  "translations": {}
+}

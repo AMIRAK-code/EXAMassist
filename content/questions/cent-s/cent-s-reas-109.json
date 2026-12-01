@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-109",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A delivery service charges a fixed base fee of €5 plus €0.40 per kilometer for the first 50 kilometers. For any distance beyond 50 kilometers, the rate drops to €0.25 per kilometer for all subsequent kilometers. What is the total delivery charge for a distance of 120 kilometers?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "€35.00"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "€42.50"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "€52.50"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "€47.50"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "€55.00"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "To find the total charge, we compute the cost in two distance tiers. The first 50 kilometers cost €5 (base fee) plus $50 \\times EUR 0.40 = EUR 20$, totaling €25. The remaining distance is $120 - 50 = 70$ kilometers, which are charged at €0.25 per kilometer: $70 \\times EUR 0.25 = EUR 17.50$. Adding both tiers gives €25 + €17.50 = €42.50.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for €42.50.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for €42.50.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for €42.50.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for €42.50."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A word problem asking for the total delivery charge for 120 kilometers given a tiered rate structure with a base fee and a reduced per-kilometer rate after 50 kilometers, with five currency values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Base fee = 5 EUR. First 50 km cost = 50 * 0.40 = 20 EUR. Remaining 70 km (120 - 50) cost = 70 * 0.25 = 17.50 EUR. Total charge = 5 + 20 + 17.50 = 42.50 EUR, option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

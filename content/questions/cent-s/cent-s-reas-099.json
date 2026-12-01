@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-099",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which zone has the greatest difference between weekday trips and weekend trips (absolute value)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "East"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "South"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "North"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Central"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "West"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Calculate absolute difference between weekday and weekend trips for each zone: Central is $|45 - 30| = 15$; North is $|25 - 35| = 10$; East is $|30 - 25| = 5$; South is $|20 - 15| = 5$; West is $|40 - 40| = 0$. Central has the greatest absolute difference of 15 thousand trips.",
+  "distractorRationale": {
+    "c": "North has a difference of 10, which is smaller than Central's 15.",
+    "a": "East has a difference of 5.",
+    "b": "South has a difference of 5.",
+    "e": "West has equal weekday and weekend trips, so the difference is 0."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-015",
+    "version": 1
+  },
+  "accessibilityText": "A question about weekday versus weekend trip differences. It asks which zone has the greatest absolute difference between weekday and weekend trips. The choices are Central, North, East, South, and West in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Absolute differences |weekday - weekend|: Central=|45-30|=15, North=|25-35|=10, East=|30-25|=5, South=|20-15|=5, West=|40-40|=0. Greatest is Central (15), option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

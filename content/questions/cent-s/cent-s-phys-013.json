@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-013",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A stone is dropped from a bridge and hits the water below after $4\\,\\mathrm{seconds}$. Taking $g = 10\\,\\mathrm{m\\,s^{-2}}$, what is the height of the bridge above the water?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$160\\,\\mathrm{m}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$80\\,\\mathrm{m}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$100\\,\\mathrm{m}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$20\\,\\mathrm{m}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$40\\,\\mathrm{m}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Using $h = \\frac{1}{2}gt^2$ with $g = 10\\,\\mathrm{m\\,s^{-2}}$ and $t = 4\\,\\mathrm{s}$: $h = \\frac{1}{2}(10)(4^2) = 5 \\times 16 = 80\\,\\mathrm{m}$.",
+  "distractorRationale": {
+    "d": "This results from calculating $\\frac{1}{2}gt$ ($5 \\times 4 = 20$).",
+    "e": "This results from $gt$ ($10 \\times 4 = 40$), which gives velocity, not height.",
+    "a": "This is $gt^2$ ($10 \\times 16 = 160$), omitting the factor of $\\frac{1}{2}$.",
+    "c": "This is an arbitrary value not derived from the kinematic equations."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A stone is dropped from a bridge and hits the water below after 4 seconds. Taking g = 10 m s^-2, what is the height of the bridge above the water? 20 m. 40 m. 80 m. 160 m. 100 m.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Height is h = 0.5 * g * t^2 = 0.5 * 10 * 16 = 80 m."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "free-fall"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-105",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "How many different 4-letter arrangements (permutations) can be formed using 4 distinct letters chosen from the alphabet word 'MATH'?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$12$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$16$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$24$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$32$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$256$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The word 'MATH' contains $4$ distinct letters. The number of ways to arrange $4$ distinct items in order is given by $4! = 4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$.",
+  "distractorRationale": {
+    "a": "Results from calculating $4 \\times 3 = 12$ instead of full factorial.",
+    "b": "Results from calculating $4^2 = 16$ incorrectly.",
+    "d": "Results from arithmetic miscalculation of factorials.",
+    "e": "Results from computing $4^4 = 256$ with replacement."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "How many different 4-letter arrangements can be formed using 4 distinct letters chosen from the word MATH? Options: 12, 16, 24, 32, 256.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "number of 4-letter permutations of 4 distinct letters is 4! = 24"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "combinatorics-prob"
+  ],
+  "translations": {}
+}

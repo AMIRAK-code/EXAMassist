@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-030",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the categorical statement: 'No reptiles are warm-blooded animals.' If this statement is true, which of the following statements must also be true?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "No warm-blooded animals are reptiles."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "All reptiles are cold-blooded animals."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "All warm-blooded animals are reptiles."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Some warm-blooded animals are reptiles."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Some reptiles are warm-blooded animals."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "The statement 'No reptiles are warm-blooded animals' is a universal negative proposition. By simple conversion, a universal negative statement 'No $S$ are $P$' converts validly to 'No $P$ are $S$'. Therefore, 'No warm-blooded animals are reptiles' must also be true.",
+  "distractorRationale": {
+    "c": "Represents the converse error resulting from illicit conversion of a universal negative.",
+    "d": "Contradicts the premise that no members of the two sets overlap.",
+    "e": "Directly contradicts the premise that no reptiles are warm-blooded.",
+    "b": "Although biologically plausible, it is not strictly deducible from the single logical premise without an auxiliary definition."
+  },
+  "estimatedSeconds": 80,
+  "stimulusRef": null,
+  "accessibilityText": "Consider the categorical statement: No reptiles are warm-blooded animals. If true, which statement must also be true? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The universal negative categorical proposition 'No A are B' converts symmetrically to 'No B are A'. Thus 'No reptiles are warm-blooded animals' directly implies 'No warm-blooded animals are reptiles', matching option A."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "syllogisms"
+  ],
+  "translations": {}
+}

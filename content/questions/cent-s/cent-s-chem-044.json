@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-044",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Given the thermochemical equations:\\n1) $\\text{A} \\rightarrow \\text{B}, \\quad \\Delta H_1 = -50\\text{ kJ}$\\n2) $\\text{C} \\rightarrow \\text{B}, \\quad \\Delta H_2 = -20\\text{ kJ}$\\nWhat is the enthalpy change $\\Delta H$ for the reaction $\\text{A} \\rightarrow \\text{C}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$+70\\text{ kJ}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$-10\\text{ kJ}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$-70\\text{ kJ}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$+30\\text{ kJ}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$-30\\text{ kJ}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "According to Hess's law, we can manipulate equations to find the target reaction $\\text{A} \\rightarrow \\text{C}$. We reverse equation (2) to get $\\text{B} \\rightarrow \\text{C}$ with $\\Delta H_2' = +20\\text{ kJ}$. Adding equation (1) ($\\text{A} \\rightarrow \\text{B}, \\Delta H_1 = -50\\text{ kJ}$) and the reversed equation ($\\text{B} \\rightarrow \\text{C}, \\Delta H_2' = +20\\text{ kJ}$) yields $\\text{A} \\rightarrow \\text{C}$ with $\\Delta H = \\Delta H_1 + (-\\Delta H_2) = -50 + 20 = -30\\text{ kJ}$.",
+  "distractorRationale": {
+    "c": "This results from adding the two enthalpy values directly without reversing equation (2).",
+    "d": "This has the wrong sign, resulting from an incorrect reversal of equation (1) instead of equation (2).",
+    "a": "This reverses both equations incorrectly, changing the overall net enthalpy sign.",
+    "b": "This is an incorrect arithmetic difference that does not follow correct thermochemical cycle rules."
+  },
+  "estimatedSeconds": 85,
+  "stimulusRef": null,
+  "accessibilityText": "Given two thermochemical equations, what is the enthalpy change for A -> C? Options show energy values in kilojoules.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By Hess's law, A -> C equals (A -> B) + (B -> C). Reversing C -> B flips its sign to +20 kJ, so Delta H = -50 + 20 = -30 kJ."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "thermodynamics",
+    "hesss-law"
+  ],
+  "translations": {}
+}

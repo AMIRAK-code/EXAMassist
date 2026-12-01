@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-014",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A ball is rolled horizontally off a table of height $h = 20\\,\\mathrm{m}$ with an initial horizontal speed of $v_0 = 5\\,\\mathrm{m\\,s^{-1}}$. Taking $g = 10\\,\\mathrm{m\\,s^{-2}}$, what is the horizontal range (distance from the table base) where the ball lands?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$5\\,\\mathrm{m}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$10\\,\\mathrm{m}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$20\\,\\mathrm{m}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$50\\,\\mathrm{m}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$100\\,\\mathrm{m}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "First, find the time of fall from $h = \\frac{1}{2}gt^2$: $20 = \\frac{1}{2}(10)t^2 \\implies t^2 = 4 \\implies t = 2\\,\\mathrm{s}$. The horizontal range is $R = v_0 t = 5\\,\\mathrm{m\\,s^{-1}} \\times 2\\,\\mathrm{s} = 10\\,\\mathrm{m}$.",
+  "distractorRationale": {
+    "a": "This assumes the time of fall is $1\\,\\mathrm{s}$, which corresponds to a height of $5\\,\\mathrm{m}$.",
+    "c": "This results from miscalculating $t = 4\\,\\mathrm{s}$ or confusing height with range.",
+    "d": "This is an overestimate resulting from incorrect multiplication.",
+    "e": "This is $v_0 \\times h$ ($5 \\times 20 = 100$), which is dimensionally incorrect."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A ball is rolled horizontally off a table of height h = 20 m with an initial horizontal speed of v_0 = 5 m s^-1. Taking g = 10 m s^-2, what is the horizontal range (distance from the table base) where the ball lands? 5 m. 10 m. 20 m. 50 m. 100 m.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Fall time t = sqrt(2*20/10) = 2 s; horizontal range is 5 * 2 = 10 m."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "projectile"
+  ],
+  "translations": {}
+}

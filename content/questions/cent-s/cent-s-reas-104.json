@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-104",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the percentage increase in energy density from 2022 to 2026?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "25.0%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "30.0%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "36.4%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "40.0%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "45.2%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Energy density in 2022 is 220 Wh/kg and in 2026 is 300 Wh/kg. The absolute increase is $300 - 220 = 80$. Dividing the increase by the initial 2022 value gives $\\frac{80}{220} = \\frac{8}{22} = \\frac{4}{11} \\approx 0.3636$, which is 36.4%.",
+  "distractorRationale": {
+    "b": "30.0% underestimates the percentage growth in energy density.",
+    "d": "40.0% overestimates the percentage increase from 220 to 300.",
+    "a": "25.0% is too low for an increase of 80 on 220.",
+    "e": "45.2% is an incorrect calculation that exceeds the true growth rate."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-017",
+    "version": 1
+  },
+  "accessibilityText": "A question about energy density growth. It asks for the percentage increase in energy density from 2022 to 2026. The choices are 36.4%, 30.0%, 40.0%, 25.0%, and 45.2% in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Energy density rises from 220 in 2022 to 300 in 2026. Percentage increase = (300 - 220) / 220 * 100% = 80 / 220 * 100% = 36.36...% = 36.4%, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

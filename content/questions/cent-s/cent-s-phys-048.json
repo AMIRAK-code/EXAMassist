@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-048",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An electric resistor of resistance $R = 50\\,\\Omega$ has a current of $2.0\\,\\text{A}$ flowing through it. What is the thermal power dissipated by the resistor?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$200\\,\\text{W}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$100\\,\\text{W}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$400\\,\\text{W}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$50\\,\\text{W}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$500\\,\\text{W}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "The electrical power dissipated by a resistor is given by $P = I^2 R$. Substituting the given values: $P = (2.0\\,\\text{A})^2 \\times 50\\,\\Omega = 4.0 \\times 50 = 200\\,\\text{W}$.",
+  "distractorRationale": {
+    "d": "Results from using $P = I R$ or calculating $50 \\times 1 = 50$.",
+    "b": "Results from multiplying $I \\times R$ ($2 \\times 50 = 100$) without squaring the current.",
+    "c": "Squares the current incorrectly or miscalculates $4 \\times 100$.",
+    "e": "Results from an arithmetic error in squaring or multiplication."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A 50-ohm resistor has a 2.0-ampere current. Five options give dissipated power in Watts.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Joule thermal power dissipated is P = I^2 * R = (2.0 A)^2 * 50 ohm = 4 * 50 = 200 W, matching option a uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "joule-heating"
+  ],
+  "translations": {}
+}

@@ -213,7 +213,7 @@ export const cisiaIt: HubContent = {
     'Preparazione TOLC-E, TOLC-I e TOLC-F del CISIA: corsi gratuiti, esempi svolti, punteggio +1/−0,25, regole 2026, novità 2027 e simulazioni a tempo.',
   leadMd: `**Il TOLC è il test di ammissione online che il CISIA organizza per molte università italiane.** Questa pagina tratta tre tipi di TOLC: il **TOLC-E** per economia e statistica (36 domande in 90 minuti), il **TOLC-I** per ingegneria (50 in 110) e il **TOLC-F** per farmacia (50 in 72). Nelle sezioni principali una risposta esatta vale 1 punto, una non data 0 e una errata −0,25; segue una sezione di inglese di 30 domande, senza penalità. Non esiste una soglia nazionale: ogni ateneo fissa la propria e decide come usare il risultato.
 
-Il TOLC si svolge in italiano. Da novembre 2025 il TOLC-E, il TOLC-I e il TOLC-F in inglese sono stati sostituiti da un test distinto, il CEnT-S, per il quale UniExamer non offre esercitazioni.`,
+Il TOLC si svolge in italiano. Da novembre 2025 il TOLC-E, il TOLC-I e il TOLC-F in inglese sono stati sostituiti dal nuovo test unificato in lingua inglese del CISIA, il **CEnT-S** (65 domande in 140 minuti): trovi regole, [corso interattivo gratuito](/courses/cent-s), [70 slide del corso](/courses/cent-s/slides) e oltre 500 quesiti nella nostra [pagina di preparazione al CISIA CEnT-S](/it/exams/cisia-cent-s).`,
   status: {
     heading: '2027: cosa è confermato e cosa no',
     checkedOn: '2026-11-02',

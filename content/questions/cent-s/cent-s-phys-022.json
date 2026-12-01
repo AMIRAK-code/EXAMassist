@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-022",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A spring with an unstretched length hangs vertically. When a mass $m = 1.5\\,\\mathrm{kg}$ is attached to its lower end and allowed to come to static equilibrium, the spring stretches by $\\Delta x = 5.0\\,\\mathrm{cm}$ ($0.05\\,\\mathrm{m}$). Taking $g = 10\\,\\mathrm{m\\,s^{-2}}$, what is the spring constant $k$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$250\\,\\mathrm{N\\,m^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$150\\,\\mathrm{N\\,m^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$200\\,\\mathrm{N\\,m^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$400\\,\\mathrm{N\\,m^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$300\\,\\mathrm{N\\,m^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "At static equilibrium, the upward elastic force exerted by the spring equals the downward gravitational force: $k \\Delta x = mg$. Substituting the known values: $m = 1.5\\,\\mathrm{kg}$, $g = 10\\,\\mathrm{m\\,s^{-2}}$, and $\\Delta x = 0.05\\,\\mathrm{m}$, we have $k (0.05) = 1.5 \\times 10 = 15\\,\\mathrm{N}$. Solving for the spring constant gives $k = \\frac{15}{0.05} = 300\\,\\mathrm{N\\,m^{-1}}$.",
+  "distractorRationale": {
+    "b": "Using centimeters directly as meters without conversion, leading to $15 / 0.1 = 150\\,\\mathrm{N\\,m^{-1}}$ due to arithmetic mistakes.",
+    "c": "Dividing the weight by an incorrect displacement value or miscalculating the product of mass and gravity.",
+    "a": "Applying an incorrect ratio between mass and displacement resulting from rounding errors.",
+    "d": "Multiplying the mass by twice the gravity or using an inverted formula for elastic potential energy."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A vertical spring stretches by 5.0 cm when a 1.5 kg mass is attached with g = 10 m/s^2. The choices in the order shown are 150 N/m, 200 N/m, 250 N/m, 300 N/m, and 400 N/m.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In static equilibrium mg = k * delta_x, so k = (1.5 kg * 10 m/s^2) / 0.05 m = 15 / 0.05 = 300 N/m, matching option e uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

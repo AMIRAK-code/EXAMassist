@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-130",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a certain school, 60% of the students study French, 40% study Spanish, and 20% study both French and Spanish. What percentage of the students study neither French nor Spanish?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "10%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "15%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "20%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "25%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "30%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Using inclusion-exclusion, the percentage of students studying at least one language is $60\\% + 40\\% - 20\\% = 80\\%$. The percentage of students studying neither language is $100\\% - 80\\% = 20\\%$.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 20%.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for 20%.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 20%.",
+    "e": "This option is incorrect because the calculation yields a different value than the correct derivation for 20%."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A percentage set theory problem asking for the proportion of students studying neither of two languages, with five percentage values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Students studying French or Spanish = 60% + 40% - 20% = 80%. Students studying neither = 100% - 80% = 20%, matching only option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

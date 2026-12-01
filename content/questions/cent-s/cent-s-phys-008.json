@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-008",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-quantities-vectors",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Vector $\\vec{A}$ has a magnitude of $5$ and vector $\\vec{B}$ has a magnitude of $4$. If the angle between them is $30^{\\circ}$, what is the magnitude of their cross product $|\\vec{A} \\times \\vec{B}|$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$5$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$10\\sqrt{3}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$10\\sqrt{2}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$20$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$10$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "The magnitude of the cross product is given by $|\\vec{A} \\times \\vec{B}| = AB\\sin\\theta$. Substituting $A=5$, $B=4$, and $\\theta = 30^{\\circ}$ (where $\\sin 30^{\\circ} = 0.5$): $|\\vec{A} \\times \\vec{B}| = 5 \\times 4 \\times 0.5 = 10$.",
+  "distractorRationale": {
+    "b": "This uses $\\cos 30^{\\circ}$ or $\\sin 60^{\\circ}$ instead of $\\sin 30^{\\circ}$.",
+    "d": "This calculates the product $AB$ without multiplying by $\\sin 30^{\\circ}$ (equivalent to perpendicular vectors).",
+    "c": "This results from an incorrect trigonometric substitution.",
+    "a": "This is half the correct magnitude due to an arithmetic error."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Vector A has a magnitude of 5 and vector B has a magnitude of 4. If the angle between them is 30 degrees, what is the magnitude of their cross product |A x B|? 10. 10 sqrt(3). 20. 10 sqrt(2). 5.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Magnitude of cross product is |A||B|sin(30) = 5 * 4 * 0.5 = 10."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cross-product"
+  ],
+  "translations": {}
+}

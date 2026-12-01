@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-132",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A small dataset consists of five numbers: $2, 4, 6, 8, \\text{and } 10$. What is the population variance $\\sigma^2 = \\frac{1}{N}\\sum(x_i - \\mu)^2$ of this dataset?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$8$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$10$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$12$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$16$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$40$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "The mean is $6$. Squared deviations are $16, 4, 0, 4, 16$, summing to $40$. Dividing by $N = 5$ gives variance $8$.",
+  "distractorRationale": {
+    "b": "Calculates $10$ due to an incorrect divisor.",
+    "c": "Calculates $12$ using an incorrect deviation formula.",
+    "d": "Calculates $16$ using sample variance divisor.",
+    "e": "Calculates $40$ forgetting to divide by $N$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Find the population variance for the dataset: 2, 4, 6, 8, 10. The choices are 8, 10, 12, 16, and 40.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Mean is 6, squared deviations are 16, 4, 0, 4, 16 summing to 40, population variance is 40/5 = 8."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

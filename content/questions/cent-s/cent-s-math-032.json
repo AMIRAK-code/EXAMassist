@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-032",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following intervals represents the solution set to $|2x + 1| > 5$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x \\leq -3$ or $x \\geq 2$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x < -2$ or $x > 3$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x < -3$ or $x > 2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$-3 < x < 2$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$-2 < x < 3$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The inequality $|2x + 1| > 5$ is equivalent to the compound inequality $2x + 1 < -5$ or $2x + 1 > 5$. Solving the first part: $2x < -6 \\implies x < -3$. Solving the second part: $2x > 4 \\implies x > 2$. Therefore, the solution set is $x < -3$ or $x > 2$.",
+  "distractorRationale": {
+    "d": "Mistakenly treats the inequality as a bounded interval.",
+    "a": "Uses non-strict inequalities where strict inequalities are required.",
+    "b": "Flips or miscalculates the boundary constants during division.",
+    "e": "Combines a bounded interval with incorrect sign and constant values."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "Which of the following intervals represents the solution set to absolute value of (2x + 1) > 5? The choices are in the order shown: x < -3 or x > 2, -3 < x < 2, x <= -3 or x >= 2, x < -2 or x > 3, and -2 < x < 3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The inequality |2x + 1| > 5 splits into 2x + 1 > 5 (x > 2) or 2x + 1 < -5 (x < -3), giving x < -3 or x > 2, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "absolute-value-inequality"
+  ],
+  "translations": {}
+}

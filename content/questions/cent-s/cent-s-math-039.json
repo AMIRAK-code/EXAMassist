@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-039",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a right-angled triangle $ABC$ with the right angle at $C$, the lengths of legs are $AC = 6$ and $BC = 8$. What is the length of the altitude drawn from $C$ to the hypotenuse $AB$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{12}{5}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{24}{5}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$5$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{48}{5}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "By Pythagoras' theorem, the hypotenuse $AB = \\sqrt{6^2 + 8^2} = 10$. The area of right triangle $ABC$ is $\\frac{1}{2} \\cdot 6 \\cdot 8 = 24$. Equating this to $\\frac{1}{2} \\cdot AB \\cdot h_c$ gives $\\frac{1}{2} \\cdot 10 \\cdot h_c = 24 \\implies h_c = \\frac{24}{5}$.",
+  "distractorRationale": {
+    "a": "Results from dividing area by 10 instead of 5.",
+    "d": "Confuses the altitude with the median or radius.",
+    "e": "Double counts the area before dividing.",
+    "b": "Mistakenly assumes the altitude equals half of one leg."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "In a right-angled triangle ABC with the right angle at C, the lengths of legs are AC = 6 and BC = 8. What is the length of the altitude drawn from C to the hypotenuse AB? The choices are in the order shown: 24/5, 12/5, 5, 48/5, and 4.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "With legs AC = 6 and BC = 8, hypotenuse AB = sqrt(6^2 + 8^2) = 10; equating triangle area 0.5 * 6 * 8 = 24 to 0.5 * 10 * h gives altitude h = 24/5, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "triangle"
+  ],
+  "translations": {}
+}

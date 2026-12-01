@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-073",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the natural domain of the function $f(x) = \\log_2(x^2 - 4)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$(-\\infty, -2) \\cup (2, +\\infty)$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$(-\\infty, -2] \\cup [2, +\\infty)$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$[-2, 2]$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$(-2, 2)$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$(-\\infty, +\\infty) \\setminus \\{0\\}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "For the logarithm to be defined, its argument must be strictly positive: $x^2 - 4 > 0$. Factoring the quadratic gives $(x - 2)(x + 2) > 0$. The roots are $x = -2$ and $x = 2$. For the product to be positive, $x$ must either be less than $-2$ or greater than $2$. Thus, the domain is $(-\\infty, -2) \\cup (2, +\\infty)$.",
+  "distractorRationale": {
+    "d": "This corresponds to the interior region where $x^2 - 4 < 0$, which makes the logarithm argument negative.",
+    "c": "This includes the roots $-2$ and $2$ where the logarithm argument is zero, which is undefined.",
+    "b": "This includes the boundary points $-2$ and $2$ with closed brackets.",
+    "e": "This excludes only zero, which incorrectly allows values between $-2$ and $2$."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the natural domain of f of x equals log base 2 of x squared minus 4? The choices are unions of intervals of real numbers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The logarithm argument must be strictly positive: x^2 - 4 > 0, which gives |x| > 2, i.e., (-inf, -2) U (2, +inf), uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "domain"
+  ],
+  "translations": {}
+}

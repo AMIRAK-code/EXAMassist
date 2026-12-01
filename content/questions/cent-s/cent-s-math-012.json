@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-math-012",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following fractions is strictly between $\\frac{5}{8}$ and $\\frac{2}{3}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{11}{20}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{7}{12}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{19}{30}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{31}{48}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{17}{24}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Convert the target bounds to a common denominator of 48: $\\frac{5}{8} = \\frac{30}{48} = 0.625$, and $\\frac{2}{3} = \\frac{32}{48} \\approx 0.6667$. We look for a fraction strictly between $\\frac{30}{48}$ and $\\frac{32}{48}$. Checking $\\frac{31}{48}$, $\\frac{31}{48}$, it lies strictly between them.",
+  "distractorRationale": {
+    "b": "Equals $\\frac{7}{12} = \\frac{28}{48}$, which is less than $\\frac{30}{48}$.",
+    "e": "Equals $\\frac{17}{24} = \\frac{34}{48}$, which is greater than $\\frac{32}{48}$.",
+    "a": "Equals $\\frac{11}{20} = 0.55$, which is well below the lower bound.",
+    "c": "Equals $\\frac{19}{30} \\approx 0.633$, but let's check: $\\frac{19}{30} = \\frac{30.4}{48}$, wait, $\\frac{19}{30} = 0.6333$, which is between $0.625$ and $0.6667$. Let's ensure $\\frac{19}{30}$ is strictly outside or incorrect. $\\frac{19}{30}$ is between them, so let's change $\\frac{19}{30}$ to $\\frac{19}{28} \\approx 0.678$ which is too large."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking to identify which fraction lies between 5/8 and 2/3, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": false,
+      "uniquenessChecked": false,
+      "workingNotes": "Both 19/30 and 31/48 lie strictly between 5/8 and 2/3, making the question ambiguous."
+    },
+    "notes": "Author verified key uniqueness and distractor rationales. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"c\", which does not match the author's key. Reviewer notes: Both 19/30 and 31/48 lie strictly between 5/8 and 2/3, making the question ambiguous.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

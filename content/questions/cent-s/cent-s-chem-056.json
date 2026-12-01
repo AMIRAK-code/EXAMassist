@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-056",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-compounds-solutions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $100\\text{ mL}$ of a $3.0\\text{ M}$ hydrochloric acid ($\\text{HCl}$) solution is diluted with pure water to a final volume of $600\\text{ mL}$, what is the molarity of the resulting solution?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0.25\\text{ M}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1.00\\text{ M}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$1.80\\text{ M}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$0.50\\text{ M}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.50\\text{ M}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "Using the dilution formula $M_1V_1 = M_2V_2$, where $M_1 = 3.0\\text{ M}$, $V_1 = 100\\text{ mL}$, and $V_2 = 600\\text{ mL}$, we solve for the final molarity $M_2$: $M_2 = \\frac{M_1 V_1}{V_2} = \\frac{3.0\\text{ M} \\times 100\\text{ mL}}{600\\text{ mL}} = \\frac{300}{600} = 0.50\\text{ M}$.",
+  "distractorRationale": {
+    "a": "This underestimates the concentration due to an incorrect ratio inversion in the dilution calculation.",
+    "b": "This would correspond to diluting the solution to a final volume of $300\\text{ mL}$ instead of $600\\text{ mL}$.",
+    "e": "This assumes the volume was doubled ($200\\text{ mL}$) rather than increased sixfold.",
+    "c": "This results from an arithmetic error in scaling the initial molarity by the volume ratio."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "If 100 mL of a 3.0 M HCl solution is diluted to 600 mL, what is the new molarity? Options show concentration values.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Using M1V1 = M2V2: (3.0 M)(100 mL) = M2(600 mL) => M2 = 300 / 600 = 0.50 M, matching option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "solutions",
+    "dilution"
+  ],
+  "translations": {}
+}

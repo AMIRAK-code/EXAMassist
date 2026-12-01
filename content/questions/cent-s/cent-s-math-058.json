@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-058",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $\\cos\\alpha = -\\frac{3}{5}$ and $\\alpha$ lies in the second quadrant ($ \\frac{\\pi}{2} < \\alpha < \\pi $), what is the exact value of $\\sin(2\\alpha)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$-\\frac{24}{25}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$-\\frac{12}{25}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$-\\frac{7}{25}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{7}{25}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{24}{25}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Since $\\alpha$ is in the second quadrant, $\\sin\\alpha = +\\sqrt{1 - \\cos^2\\alpha} = \\sqrt{1 - \\left(-\\frac{3}{5}\\right)^2} = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$. Using the double-angle identity $\\sin(2\\alpha) = 2\\sin\\alpha\\cos\\alpha$, we compute $2 \\cdot \\left(\\frac{4}{5}\\right) \\cdot \\left(-\\frac{3}{5}\\right) = -\\frac{24}{25}$.",
+  "distractorRationale": {
+    "e": "This ignores the negative sign of the cosine in the second quadrant when computing the product.",
+    "c": "This incorrectly applies $\\cos(2\\alpha) = \\cos^2\\alpha - \\sin^2\\alpha$ with sign arithmetic errors.",
+    "d": "This results from using $\\cos^2\\alpha - \\sin^2\\alpha$ without accounting for the quadrant signs properly.",
+    "b": "This omits the factor of 2 in the double-angle formula for sine."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "If cosine alpha equals negative three fifths and alpha is in the second quadrant, what is the exact value of sine of 2 alpha? The choices are signed fractions with 25 in the denominator.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "With cos(alpha) = -3/5 in quadrant II, sin(alpha) = sqrt(1 - 9/25) = 4/5; thus sin(2*alpha) = 2*sin(alpha)*cos(alpha) = 2*(4/5)*(-3/5) = -24/25, uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "trigonometry"
+  ],
+  "translations": {}
+}

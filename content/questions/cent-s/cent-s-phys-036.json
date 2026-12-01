@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-036",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-fluids-thermo",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An incompressible ideal fluid flows steadily through a horizontal pipe whose cross-sectional area changes from $A_1 = 4.0\\,\\mathrm{cm^2}$ to $A_2 = 1.0\\,\\mathrm{cm^2}$. If the speed of the fluid in the wider section is $v_1 = 1.5\\,\\mathrm{m\\,s^{-1}}$, what is the speed $v_2$ of the fluid in the narrower section?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0.38\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1.5\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$6.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$4.5\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "According to the continuity equation for an incompressible fluid, the volume flow rate remains constant throughout the pipe: $A_1 v_1 = A_2 v_2$. Solving for the speed in the narrower section: $v_2 = v_1 \\left(\\frac{A_1}{A_2}\\right)$. Substituting the given values: $v_1 = 1.5\\,\\mathrm{m\\,s^{-1}}$, $A_1 = 4.0\\,\\mathrm{cm^2}$, and $A_2 = 1.0\\,\\mathrm{cm^2}$, we find $v_2 = 1.5 \\times \\left(\\frac{4.0}{1.0}\\right) = 1.5 \\times 4.0 = 6.0\\,\\mathrm{m\\,s^{-1}}$.",
+  "distractorRationale": {
+    "a": "Inverting the area ratio, treating velocity as inversely proportional without squaring or dividing incorrectly.",
+    "b": "Assuming the velocity remains unchanged despite the area reduction.",
+    "c": "Multiplying by an incorrect area factor of 2 instead of 4.",
+    "e": "Multiplying by an incorrect intermediate scaling factor."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A pipe area changes from 4.0 cm^2 to 1.0 cm^2 with initial speed 1.5 m/s. The choices in the order shown are 0.38 m/s, 1.5 m/s, 3.0 m/s, 4.5 m/s, and 6.0 m/s.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By the continuity equation for an incompressible fluid, A1 * v1 = A2 * v2, so v2 = v1 * (A1 / A2) = 1.5 m/s * (4.0 / 1.0) = 6.0 m/s, matching option d uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-fluids-thermo"
+  ],
+  "translations": {}
+}

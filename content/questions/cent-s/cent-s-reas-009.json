@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-009",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Four security guards (W, X, Y, and Z) provide conflicting statements about an overnight vault breach:\n- Guard W: 'Guard X or Guard Y was involved.'\n- Guard X: 'If Guard Z was involved, then Guard W was not involved.'\n- Guard Y: 'Guard Z was not involved.'\n- Guard Z: 'Guard W and Guard X were both involved.'\nSuppose exactly two of the four guards are telling the truth, while the other two are lying. Which guards are telling the truth?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Guards W and X"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Guards X and Y"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Guards Y and Z"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Guards X and Z"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Guards W and Z"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Testing the assignment where Guards X and Y tell the truth while W and Z lie: Y's statement means Z is not involved, making X's conditional statement vacuously true. This configuration is fully consistent with exactly two true statements.",
+  "distractorRationale": {
+    "e": "If W and Z were telling the truth, logical contradictions arise regarding guard involvement and statement truth values.",
+    "a": "Assuming W and X are true leads to inconsistencies with Y and Z's statements under any valid assignment.",
+    "c": "If Y and Z were telling the truth, Z's statement requires conditions that conflict with other guard implications.",
+    "d": "If X and Z were telling the truth, consistency checks fail under involvement rules."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Four security guards make statements about a vault breach, and exactly two are telling the truth while two are lying. The question asks which two guards are telling the truth, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-009: selected option b based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

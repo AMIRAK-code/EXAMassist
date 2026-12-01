@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-016",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A wheel rotates with a uniform angular speed of $\\omega = 20\\,\\mathrm{rad\\,s^{-1}}$. What is the linear speed of a point located at a distance of $0.5\\,\\mathrm{m}$ from the axis of rotation?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10\\pi\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$40\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$10\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$20\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The linear speed $v$ in circular motion is related to angular speed $\\omega$ by $v = \\omega r$. Substituting $\\omega = 20\\,\\mathrm{rad\\,s^{-1}}$ and $r = 0.5\\,\\mathrm{m}$: $v = 20 \\times 0.5 = 10\\,\\mathrm{m\\,s^{-1}}$.",
+  "distractorRationale": {
+    "e": "This equals $\\omega$, failing to multiply by the radius $r$.",
+    "c": "This results from multiplying by $2$ instead of $0.5$.",
+    "a": "This incorrectly introduces a factor of $\\pi$.",
+    "b": "This is half of the correct linear speed."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A wheel rotates with a uniform angular speed of omega = 20 rad s^-1. What is the linear speed of a point located at a distance of 0.5 m from the axis of rotation? 10 m s^-1. 20 m s^-1. 40 m s^-1. 10 pi m s^-1. 5 m s^-1.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Linear speed v = omega * r = 20 * 0.5 = 10 m/s."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "circular-motion"
+  ],
+  "translations": {}
+}

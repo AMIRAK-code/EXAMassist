@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-120",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A car rental company charges a daily rental fee of €40 plus €0.15 per kilometer driven. If a customer's total bill for a 1-day rental is €85.00, how many kilometers did the customer drive?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "250 km"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "280 km"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "320 km"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "350 km"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "300 km"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Subtract the daily rental fee from the total bill: €85.00 - €40.00 = €45.00. Divide the remaining amount by the per-kilometer charge to find the distance: €45.00 / €0.15 = 300 kilometers.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 300 km.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for 300 km.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 300 km.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 300 km."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A linear cost word problem asking for the kilometers driven given a daily fee and per-kilometer rate, with five distance values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Total bill = 40 + 0.15d = 85. Subtracting 40 gives 0.15d = 45, so d = 45 / 0.15 = 300 km, matching only option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

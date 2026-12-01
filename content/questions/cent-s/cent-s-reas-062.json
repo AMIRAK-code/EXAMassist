@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-062",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which reagent has the highest total inventory value (volume $\\times$ cost per milliliter)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Reagent C"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Reagent E"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Reagent B"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Reagent A"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Reagent D"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Calculating total value for each: A = $250 \\times 2.0 = \\text{EUR }500$; B = $500 \\times 1.5 = \\text{EUR }750$; C = $100 \\times 5.0 = \\text{EUR }500$; D = $1000 \\times 0.8 = \\text{EUR }800$; E = $200 \\times 3.0 = \\text{EUR }600$. Reagent D has the highest total value at €800.",
+  "distractorRationale": {
+    "d": "Reagent A has a total inventory value of €500.",
+    "c": "Reagent B has a total inventory value of €750.",
+    "a": "Reagent C has a total inventory value of €500.",
+    "b": "Reagent E has a total inventory value of €600."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-003",
+    "version": 1
+  },
+  "accessibilityText": "Question asking which reagent has the highest total inventory value, with five reagent choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Reagent D has the highest total inventory value at 1000 mL * 0.8 euro/mL = 800 euros."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "comparison"
+  ],
+  "translations": {}
+}

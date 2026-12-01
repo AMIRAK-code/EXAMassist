@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-120",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In how many distinct ways can $4$ people be seated around a circular table?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$6$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$8$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$12$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$16$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$24$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "For $n$ distinct objects arranged in a circle, the number of circular permutations is $(n-1)!$. For $n = 4$, this is $3! = 6$.",
+  "distractorRationale": {
+    "c": "Calculates $\\frac{4!}{2} = 12$ assuming reflective symmetry.",
+    "e": "Calculates $4! = 24$, treating the seating as a linear arrangement.",
+    "b": "Arrives at $8$ through improper doubling.",
+    "d": "Arrives at $16$ via an incorrect power of $2$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Find the number of ways 4 people can be seated around a circular table. The choices are 6, 12, 24, 8, and 16.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "circular permutations of 4 people is (4-1)! = 3! = 6"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

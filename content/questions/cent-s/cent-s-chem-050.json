@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-050",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-thermo-kinetics-eq",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the relationship between the equilibrium constant expressed in terms of concentrations ($K_c$) and in terms of partial pressures ($K_p$) for the reaction $2\\text{ SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{ SO}_3(g)$ at absolute temperature $T$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$K_p = K_c(RT)^{-1}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$K_p = K_c$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$K_p = K_c(RT)$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$K_p = K_c(RT)^{-2}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$K_p = K_c(RT)^2$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "The general relationship is $K_p = K_c(RT)^{\\Delta n}$, where $\\Delta n$ is the change in the number of moles of gas (moles of gaseous products minus moles of gaseous reactants). For $2\\text{ SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{ SO}_3(g)$, $\\Delta n = 2 - (2 + 1) = 2 - 3 = -1$. Substituting $\\Delta n$: $K_p = K_c(RT)^{-1}$.",
+  "distractorRationale": {
+    "b": "This assumes $\\Delta n = 0$, which applies only when gaseous moles are equal on both sides.",
+    "c": "This corresponds to $\\Delta n = +1$, which is the reverse of the actual gas mole change.",
+    "e": "This corresponds to $\\Delta n = +2$, which is incorrect for this stoichiometry.",
+    "d": "This corresponds to $\\Delta n = -2$, which would apply if the product had $0$ moles and reactants had $2$ moles."
+  },
+  "estimatedSeconds": 105,
+  "stimulusRef": null,
+  "accessibilityText": "What is the relationship between Kc and Kp for 2 SO2 + O2 <=> 2 SO3? Options show formulas involving RT.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For 2SO2(g) + O2(g) rightleftharpoons 2SO3(g), delta n_gas = 2 - 3 = -1. Using K_p = K_c(RT)^delta_n gives K_p = K_c(RT)^{-1}, which matches option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "equilibrium",
+    "kp-kc"
+  ],
+  "translations": {}
+}

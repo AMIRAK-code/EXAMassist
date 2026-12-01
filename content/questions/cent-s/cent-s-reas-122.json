@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-122",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A rectangular garden has a length that is 4 meters greater than its width. If the perimeter of the garden is 56 meters, what is the area of the garden in square meters?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "224 $\\text{m}^2$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "210 $\\text{m}^2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "240 $\\text{m}^2$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "180 $\\text{m}^2$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "192 $\\text{m}^2$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Let the width be $w$. Then the length is $w + 4$. The perimeter is given by $2(w + (w + 4)) = 56$. Simplifying gives $2(2w + 4) = 56$, so $4w + 8 = 56$, which means $4w = 48$ and $w = 12$ meters. The length is $12 + 4 = 16$ meters. The area is $12 \\times 16 = 192$ square meters.",
+  "distractorRationale": {
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for 192 $\\text{m}^2$.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for 192 $\\text{m}^2$.",
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for 192 $\\text{m}^2$.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for 192 $\\text{m}^2$."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A geometry word problem asking for the area of a rectangle given its perimeter and length-width relationship, with five area values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Let width be W and length L = W + 4. Perimeter 2(L + W) = 56 implies 2W + 4 = 28, so W = 12 m and L = 16 m. Area = 16 * 12 = 192 m^2, matching only option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

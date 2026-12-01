@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-041",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A freight train travels at an average speed of $60\\,\\text{km/h}$. A passenger train leaves the same station $2$ hours later traveling in the same direction along parallel tracks at an average speed of $90\\,\\text{km/h}$. How many hours after the freight train departs does the passenger train catch up to it?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$6$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$7$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$8$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "When the passenger train departs after $2$ hours, the freight train has traveled a distance of $60\\,\\text{km/h} \\times 2\\,\\text{h} = 120\\,\\text{km}$. The relative speed of the passenger train with respect to the freight train is $90 - 60 = 30\\,\\text{km/h}$. The time required for the passenger train to close the $120\\,\\text{km}$ gap is $\\frac{120}{30} = 4$ hours after the passenger train starts. Therefore, the total time elapsed since the freight train departed is $2 + 4 = 6$ hours.",
+  "distractorRationale": {
+    "a": "Represents only the travel time of the passenger train, omitting the initial head start hours.",
+    "b": "Arises from an arithmetic error in calculating relative speed closing time.",
+    "d": "Results from miscalculating the initial headway distance.",
+    "e": "Overestimates the time required by failing to subtract the lower speed correctly."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A freight train travels at 60 km/h. A passenger train leaves 2 hours later at 90 km/h. How many hours after the freight train departs does the passenger train catch up? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In 2 hours, the freight train travels 60 * 2 = 120 km. The passenger train closes the gap at relative speed 90 - 60 = 30 km/h, taking 120 / 30 = 4 hours after its departure, which is 2 + 4 = 6 hours after the freight train departs, matching option C."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "speed-distance"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-047",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Three resistors of values $2\\,\\Omega$, $3\\,\\Omega$, and $6\\,\\Omega$ are connected in parallel. What is the equivalent resistance of this combination?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3\\,\\Omega$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$1\\,\\Omega$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$11\\,\\Omega$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$6\\,\\Omega$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2\\,\\Omega$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "For resistors in parallel, the equivalent resistance $R_{eq}$ is given by $\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3}$. Substituting the values: $\\frac{1}{R_{eq}} = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = \\frac{3}{6} + \\frac{2}{6} + \\frac{1}{6} = \\frac{6}{6} = 1\\,\\Omega^{-1}$. Therefore, $R_{eq} = 1\\,\\Omega$.",
+  "distractorRationale": {
+    "e": "Results from miscalculating the fraction sum or confusing with series sums.",
+    "a": "Arithmetic error in reciprocal addition.",
+    "d": "Assumes equivalent parallel resistance equals the largest resistor value.",
+    "c": "Results from summing the resistances directly as if they were in series ($2 + 3 + 6 = 11$). "
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Three resistors of 2 ohms, 3 ohms, and 6 ohms are connected in parallel. Five options give equivalent resistance values in ohms.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "For parallel resistors, 1 / R_eq = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 1, so R_eq = 1 ohm, matching option b uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "parallel-resistors"
+  ],
+  "translations": {}
+}

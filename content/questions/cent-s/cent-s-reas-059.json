@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-059",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the ratio of annual generation (GWh) to installed capacity (MW) for South Solar?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "3.00 GWh/MW"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "2.00 GWh/MW"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "0.75 GWh/MW"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "1.25 GWh/MW"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "1.50 GWh/MW"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "For South Solar, generation is 1800 GWh and installed capacity is 1200 MW. Dividing generation by installed capacity gives $1800 \\div 1200 = \\frac{18}{12} = 1.50$ GWh/MW.",
+  "distractorRationale": {
+    "c": "Inverts the ratio to $1200 \\div 1800$ or halves the correct value.",
+    "d": "Underestimates the generation per MW ratio.",
+    "b": "Overestimates the ratio; $2.00$ would require 2400 GWh for 1200 MW.",
+    "a": "Significantly overestimates the productivity ratio."
+  },
+  "estimatedSeconds": 80,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-002",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for generation-to-capacity ratio for South Solar, with five rate values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "South Solar ratio is annual generation 1800 GWh divided by installed capacity 1200 MW, equaling 1.50 GWh/MW."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "ratios"
+  ],
+  "translations": {}
+}

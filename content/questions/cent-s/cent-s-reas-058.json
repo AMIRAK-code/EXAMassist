@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-058",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Based on the table of regional renewable energy, what is the total combined energy generation (in GWh) for the North region?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "2400 GWh"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "4200 GWh"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "3800 GWh"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "700 GWh"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "3100 GWh"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "For the North region, solar generation is 700 GWh and wind generation is 2400 GWh. Summing these values gives $700 + 2400 = 3100$ GWh.",
+  "distractorRationale": {
+    "d": "Represents only solar generation in the North region, ignoring wind generation.",
+    "a": "Represents only wind generation in the North region, ignoring solar generation.",
+    "c": "Overcalculates by adding incorrect figures from other regions.",
+    "b": "Exceeds the sum of North region generation figures."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-002",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for total combined generation in the North region, with five energy values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "North region total combined generation is 700 GWh solar plus 2400 GWh wind, equaling 3100 GWh."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "summation"
+  ],
+  "translations": {}
+}

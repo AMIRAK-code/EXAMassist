@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-078",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the natural domain of the function $f(x) = \\frac{1}{\\sqrt{x^2 - 5x + 6}}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$[2, 3]$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$(-\\infty, 2] \\cup [3, +\\infty)$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$(-\\infty, 2) \\cup (3, +\\infty)$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$(2, 3)$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$(-\\infty, +\\infty) \\setminus \\{2, 3\\}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The expression requires the radicand inside the square root in the denominator to be strictly positive (since division by zero is undefined and square root of negative is non-real): $x^2 - 5x + 6 > 0$. Factoring the quadratic gives $(x - 2)(x - 3) > 0$. The roots are $x = 2$ and $x = 3$. For the product to be positive, $x$ must be less than 2 or greater than 3. Thus, the domain is $(-\\infty, 2) \\cup (3, +\\infty)$.",
+  "distractorRationale": {
+    "d": "This corresponds to the interior interval where $x^2 - 5x + 6 < 0$, which makes the radicand negative.",
+    "a": "This includes the roots 2 and 3 where the denominator would be zero.",
+    "b": "This uses closed brackets at the roots, incorrectly including values that cause division by zero.",
+    "e": "This excludes only the points 2 and 3, but ignores that the radicand is negative between 2 and 3."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the natural domain of f of x equals 1 over square root of x squared minus 5 x plus 6? The choices are unions of intervals of real numbers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The denominator square root requires x^2 - 5x + 6 > 0. Factoring gives (x - 2)(x - 3) > 0, which holds for x < 2 or x > 3, i.e., (-inf, 2) U (3, +inf), uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "domain"
+  ],
+  "translations": {}
+}

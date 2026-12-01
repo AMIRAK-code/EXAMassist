@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-033",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An organic compound is found to contain $40.0\\%$ carbon, $6.7\\%$ hydrogen, and $53.3\\%$ oxygen by mass. What is its empirical formula? (Atomic masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16$)",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\text{C}_2\\text{H}_2\\text{O}_2$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\text{CHO}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\text{CH}_2\\text{O}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\text{C}_2\\text{H}_4\\text{O}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\text{CH}_3\\text{O}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Assuming $100\\text{ g}$ of compound, there are $40.0\\text{ g}$ of $\\text{C}$, $6.7\\text{ g}$ of $\\text{H}$, and $53.3\\text{ g}$ of $\\text{O}$. Converting to moles: moles of $\\text{C} = 40.0 / 12 = 3.33$, moles of $\\text{H} = 6.7 / 1 = 6.7$, moles of $\\text{O} = 53.3 / 16 = 3.33$. Dividing by the smallest number of moles ($3.33$) gives the mole ratio $\\text{C} : \\text{H} : \\text{O} = 1 : 2 : 1$, yielding the empirical formula $\\text{CH}_2\\text{O}$.",
+  "distractorRationale": {
+    "b": "This assumes a $1:1:1$ atomic ratio without properly dividing mass percentages by respective atomic masses.",
+    "d": "This doubles the carbon and hydrogen subscripts incorrectly, which would alter the mass percentage proportions.",
+    "e": "This uses an incorrect hydrogen-to-carbon ratio of $3:1$ instead of $2:1$.",
+    "a": "This formula maintains a $1:1:1$ ratio with doubled subscripts, failing to match the calculated mole proportions."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "An organic compound contains 40.0 percent carbon, 6.7 percent hydrogen, and 53.3 percent oxygen by mass. What is its empirical formula? Options show different chemical formulas.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In 100 g: C = 40.0/12 = 3.33 mol, H = 6.7/1 = 6.7 mol, O = 53.3/16 = 3.33 mol. Dividing by 3.33 gives a C:H:O mole ratio of 1:2:1, so the empirical formula is CH2O."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "empirical-formula"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-130",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the median of the following dataset: $12, 7, 19, 3, 25, 15, 10$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$12$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$13.5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$14$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$15$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$19$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Arranging the $7$ numbers in ascending order: $3, 7, 10, 12, 15, 19, 25$. The middle value is $12$.",
+  "distractorRationale": {
+    "b": "Averages adjacent numbers assuming an even sample size.",
+    "c": "Calculates the approximate mean.",
+    "d": "Selects the $5\\text{th}$ value instead of the $4\\text{th}$.",
+    "e": "Selects a value from the upper quartile."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Find the median of the dataset: 12, 7, 19, 3, 25, 15, 10. The choices are 12, 13.5, 14, 15, and 19.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Sorting dataset gives 3, 7, 10, 12, 15, 19, 25. Median is 12."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

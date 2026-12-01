@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-054",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-plants-ecology",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "In an ecological food chain, primary producers store $10,000 \\text{ kJ}$ of energy in their biomass. According to the $10\\%$ rule of energy transfer, how much energy is typically available to secondary consumers (carnivores)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$10,000 \\text{ kJ}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$100 \\text{ kJ}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$1 \\text{ kJ}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$1,000 \\text{ kJ}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$10 \\text{ kJ}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Energy transfer between trophic levels is roughly $10\\%$. Primary producers have $10,000 \\text{ kJ}$. Primary consumers (herbivores) receive $10\\%$ ($1,000 \\text{ kJ}$). Secondary consumers (carnivores) receive $10\\%$ of that level, which equals $100 \\text{ kJ}$.",
+  "distractorRationale": {
+    "a": "Assumes $100\\%$ energy transfer efficiency with no metabolic heat loss or respiration.",
+    "d": "Represents the energy available to primary consumers (herbivores), one step lower.",
+    "e": "Represents the energy available to tertiary consumers, one step higher.",
+    "c": "Undercalculates by applying an incorrect $1\\%$ transfer efficiency instead of $10\\%$ per step."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A question calculating energy available to secondary consumers given 10,000 kJ in primary producers and the 10 percent rule, with five choices: 10,000 kJ, 1,000 kJ, 100 kJ, 10 kJ, and 1 kJ.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "With 10% trophic transfer efficiency: 10,000 kJ (producers) -> 1,000 kJ (primary consumers) -> 100 kJ (secondary consumers)."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "plants-ecology"
+  ],
+  "translations": {}
+}

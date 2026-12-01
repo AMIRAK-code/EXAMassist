@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-004",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "In a diagnostic laboratory, three test criteria (P, Q, and R) are evaluated under strict logical constraints:\n1. If test P is positive, then test Q is positive.\n2. Test Q is positive only if test R is negative.\n3. Test R is negative if and only if test S is positive.\nIf test S is negative, what can be definitively concluded about test P?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Test P must be negative."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Test P status cannot be determined without knowing test Q."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Test P must be positive."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Test R must be positive."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Test P is positive if and only if test Q is negative."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Trace backwards from S: S is negative, so R cannot be negative (must be positive). Since R is positive, Q cannot be positive (must be negative). Since Q is negative, by contrapositive, P cannot be positive and must be negative.",
+  "distractorRationale": {
+    "c": "This concludes P is positive, which violates the chain of implications leading to negative Q.",
+    "e": "This incorrectly posits a biconditional between P and Q, whereas P being negative is strictly required.",
+    "b": "This claims insufficiency of information, but the logical chain uniquely determines P's negativity.",
+    "d": "This claims R is positive, which aligns with the deduction but fails to conclude P."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "Three diagnostic test criteria P, Q, R are governed by conditional and biconditional rules involving test S. Given that test S is negative, the question asks for the definitive conclusion regarding test P, with five choices listed in order.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-004: selected option a based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

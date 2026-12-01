@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-009",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-quantities-vectors",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A force vector is given by $\\vec{F} = 3\\hat{i} - 4\\hat{j} + 12\\hat{k}\\,\\mathrm{N}$. What is the magnitude of this force vector?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$19\\,\\mathrm{N}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$5\\,\\mathrm{N}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$13\\,\\mathrm{N}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$12\\,\\mathrm{N}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$169\\,\\mathrm{N}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The magnitude of a 3D vector is $F = \\sqrt{F_x^2 + F_y^2 + F_z^2} = \\sqrt{3^2 + (-4)^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = 13\\,\\mathrm{N}$.",
+  "distractorRationale": {
+    "a": "This results from simple addition of magnitudes ignoring squares ($3 + 4 + 12$).",
+    "d": "This incorrectly takes only the largest component magnitude.",
+    "b": "This comes from $\\sqrt{3^2 + 4^2}$, omitting the $z$-component.",
+    "e": "This is the square of the magnitude ($13^2$), failing to take the square root."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "A force vector is given by F = 3 i - 4 j + 12 k N. What is the magnitude of this force vector? 19 N. 13 N. 12 N. 5 N. 169 N.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Magnitude of force vector is sqrt(3^2 + (-4)^2 + 12^2) = sqrt(169) = 13 N."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "vectors"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-115",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A traveler converts Euros to US Dollars at an exchange rate of €1 = \\$1.10, and then converts the resulting US Dollars to British Pounds at an exchange rate of \\$1 = £0.75. If the traveler starts with €2,000, how many British Pounds does she receive?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "£1,500"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "£1,700"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "£1,550"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "£1,600"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "£1,650"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "First, convert Euros to US Dollars: €$2,000 \\times 1.10 = \\$2,200$. Next, convert US Dollars to British Pounds: $\\$2,200 \\times 0.75 = £1,650$.",
+  "distractorRationale": {
+    "a": "This option is incorrect because the calculation yields a different value than the correct derivation for £1,650.",
+    "c": "This option is incorrect because the calculation yields a different value than the correct derivation for £1,650.",
+    "d": "This option is incorrect because the calculation yields a different value than the correct derivation for £1,650.",
+    "b": "This option is incorrect because the calculation yields a different value than the correct derivation for £1,650."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A currency exchange chain problem asking for the final amount in British Pounds given an initial amount in Euros and two sequential exchange rates, with five currency values in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Convert 2000 EUR to USD: 2000 * 1.10 = 2200 USD. Convert 2200 USD to GBP: 2200 * 0.75 = 1650 GBP, uniquely matching option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "quantitative"
+  ],
+  "translations": {}
+}

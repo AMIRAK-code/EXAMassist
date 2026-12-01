@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-115",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "In how many different linear arrangements can the $5$ letters of the word $\\text{DIGIT}$ be written?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$24$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$30$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$60$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$120$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$720$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The word $\\text{DIGIT}$ contains $5$ letters in total, with the letter $\\text{I}$ repeating $2$ times. The number of distinguishable permutations is given by $\\frac{5!}{2!} = \\frac{120}{2} = 60$.",
+  "distractorRationale": {
+    "a": "Calculates $4! = 24$, ignoring one of the letters or incorrect factorial reduction.",
+    "d": "Calculates $5! = 120$ without adjusting for the repeating letter $\\text{I}$.",
+    "e": "Calculates $6! = 720$, overestimating the number of letters in the word.",
+    "b": "Halved incorrectly or derived from an incorrect quotient."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Find the number of different linear arrangements for the 5 letters in the word DIGIT. The choices are 24, 60, 120, 720, and 30.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "arrangements of DIGIT (5 letters with two I) is 5!/2! = 60"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-combinatorics-prob"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-065",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the natural domain of the real-valued function $f(x) = \\sqrt{x - 3} + \\ln(7 - x)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$(3, 7]$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$[3, 7)$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$(-\\infty, 7)$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$[7, +\\infty)$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$[3, 7]$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "For the square root term to be defined, the radicand must be non-negative: $x - 3 \\ge 0$, which gives $x \\ge 3$. For the natural logarithm term to be defined, its argument must be strictly positive: $7 - x > 0$, which gives $x < 7$. Taking the intersection of these conditions yields $3 \\le x < 7$, expressed in interval notation as $[3, 7)$.",
+  "distractorRationale": {
+    "a": "This incorrectly treats 3 as exclusive and 7 as inclusive, reversing the domain boundaries.",
+    "e": "This includes 7 in the domain, which would make the logarithm argument zero ($\\ln(0)$ is undefined).",
+    "c": "This ignores the square root restriction requiring $x \\ge 3$.",
+    "d": "This completely reverses the valid interval condition for both functions."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the natural domain of the function f of x equals square root of x minus 3 plus natural log of 7 minus x? The choices are intervals of real numbers.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The square root requires x - 3 >= 0 (x >= 3) and the natural logarithm requires 7 - x > 0 (x < 7). Intersecting these conditions gives [3, 7), uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "domain"
+  ],
+  "translations": {}
+}

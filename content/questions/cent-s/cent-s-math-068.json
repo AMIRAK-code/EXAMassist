@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-068",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following functions is an even function?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$f(x) = x^2 + 2x$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$f(x) = x^4 - 3x^2 + 5$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$f(x) = x^3 - x$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$f(x) = x^5 + 2x$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$f(x) = \\sin x$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "A function is even if $f(-x) = f(x)$ for all $x$ in its domain. For $f(x) = x^4 - 3x^2 + 5$, replacing $x$ with $-x$ gives $f(-x) = (-x)^4 - 3(-x)^2 + 5 = x^4 - 3x^2 + 5 = f(x)$. Thus, the function is even. (Functions with only even powers and constants are even).",
+  "distractorRationale": {
+    "c": "This function has odd powers ($x^3, x$), making it an odd function where $f(-x) = -f(x)$.",
+    "a": "This function has both even and odd powers ($x^2$ and $2x$), so it is neither even nor odd.",
+    "e": "The sine function is an odd function because $\\sin(-x) = -\\sin x$.",
+    "d": "This function has only odd powers ($x^5, 2x$), making it an odd function."
+  },
+  "estimatedSeconds": 45,
+  "stimulusRef": null,
+  "accessibilityText": "Which of the following functions is an even function? The choices are polynomial and trigonometric functions.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Testing f(-x) = f(x): option b has only even powers of x, so (-x)^4 - 3(-x)^2 + 5 = x^4 - 3x^2 + 5 = f(x). Options c, d, e are odd and option a is neither even nor odd. Thus option b is uniquely even."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "symmetry"
+  ],
+  "translations": {}
+}

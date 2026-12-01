@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-039",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-stoichiometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "How many total moles of ions are released when $0.5\\text{ moles}$ of aluminum chloride ($\\text{AlCl}_3$) dissolve completely in water?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$1.5\\text{ moles}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2.0\\text{ moles}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$0.5\\text{ moles}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$2.5\\text{ moles}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.0\\text{ mole}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Each formula unit of aluminum chloride dissociates in water according to $\\text{AlCl}_3 \\rightarrow \\text{Al}^{3+} + 3\\text{ Cl}^-$. Thus, $1\\text{ mole}$ of $\\text{AlCl}_3$ yields $1\\text{ mole}$ of $\\text{Al}^{3+}$ and $3\\text{ moles}$ of $\\text{Cl}^-$, totaling $4\\text{ moles}$ of ions per mole of compound. For $0.5\\text{ moles}$ of $\\text{AlCl}_3$, the total moles of ions released is $0.5 \\times 4 = 2.0\\text{ moles}$ acu.",
+  "distractorRationale": {
+    "c": "This represents only the moles of aluminum ions produced, ignoring the chloride ions.",
+    "e": "This incorrectly assumes only $2$ total ions per formula unit instead of $4$.",
+    "a": "This multiplies $0.5\\text{ moles}$ by $3$ (counting only chloride ions) rather than the total of $4$ ions.",
+    "d": "This overestimates the total ion count due to an incorrect dissociation stoichiometry."
+  },
+  "estimatedSeconds": 80,
+  "stimulusRef": null,
+  "accessibilityText": "How many total moles of ions are released when 0.5 moles of aluminum chloride dissolve in water? Options show various mole values.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "AlCl3 dissociates completely into 1 Al3+ ion and 3 Cl- ions (4 moles of ions per mole of salt). Thus 0.5 moles of AlCl3 release 0.5 * 4 = 2.0 moles of ions."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "stoichiometry",
+    "ions"
+  ],
+  "translations": {}
+}

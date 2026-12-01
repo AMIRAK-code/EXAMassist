@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-062",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the radian measure corresponding to an angle of $135^\\circ$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{4\\pi}{3}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{5\\pi}{6}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{2\\pi}{3}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{3\\pi}{4}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{7\\pi}{6}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "To convert degrees to radians, multiply by $\\frac{\\pi}{180^\\circ}$. Thus, $135^\\circ \\cdot \\frac{\\pi}{180^\\circ} = \\frac{135\\pi}{180}$. Dividing numerator and denominator by their greatest common divisor, 45, yields $\\frac{3\\pi}{4}$.",
+  "distractorRationale": {
+    "c": "This corresponds to $120^\\circ$, confusing the reference angle for $60^\\circ$ multiples.",
+    "b": "This corresponds to $150^\\circ$, confusing the reference angle for $30^\\circ$ multiples.",
+    "a": "This corresponds to $240^\\circ$, misinterpreting the quadrant III angle.",
+    "e": "This corresponds to $210^\\circ$, another common angle conversion mistake."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "What is the radian measure corresponding to an angle of 135 degrees? The choices are fractions of pi.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Converting degrees to radians: 135 * pi / 180 = (3 * 45) * pi / (4 * 45) = 3pi/4, uniquely matching option d."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "trigonometry"
+  ],
+  "translations": {}
+}

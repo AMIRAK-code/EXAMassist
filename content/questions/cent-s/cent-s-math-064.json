@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-064",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the exact value of $\\cos\\left(\\frac{\\pi}{12}\\right)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{\\sqrt{3} + 1}{4}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{\\sqrt{3} - 1}{4}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "We write $\\frac{\\pi}{12}$ as $\\frac{\\pi}{3} - \\frac{\\pi}{4}$. Using the cosine subtraction formula $\\cos(\\alpha - \\beta) = \\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta$, we substitute $\\alpha = \\frac{\\pi}{3}$ and $\\beta = \\frac{\\pi}{4}$. This gives $\\cos\\left(\\frac{\\pi}{3}\\right)\\cos\\left(\\frac{\\pi}{4}\\right) + \\sin\\left(\\frac{\\pi}{3}\\right)\\sin\\left(\\frac{\\pi}{4}\\right) = \\left(\\frac{1}{2}\\right)\\left(\\frac{\\sqrt{2}}{2}\\right) + \\left(\\frac{\\sqrt{3}}{2}\\right)\\left(\\frac{\\sqrt{2}}{2}\\right) = \\frac{\\sqrt{2} + \\sqrt{6}}{4} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$.",
+  "distractorRationale": {
+    "d": "This corresponds to cosine addition $\\cos(\\alpha + \\beta)$ which evaluates to $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$.",
+    "a": "This reverses the subtraction order, leading to a negative value for a first-quadrant cosine.",
+    "b": "This uses incorrect denominators of 4 instead of 4 from product of 2 times 2 with missing square roots.",
+    "c": "This combines an incorrect subtraction formula with improper radical scaling."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the exact value of cosine of pi over 12? The choices are fractional expressions with 4 in the denominator and combinations of square roots of 6 and 2.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Writing pi/12 = pi/3 - pi/4, cos(pi/12) = cos(pi/3)cos(pi/4) + sin(pi/3)sin(pi/4) = (1/2)(sqrt(2)/2) + (sqrt(3)/2)(sqrt(2)/2) = (sqrt(6) + sqrt(2))/4, uniquely matching option e."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "trigonometry"
+  ],
+  "translations": {}
+}

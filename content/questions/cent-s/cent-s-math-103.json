@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-103",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the solution set for the inequality $2^{3x-1} < 32$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x < 1$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$x > 2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x > 3$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$x < 3$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$x < 2$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Rewrite $32$ as a power of $2$: $32 = 2^5$. The inequality becomes $2^{3x-1} < 2^5$. Since the base $2 > 1$, the exponent inequality is $3x - 1 < 5$. Adding $1$ gives $3x < 6$, and dividing by $3$ yields $x < 2$.",
+  "distractorRationale": {
+    "a": "Results from arithmetic errors when adding $1$ or dividing by $3$.",
+    "d": "Results from equating $3x - 1 < 5$ incorrectly or miscalculating the upper bound.",
+    "b": "Reverses the inequality direction incorrectly.",
+    "c": "Results from incorrect exponent comparison."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "What is the solution set for the inequality 2 to the power of 3x minus 1 is less than 32? Options: x < 1, x < 2, x < 3, x > 2, x > 3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "2^(3x-1) < 2^5 implies 3x - 1 < 5, so 3x < 6 and x < 2"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

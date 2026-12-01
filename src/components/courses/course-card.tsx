@@ -47,10 +47,15 @@ export async function CourseCard({ hubSlug, exam }: { hubSlug: string; exam: str
                 </NextLink>
               </p>
             ) : null}
-            <div className="mt-4">
+            <div className="mt-4 flex flex-wrap gap-2">
               <NextLink href={courseHref(locale, slug)} className={buttonClass({ size: 'sm' })}>
                 {t('open')}
               </NextLink>
+              {course.slideDeckSummary ? (
+                <NextLink href={courseHref(locale, slug, 'slides')} className={buttonClass({ size: 'sm', variant: 'secondary' })}>
+                  {t('openSlides', { count: course.slideDeckSummary.slideCount })}
+                </NextLink>
+              ) : null}
             </div>
             <details className="mt-4">
               <summary className="cursor-pointer text-sm font-semibold text-accent">{t('allLessons', { lessons: lessons.length })}</summary>

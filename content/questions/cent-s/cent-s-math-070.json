@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-070",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-functions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "How can the graph of the function $g(x) = -|x - 2| + 4$ be obtained from the graph of the basic absolute value function $f(x) = |x|$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "Shift right by 2 units, reflect across the $y$-axis, and shift up by 4 units."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "Shift right by 2 units, reflect across the $x$-axis, and shift up by 4 units."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Shift left by 2 units, reflect across the $x$-axis, and shift up by 4 units."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Shift left by 2 units, reflect across the $y$-axis, and shift down by 4 units."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "Shift right by 2 units, reflect across the $x$-axis, and shift down by 4 units."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Analyzing the transformations in $g(x) = -|x - 2| + 4$: replacing $x$ with $x - 2$ shifts the graph 2 units to the right. Multiplying the absolute value by $-1$ reflects the graph across the $x$-axis (opening downwards). Adding 4 shifts the graph vertically upward by 4 units.",
+  "distractorRationale": {
+    "c": "This assumes a horizontal shift to the left instead of right due to the minus sign inside the absolute value.",
+    "a": "This incorrectly attributes the reflection to the $y$-axis rather than the $x$-axis.",
+    "e": "This assumes a downward vertical shift instead of upward by 4 units.",
+    "d": "This combines incorrect horizontal shifting, incorrect reflection axis, and incorrect vertical shifting."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "How can the graph of g of x equals negative absolute value of x minus 2 plus 4 be obtained from f of x equals absolute value of x? The choices describe geometric transformations.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Starting from f(x) = |x|, shifting right by 2 gives |x - 2|, reflecting across the x-axis gives -|x - 2|, and shifting up by 4 gives -|x - 2| + 4, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "functions",
+    "transformations"
+  ],
+  "translations": {}
+}

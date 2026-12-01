@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-052",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the area of the triangle bounded by the coordinate axes and the line $3x + 4y - 12 = 0$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$6$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$12$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$24$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The $x$-intercept is $4$ and the $y$-intercept is $3$. The area is $\\frac{1}{2} \\cdot 4 \\cdot 3 = 6$.",
+  "distractorRationale": {
+    "d": "Forgets to multiply by $\\frac{1}{2}$.",
+    "e": "Doubles the product incorrectly.",
+    "b": "Confuses the area with one of the intercept values.",
+    "a": "Halves the area incorrectly."
+  },
+  "estimatedSeconds": 75,
+  "stimulusRef": null,
+  "accessibilityText": "What is the area of the triangle bounded by the coordinate axes and the line 3x + 4y - 12 = 0? The choices are in the order shown: 6, 12, 24, 4, and 3.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Line 3x + 4y - 12 = 0 meets the axes at (4, 0) and (0, 3), forming a right triangle of legs 4 and 3 with area 0.5 * 4 * 3 = 6, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "intercept-area"
+  ],
+  "translations": {}
+}

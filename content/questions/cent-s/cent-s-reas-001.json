@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-reas-001",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the following rule governing workplace attendance: 'An employee receives a bonus only if they complete their quarterly report on time and maintain zero unexcused absences.' If an employee did not receive a bonus, which of the following logically follows?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The employee completed their quarterly report on time and maintained zero unexcused absences."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The employee failed to complete their quarterly report on time or had at least one unexcused absence, or both."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "The employee completed their quarterly report on time but had at least one unexcused absence."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "The employee had at least one unexcused absence, but their quarterly report submission status cannot be determined."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "The employee failed to complete their quarterly report on time and had zero unexcused absences."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "The rule is that bonus implies completing the report on time and having zero absences. By contrapositive logic, not receiving a bonus implies the negation of the required conjunction: either the report was not completed on time or there was at least one unexcused absence, or both.",
+  "distractorRationale": {
+    "c": "This describes only one specific way the conjunction could fail, ignoring the possibility that the report was late.",
+    "e": "This assumes absences must be zero, whereas failing either condition violates the required conjunction.",
+    "a": "This asserts the exact sufficient conditions were met, which contradicts the premise that no bonus was received.",
+    "d": "This prematurely singles out absences while incorrectly claiming report status is indeterminate."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A workplace attendance rule states that an employee receives a bonus only if they complete their quarterly report on time and maintain zero unexcused absences. The question asks what logically follows if an employee did not receive a bonus, presented with five choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Cold solved step by step for cent-s-reas-001: selected option b based on rigorous textual and logical derivation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "logic",
+    "deduction"
+  ],
+  "translations": {}
+}

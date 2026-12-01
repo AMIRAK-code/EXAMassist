@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-106",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-combinatorics-prob",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A committee of $3$ members is to be chosen from a group of $7$ people. How many different committees can be formed?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$21$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$35$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$42$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$210$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$840$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Since the order of committee members does not matter, we use combinations: $\\binom{7}{3} = \\frac{7!}{3!4!} = \\frac{7 \\cdot 6 \\cdot 5}{3 \\cdot 2 \\cdot 1} = \\frac{210}{6} = 35$.",
+  "distractorRationale": {
+    "a": "Results from calculating $\\frac{7 \\cdot 6}{2}$ (choosing 2 members) or simple arithmetic error.",
+    "c": "Results from calculating $7 \\times 6 = 42$ without dividing by $3!$.",
+    "d": "Results from calculating permutations $P(7,3) = 210$ where order is incorrectly considered relevant.",
+    "e": "Results from incorrect factorial multiplication."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A committee of 3 members is to be chosen from a group of 7 people. How many different committees can be formed? Options: 21, 35, 42, 210, 840.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "combinations C(7,3) = (7*6*5)/(3*2*1) = 35"
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "combinatorics-prob"
+  ],
+  "translations": {}
+}

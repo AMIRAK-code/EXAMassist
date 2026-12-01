@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-046",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-geometry",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the shortest distance from the point $(1, 2)$ to the line $3x + 4y - 10 = 0$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{1}{5}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{3}{5}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$1$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{7}{5}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "The perpendicular distance from a point $(x_0, y_0)$ to a line $Ax + By + C = 0$ is $\\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}$. Substituting the values gives $\\frac{|3(1) + 4(2) - 10|}{\\sqrt{3^2 + 4^2}} = \\frac{1}{5}$.",
+  "distractorRationale": {
+    "c": "Arrives at an incorrect integer distance due to denominator omission.",
+    "d": "Results from sign or arithmetic errors in the numerator sum.",
+    "e": "Confuses distance formula components.",
+    "b": "Miscalculates the numerator value."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the shortest distance from the point (1, 2) to the line 3x + 4y - 10 = 0? The choices are in the order shown: 1, 1/5, 7/5, 2, and 3/5.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "The point-to-line distance from (1, 2) to 3x + 4y - 10 = 0 is |3(1) + 4(2) - 10| / sqrt(3^2 + 4^2) = |1| / 5 = 1/5, uniquely matching option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "geometry",
+    "distance"
+  ],
+  "translations": {}
+}

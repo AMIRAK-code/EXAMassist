@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-090",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $5^x = 125$, what is the value of $x^2 - 3x + 2$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$0$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$6$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$12$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$20$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "First, solve $5^x = 125$. Since $125 = 5^3$, we have $x = 3$. Next, substitute $x = 3$ into the quadratic expression: $3^2 - 3(3) + 2 = 9 - 9 + 2 = 2$.",
+  "distractorRationale": {
+    "a": "Results from evaluating $3^2 - 3(3)$ and forgetting to add the constant term $2$.",
+    "c": "Results from evaluating $3^2 - 3 + 2$ with incorrect arithmetic grouping.",
+    "d": "Results from calculating $3^2 + 3$ instead of substituting correctly.",
+    "e": "Results from using an incorrect value for $x$ such as $x = 5$."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "If 5 to the power of x equals 125, what is the value of x squared minus 3x plus 2? Options: 0, 2, 6, 12, 20.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "From 5^x = 125 = 5^3, we get x = 3. Evaluating x^2 - 3x + 2 at x = 3 gives 9 - 9 + 2 = 2, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

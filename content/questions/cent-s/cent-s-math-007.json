@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-007",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the ratio $\\frac{3.6 \\times 10^{-4}}{1.2 \\times 10^{-6}}$ expressed in standard decimal or integer form?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$30$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$300$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$3000$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$30,000$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$300,000$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "Divide the coefficients and exponents separately: $\\frac{3.6 \\times 10^{-4}}{1.2 \\times 10^{-6}} = \\left(\\frac{3.6}{1.2}\\right) \\times 10^{-4 - (-6)} = 3 \\times 10^2 = 300$.",
+  "distractorRationale": {
+    "a": "Results from a power-of-ten exponent subtraction error yielding $10^1$ instead of $10^2$.",
+    "c": "Results from an exponent miscalculation yielding $10^3$.",
+    "d": "Results from an exponent miscalculation yielding $10^4$.",
+    "e": "Results from an exponent miscalculation yielding $10^5$."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A question calculating the ratio of two numbers given in scientific notation, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Dividing 3.6e-4 by 1.2e-6 yields 3 * 10^2 = 300."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

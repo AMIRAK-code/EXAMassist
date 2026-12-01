@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-003",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-numbers",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the simplified value of $\\sqrt{7 + 4\\sqrt{3}} - \\sqrt{7 - 4\\sqrt{3}}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4\\sqrt{3}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$7$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$2\\sqrt{3}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$4$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$2$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Recognize that $7 + 4\\sqrt{3} = 4 + 4\\sqrt{3} + 3 = (2 + \\sqrt{3})^2$. Thus, $\\sqrt{7 + 4\\sqrt{3}} = 2 + \\sqrt{3}$. Similarly, $7 - 4\\sqrt{3} = (2 - \\sqrt{3})^2$, so $\\sqrt{7 - 4\\sqrt{3}} = |2 - \\sqrt{3}| = 2 - \\sqrt{3}$ because $2 > \\sqrt{3}$. Subtracting the two gives $(2 + \\sqrt{3}) - (2 - \\sqrt{3}) = 2\\sqrt{3}$.",
+  "distractorRationale": {
+    "e": "Arises from subtracting the terms incorrectly or ignoring the radical components.",
+    "d": "Results from adding the two radicals instead of subtracting them.",
+    "a": "Double the correct value resulting from adding instead of taking the difference.",
+    "b": "Arises from incorrect radical separation and addition of constants."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the simplified value of the difference between two nested radical expressions, presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Recognizing perfect squares inside radicals gives (2+sqrt3) - (2-sqrt3) = 2sqrt3."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "numbers"
+  ],
+  "translations": {}
+}

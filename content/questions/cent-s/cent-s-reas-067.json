@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-067",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Based on the regional rail table, what is the on-time punctuality rate (percentage of scheduled trains not delayed) for Corridor 4?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "92\\%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "98\\%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "99\\%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "90\\%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "95\\%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "For Corridor 4, scheduled trains = 1000 and delayed = 50. On-time trains = $1000 - 50 = 950$. Punctuality rate is $\\frac{950}{1000} \\times 100\\% = 95\\%$.",
+  "distractorRationale": {
+    "d": "Underestimates punctuality, corresponding to 100 delayed trains out of 1000.",
+    "a": "Incorrect calculation not matching the 950 on-time train count.",
+    "b": "Overestimates punctuality rate.",
+    "c": "Exceeds the actual punctuality percentage for Corridor 4."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-005",
+    "version": 1
+  },
+  "accessibilityText": "Question asking for punctuality rate of Corridor 4, with five percentage choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Corridor 4 punctuality rate is scheduled 1000 minus delayed 50 divided by 1000, equaling 95 percent."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "percentages"
+  ],
+  "translations": {}
+}

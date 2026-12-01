@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-030",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "An ideal massless spring with spring constant $k = 200\\,\\mathrm{N\\,m^{-1}}$ is compressed by $x = 0.10\\,\\mathrm{m}$ against a block of mass $m = 0.50\\,\\mathrm{kg}$ on a horizontal frictionless surface. When the spring is released, it projects the block forward. What is the maximum speed acquired by the block?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$1.0\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$2.5\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$1.5\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "By conservation of mechanical energy, the elastic potential energy stored in the compressed spring is converted entirely into kinetic energy of the block: $\\frac{1}{2} k x^2 = \\frac{1}{2} m v^2$. Solving for $v$, we get $v = x \\sqrt{\\frac{k}{m}}$. Substituting the given values: $k = 200\\,\\mathrm{N\\,m^{-1}}$, $x = 0.10\\,\\mathrm{m}$, and $m = 0.50\\,\\mathrm{kg}$, we have $v = 0.10 \\sqrt{\\frac{200}{0.50}} = 0.10 \\sqrt{400} = 0.10 \\times 20 = 2.0\\,\\mathrm{m\\,s^{-1}}$.",
+  "distractorRationale": {
+    "c": "Failing to square the displacement or dividing by an incorrect mass factor.",
+    "e": "Using an intermediate square root approximation leading to $1.5\\,\\mathrm{m\\,s^{-1}}$.",
+    "d": "Multiplying displacement by the spring constant without proper energy conversion.",
+    "b": "Double-counting the elastic energy or using an incorrect mass ratio."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": null,
+  "accessibilityText": "A spring with constant 200 N/m compressed by 0.10 m launches a 0.50 kg block. The choices in the order shown are 1.0 m/s, 1.5 m/s, 2.0 m/s, 2.5 m/s, and 4.0 m/s.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "All elastic potential energy converts to kinetic energy: 0.5 * k * x^2 = 0.5 * m * v^2, so v = x * sqrt(k / m) = 0.10 * sqrt(200 / 0.50) = 0.10 * 20 = 2.0 m/s, matching option a uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

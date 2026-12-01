@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-069",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-acids-bases-redox",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the pH of a buffer solution prepared by mixing equal volumes of $0.20\\text{ M}$ acetic acid $(\\mathrm{CH_3COOH})$ and $0.20\\text{ M}$ sodium acetate $(\\mathrm{CH_3COONa})$? Given $\\mathrm{p}K_a$ of acetic acid is $4.74$.",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$2.87$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$4.74$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$5.04$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$7.00$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$9.26$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "According to the Henderson-Hasselbalch equation: $\\mathrm{pH} = \\mathrm{p}K_a + \\log_{10}\\left(\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}\\right)$. Since equal volumes of $0.20\\text{ M}$ acid and $0.20\\text{ M}$ conjugate base are mixed, their concentrations in the resulting mixture are equal ($[\\mathrm{CH_3COO^-}] = [\\mathrm{CH_3COOH}]$). Thus, the logarithmic term evaluates to $\\log_{10}(1) = 0$, making $\\mathrm{pH} = \\mathrm{p}K_a = 4.74$.",
+  "distractorRationale": {
+    "d": "Assumes buffers are always neutral like pure water.",
+    "a": "Corresponds to the pH of unbuffered $0.10\\text{ M}$ acetic acid alone.",
+    "c": "Results from an incorrect logarithmic ratio or arithmetic adjustment.",
+    "e": "Corresponds to the buffer region for an ammonia/ammonium buffer rather than acetic acid/acetate."
+  },
+  "estimatedSeconds": 80,
+  "stimulusRef": null,
+  "accessibilityText": "What is the pH of a buffer solution prepared by mixing equal volumes of 0.20 M acetic acid and 0.20 M sodium acetate? Given pKa of acetic acid is 4.74. Five choices are listed in the order shown: 4.74, 7.00, 2.87, 5.04, and 9.26.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Buffer with equal concentrations of weak acid and conjugate base has pH = pKa = 4.74. Option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "acids-bases",
+    "buffers"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-reas-044",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-problem-modelling",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "A car travels a round trip between Town X and Town Y. The outward trip of $120\\,\\text{km}$ is driven at an average speed of $60\\,\\text{km/h}$. Due to heavy traffic, the return trip along the same route is driven at an average speed of $40\\,\\text{km/h}$. What is the overall average speed for the entire round trip?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$45\\,\\text{km/h}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$50\\,\\text{km/h}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$55\\,\\text{km/h}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$52\\,\\text{km/h}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$48\\,\\text{km/h}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "The overall average speed is calculated as the total distance divided by the total time. Total distance = $120\\,\\text{km} + 120\\,\\text{km} = 240\\,\\text{km}$. Time for outward trip = $\\frac{120}{60} = 2\\,\\text{hours}$. Time for return trip = $\\frac{120}{40} = 3\\,\\text{hours}$. Total time = $2 + 3 = 5\\,\\text{hours}$. Overall average speed = $\\frac{240\\,\\text{km}}{5\\,\\text{h}} = 48\\,\\text{km/h}$.",
+  "distractorRationale": {
+    "a": "Arises from taking the arithmetic mean of the two speeds $(60 + 40) / 2 = 50$, or similar miscalculation.",
+    "b": "Represents the simple arithmetic average of $60$ and $40$, failing to weight by travel time.",
+    "d": "Result of an incorrect weighting of travel times.",
+    "c": "Overestimates the average speed by ignoring the longer duration spent at the slower speed."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A car travels 120 km out at 60 km/h and 120 km back at 40 km/h. What is the overall average speed? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Outward time = 120 km / 60 km/h = 2 h; return time = 120 km / 40 km/h = 3 h. Total distance = 240 km over total time = 5 h, yielding average speed 240 / 5 = 48 km/h, matching option E."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "problem-modelling",
+    "average-speed"
+  ],
+  "translations": {}
+}

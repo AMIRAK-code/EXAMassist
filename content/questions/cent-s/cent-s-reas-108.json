@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-108",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the percentage decrease in in-person outpatient visits from January to May?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "20.0%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "25.0%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "30.0%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "35.0%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "40.0%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "In-person visits in January are 50 (hundreds) and in May are 35 (hundreds). The absolute decrease is $50 - 35 = 15$. Dividing the decrease by the initial January value gives $\\frac{15}{50} = \\frac{3}{10} = 0.30$, which is 30.0%.",
+  "distractorRationale": {
+    "b": "25.0% underestimates the percentage reduction from 50 to 35.",
+    "d": "35.0% overstates the decrease.",
+    "a": "20.0% corresponds to a decrease of 10 instead of 15.",
+    "e": "40.0% would require May in-person visits to be 30 instead of 35."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-018",
+    "version": 1
+  },
+  "accessibilityText": "A question about in-person visit declines. It asks for the percentage decrease in in-person outpatient visits from January to May. The choices are 30.0%, 25.0%, 35.0%, 20.0%, and 40.0% in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "In-person visits decrease from 50 hundred in January to 35 hundred in May. Percentage decrease = (50 - 35) / 50 * 100% = 15 / 50 * 100% = 30.0%, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

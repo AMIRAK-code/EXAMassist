@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-math-029",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the solution set of the rational inequality $\\frac{2x - 3}{x + 1} \\leq 1$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$x \\leq -1$ or $x > 4$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$-1 < x \\leq 4$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$x < -1$ or $x \\geq 4$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$-1 \\leq x < 4$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$[-1, 4]$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "To solve $\\frac{2x - 3}{x + 1} \\leq 1$, first subtract 1 from both sides to get $\\frac{2x - 3}{x + 1} - 1 \\leq 0$. Combine terms over a common denominator: $\\frac{2x - 3 - (x + 1)}{x + 1} \\leq 0$, which simplifies to $\\frac{x - 4}{x + 1} \\leq 0$. The expression equals zero when $x = 4$ and is undefined at $x = -1$. Testing intervals around the critical points $-1$ and $4$, the fraction is less than or equal to zero for $-1 < x \\leq 4$. Note that $x = -1$ must be excluded because the denominator cannot be zero.",
+  "distractorRationale": {
+    "c": "Incorrectly reverses the inequality intervals, assuming exterior regions satisfy the condition.",
+    "e": "Includes $x = -1$, which makes the denominator zero and the expression undefined.",
+    "a": "Combines incorrect interval directions and wrongly includes the vertical asymptote value.",
+    "d": "Excludes the upper boundary point $x = 4$ where the numerator is zero and inequality holds."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the solution set of the rational inequality (2x - 3)/(x + 1) <= 1? The choices are in the order shown: (-1 < x <= 4), (x < -1 or x >= 4), [-1, 4], (x <= -1 or x > 4), and (-1 <= x < 4).",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Rewriting (2x - 3)/(x + 1) <= 1 as (x - 4)/(x + 1) <= 0 yields critical points x = -1 (excluded) and x = 4 (included); testing intervals gives -1 < x <= 4, uniquely matching option b."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra",
+    "rational-inequality"
+  ],
+  "translations": {}
+}

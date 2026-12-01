@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-025",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-dynamics-energy",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A constant force $F = 50\\,\\mathrm{N}$ is applied to pull a crate across a horizontal floor at a constant speed of $v = 4.0\\,\\mathrm{m\\,s^{-1}}$. If the force acts at an angle of $60^\\circ$ above the horizontal (with $\\cos 60^\\circ = 0.50$), what is the instantaneous mechanical power delivered by this force?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$400\\,\\mathrm{W}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$50\\,\\mathrm{W}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$100\\,\\mathrm{W}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$200\\,\\mathrm{W}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$150\\,\\mathrm{W}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "The instantaneous power $P$ delivered by a force is given by the scalar product of the force vector and the velocity vector: $P = \\vec{F} \\cdot \\vec{v} = F v \\cos \\theta$. Substituting the given values: $F = 50\\,\\mathrm{N}$, $v = 4.0\\,\\mathrm{m\\,s^{-1}}$, and $\\theta = 60^\\circ$ (where $\\cos 60^\\circ = 0.50$), we get $P = 50 \\times 4.0 \\times 0.50 = 200 \\times 0.50 = 100\\,\\mathrm{W}$.",
+  "distractorRationale": {
+    "b": "Using the sine of the angle instead of the cosine or making an arithmetic scaling error.",
+    "e": "Multiplying force and velocity without applying the angular cosine factor correctly.",
+    "d": "Calculating the full force-velocity product $50 \\times 4 = 200\\,\\mathrm{W}$ without accounting for the angle.",
+    "a": "Squaring the velocity or doubling the force component during multiplication."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A 50 N force acts at 60 degrees above horizontal to pull a crate at 4.0 m/s. The choices in the order shown are 50 W, 100 W, 150 W, 200 W, and 400 W.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Instantaneous mechanical power is P = F * v * cos(theta) = 50 N * 4.0 m/s * cos(60 deg) = 200 * 0.50 = 100 W, matching option c uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "cents-phys-dynamics-energy"
+  ],
+  "translations": {}
+}

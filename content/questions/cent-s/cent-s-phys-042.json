@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-042",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-fluids-thermo",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the Celsius temperature corresponding to $298\\,\\text{K}$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$273^\\circ\\text{C}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$15^\\circ\\text{C}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$571^\\circ\\text{C}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$325^\\circ\\text{C}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$25^\\circ\\text{C}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "The conversion between Kelvin and Celsius is given by $T(^\\circ\\text{C}) = T(\\text{K}) - 273.15$ (or approximately $-273$). Thus, $298\\,\\text{K} - 273\\,\\text{K} = 25^\\circ\\text{C}$.",
+  "distractorRationale": {
+    "b": "Arithmetic error in subtraction ($298 - 273 = 25$, not $15$).",
+    "a": "Confuses Celsius temperature with the absolute temperature offset $273\\,\\text{K}$.",
+    "d": "Adds $273$ instead of subtracting it ($298 + 273 = 571$ or similar wrong sum).",
+    "c": "Sums Kelvin and 273 instead of finding the difference."
+  },
+  "estimatedSeconds": 45,
+  "stimulusRef": null,
+  "accessibilityText": "Celsius temperature corresponding to 298 Kelvin. Five options give temperatures in degrees Celsius.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Converting Kelvin to Celsius: T_C = T_K - 273 = 298 - 273 = 25 deg C, matching option e uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "thermodynamics",
+    "temperature-scale"
+  ],
+  "translations": {}
+}

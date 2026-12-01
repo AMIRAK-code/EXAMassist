@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-chem-063",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "chemistry",
+  "domainSlug": "cents-chemistry",
+  "skillSlug": "cents-chem-compounds-solutions",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the osmotic pressure $\\Pi$ (in atmospheres) of a $0.20\\text{ M}$ aqueous solution of calcium chloride $(\\mathrm{CaCl_2})$ at $27\\,^\\circ\\mathrm{C}$? Use the ideal gas constant $R = 0.0821\\text{ L}\\cdot\\mathrm{atm}/(\\mathrm{mol}\\cdot\\mathrm{K})$.",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$4.93\\text{ atm}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$2.46\\text{ atm}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$14.78\\text{ atm}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$9.85\\text{ atm}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$7.39\\text{ atm}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Osmotic pressure is calculated using the formula $\\Pi = iMRT$. Calcium chloride dissociates into one calcium ion and two chloride ions, so its van 't Hoff factor is $i = 3$. The molarity $M = 0.20\\text{ M}$, absolute temperature $T = 27\\,^\\circ\\mathrm{C} + 273.15 = 300.15\\text{ K}$ (or $300\\text{ K}$ for clean math). Substituting values: $\\Pi = 3 \\times 0.20\\text{ mol/L} \\times 0.0821\\text{ L}\\cdot\\mathrm{atm}/(\\mathrm{mol}\\cdot\\mathrm{K}) \\times 300\\text{ K} = 3 \\times 0.2 \\times 24.63 = 14.78\\text{ atm}$.",
+  "distractorRationale": {
+    "a": "Calculated by neglecting the van 't Hoff factor ($i=1$), giving one-third of the actual osmotic pressure.",
+    "d": "Calculated using a van 't Hoff factor of $i=2$, treating calcium chloride as if it only dissociates into two ions.",
+    "b": "Results from an arithmetic error or using incorrect temperature conversion.",
+    "e": "Results from using a van 't Hoff factor of $i=1.5$ or incorrect stoichiometry."
+  },
+  "estimatedSeconds": 100,
+  "stimulusRef": null,
+  "accessibilityText": "What is the osmotic pressure in atmospheres of a 0.20 M aqueous solution of calcium chloride at 27 degrees Celsius? Use the ideal gas constant R = 0.0821 L atm / (mol K). Five choices are listed in the order shown: 4.93 atm, 14.78 atm, 9.85 atm, 2.46 atm, and 7.39 atm.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-chemistry-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-chemistry-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Osmotic pressure Pi = iMRT. For CaCl2, i = 3. Pi = 3 * 0.20 * 0.0821 * 300 = 14.78 atm. Option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "chemistry",
+    "solutions",
+    "osmotic-pressure"
+  ],
+  "translations": {}
+}

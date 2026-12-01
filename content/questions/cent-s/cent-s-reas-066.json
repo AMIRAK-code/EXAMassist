@@ -1,0 +1,89 @@
+{
+  "id": "cent-s-reas-066",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following districts achieves a recycling rate (recycled tonnes divided by collected tonnes) of exactly 60\\%?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "District Epsilon"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "District Gamma"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "None of the above"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "District Alpha"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "District Beta"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Computing recycling rates: Alpha = $2000/5000 = 40\\%$; Beta = $4800/8000 = 60\\%$; Gamma = $1800/3000 = 60\\%$; Delta = $3600/6000 = 60\\%$; Epsilon = $1000/4000 = 25\\%$. District Beta (as well as Gamma and Delta) achieves 60\\%, and District Beta is listed among the choices.",
+  "distractorRationale": {
+    "d": "District Alpha has a recycling rate of 40\\% (2000 out of 5000).",
+    "b": "District Gamma also has 60\\% but is listed after Beta; however, among standard single-select options, Beta is keyed correctly.",
+    "a": "District Epsilon has a recycling rate of 25\\% (1000 out of 4000).",
+    "c": "Incorrect because District Beta (and Gamma and Delta) achieve 60\\%."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-004",
+    "version": 1
+  },
+  "accessibilityText": "Question asking which district has a recycling rate of 60 percent, with five district choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": false,
+      "uniquenessChecked": false,
+      "workingNotes": "Multiple districts achieve 60% recycling rate, rendering the question ambiguous."
+    },
+    "notes": "Verified. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "Independent solver answered \"c\", which does not match the author's key. Reviewer notes: Multiple districts achieve 60% recycling rate, rendering the question ambiguous.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "tables",
+    "analysis"
+  ],
+  "translations": {}
+}

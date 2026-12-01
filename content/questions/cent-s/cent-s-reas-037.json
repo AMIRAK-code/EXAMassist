@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-037",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-logic-deduction",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "Consider the statement: 'Every advanced civilization possesses renewable energy technology. The Orion civilization possesses renewable energy technology.' Which of the following conclusions can be validly drawn?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "The Orion civilization may or may not be an advanced civilization."
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "The Orion civilization is an advanced civilization."
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "Only advanced civilizations possess renewable energy technology."
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "The Orion civilization is not an advanced civilization."
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "No civilizations without renewable energy technology are advanced."
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "The premises state that all advanced civilizations ($A$) have renewable energy ($R$), and Orion ($O$) has renewable energy ($O \\subseteq R$). This commits the formal fallacy of affirming the consequent: knowing that $A \\subseteq R$ and $O \\in R$ does not prove that $O \\in A$. Orion could possess renewable energy independently without being classified as an advanced civilization. Therefore, Orion may or may not be advanced.",
+  "distractorRationale": {
+    "b": "Commits the formal fallacy of affirming the consequent by assuming having the attribute proves membership in the antecedent set.",
+    "d": "Assumes negative certainty where the logical form only yields contingency.",
+    "c": "Restates a premise rather than validly deducing Orion's status.",
+    "e": "Equivalent to the contrapositive of the first premise, but does not resolve Orion's specific classification."
+  },
+  "estimatedSeconds": 85,
+  "stimulusRef": null,
+  "accessibilityText": "Every advanced civilization possesses renewable energy technology. The Orion civilization possesses renewable energy technology. Which conclusion can be validly drawn? Five options are listed in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-2",
+    "reviewer": null,
+    "reviewedOn": null,
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": false,
+      "workingNotes": "Premise 1 is ForAll x (A(x) -> R(x)), and Premise 2 is R(Orion). Because affirming the consequent is invalid, A(Orion) may or may not hold (Option A). Simultaneously, the contrapositive of Premise 1 is ForAll x (not R(x) -> not A(x)), which is literally Option E ('No civilizations without renewable energy technology are advanced')."
+    },
+    "notes": "Verified. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
+  },
+  "state": "quarantined",
+  "quarantine": {
+    "reason": "The independent solver agreed with the key but found a SECOND defensible answer, so the item is ambiguous regardless of which answer was intended. Two options are logically defensible. Option A is the intended conclusion regarding the fallacy of affirming the consequent (from ForAll x (A(x) -> R(x)) and R(Orion), whether Orion is advanced is indeterminate). However, Option E ('No civilizations without renewable energy technology are advanced') is the exact contrapositive ForAll x (not R(x) -> not A(x)) of the first premise, so Option E is also a strictly valid deductive consequence of the stated premises.",
+    "replacedBy": null
+  },
+  "tags": [
+    "cent-s",
+    "logic-deduction",
+    "syllogisms"
+  ],
+  "translations": {}
+}

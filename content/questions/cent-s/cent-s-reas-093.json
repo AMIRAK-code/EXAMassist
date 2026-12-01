@@ -1,0 +1,87 @@
+{
+  "id": "cent-s-reas-093",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the average number of daily passengers on Line Alpha across the five operating days?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "1,200"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "1,250"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "1,300"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "1,350"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "1,400"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Sum Line Alpha ridership across all five days: $1200 + 1400 + 1300 + 1500 + 1100 = 6500$. Dividing by 5 days gives $\\frac{6500}{5} = 1300$ average daily passengers.",
+  "distractorRationale": {
+    "d": "1,350 overestimates the five-day average by 50.",
+    "b": "1,250 is too low and underestimates the true average.",
+    "e": "1,400 corresponds to Tuesday's ridership rather than the average.",
+    "a": "1,200 corresponds to Monday's ridership."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-013",
+    "version": 1
+  },
+  "accessibilityText": "A question about Line Alpha average ridership. It asks for the average daily passenger count on Line Alpha over the five operating days. The choices are 1,300, 1,350, 1,250, 1,400, and 1,200 in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Line Alpha daily passengers sum to 1200 + 1400 + 1300 + 1500 + 1100 = 6,500 across 5 days. Average = 6,500 / 5 = 1,300, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "reasoning",
+    "charts",
+    "data-analysis"
+  ],
+  "translations": {}
+}

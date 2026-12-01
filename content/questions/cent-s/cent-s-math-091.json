@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-091",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-exponentials-logs",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "What is the sum of all real solutions to the equation $\\log_3(x) + \\log_3(x-6) = 3$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$3$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$6$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$9$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$12$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$27$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Combine logarithms: $\\log_3(x(x-6)) = 3$. Convert to exponential form: $x(x-6) = 3^3 = 27$. Expanding gives $x^2 - 6x - 27 = 0$. Factoring yields $(x-9)(x+3) = 0$, giving $x = 9$ or $x = -3$. Checking domain constraints ($x > 0$ and $x - 6 > 0$), $x = -3$ is extraneous because $\\log_3(-3)$ is undefined. Thus, the only valid solution is $x = 9$, making the sum of all valid solutions equal to $9$.",
+  "distractorRationale": {
+    "a": "Results from incorrect arithmetic or adding the quadratic coefficients.",
+    "b": "Results from taking the constant term $6$ from the linear coefficient.",
+    "d": "Results from incorrectly including the extraneous root $-3$ in the sum ($9 + (-3)$ computed wrongly or both roots added without validation).",
+    "e": "Results from confusing the right-hand side $27$ with the final solution value."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "What is the sum of all real solutions to the equation log base 3 of x plus log base 3 of x minus 6 equals 3? Options: 3, 6, 9, 12, 27.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-4",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-4",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Domain requires x > 0 and x - 6 > 0, so x > 6. Combining logs gives x(x - 6) = 3^3 = 27, or x^2 - 6x - 27 = (x - 9)(x + 3) = 0. Rejecting x = -3 leaves only x = 9, so the sum of all real solutions is 9, uniquely matching option c."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "exponentials-logs"
+  ],
+  "translations": {}
+}

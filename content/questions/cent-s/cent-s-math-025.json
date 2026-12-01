@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-025",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-algebra",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "If $f(x) = \\frac{2x + 1}{x - 3}$ for $x \\neq 3$, what is the inverse function $f^{-1}(x)$?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$f^{-1}(x) = \\frac{3x + 1}{x - 2}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$f^{-1}(x) = \\frac{3x - 1}{x - 2}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$f^{-1}(x) = \\frac{3x + 1}{x + 2}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$f^{-1}(x) = \\frac{x - 3}{2x + 1}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$f^{-1}(x) = \\frac{2x + 3}{x - 1}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "To find the inverse function, set $y = \\frac{2x + 1}{x - 3}$ and solve for $x$ in terms of $y$: $y(x - 3) = 2x + 1 \\implies xy - 3y = 2x + 1$. Rearrange to collect terms with $x$ on one side: $xy - 2x = 3y + 1 \\implies x(y - 2) = 3y + 1 \\implies x = \\frac{3y + 1}{y - 2}$. Interchanging $x$ and $y$ gives the inverse function $f^{-1}(x) = \\frac{3x + 1}{x - 2}$ (for $x \\neq 2$).",
+  "distractorRationale": {
+    "b": "Results from sign errors during algebraic rearrangement of numerator terms.",
+    "c": "Results from sign errors in denominator coefficient isolation.",
+    "e": "Results from incorrect cross-multiplication and coefficient placement.",
+    "d": "Results from simply swapping numerator and denominator without solving for $x$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A question finding the inverse of a fractional linear function, with choices presented in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Set y = (2x + 1)/(x - 3), multiply by (x - 3) to get xy - 3y = 2x + 1, isolate x as x(y - 2) = 3y + 1, giving f^-1(x) = (3x + 1)/(x - 2), which uniquely matches option a."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "algebra"
+  ],
+  "translations": {}
+}

@@ -9,6 +9,7 @@
 
 import { bocconiSampleGuide } from './bocconi-sample-guide';
 import { imatSampleGuide } from './imat-sample-guide';
+import { centSNormalisedScoreGuide, centSSampleGuide } from './cent-s-sample-guide';
 
 export interface GuideSource {
   label: string;
@@ -71,6 +72,8 @@ export interface SampleQuestion {
 }
 
 const GUIDES: Guide[] = [
+  centSSampleGuide,
+  centSNormalisedScoreGuide,
   bocconiSampleGuide,
   imatSampleGuide,
   {

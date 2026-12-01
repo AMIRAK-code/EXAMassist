@@ -1,0 +1,84 @@
+{
+  "id": "cent-s-phys-049",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-electromagnetism-waves",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "An alpha particle (charge $+2e$, mass $m$) enters a uniform magnetic field $B$ with a velocity $v$ perpendicular to the field lines. What is the radius of its circular trajectory?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\frac{m v}{e B}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\frac{m B}{2e v}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\frac{2m v}{e B}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\frac{m v}{2e B}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\frac{e B}{m v}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "d"
+  },
+  "explanationMd": "The magnetic force provides the centripetal force for a charged particle moving perpendicular to a magnetic field: $q v B = \\frac{m v^2}{r}$. Solving for the radius $r$: $r = \\frac{m v}{q B}$. For an alpha particle, the charge is $q = 2e$, substituting this gives $r = \\frac{m v}{2e B}$.",
+  "distractorRationale": {
+    "a": "Assumes a singly charged ion ($q = e$) rather than an alpha particle ($q = 2e$).",
+    "c": "Places the factor of 2 in the numerator instead of the denominator.",
+    "b": "Inverts the formula variables incorrectly.",
+    "e": "Inverts the expression for radius entirely, representing $1/r$ instead of $r$."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "An alpha particle with charge +2e and mass m enters a perpendicular uniform magnetic field B with velocity v. Five options give the cyclotron radius.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "d",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Magnetic force provides centripetal acceleration: q * v * B = m * v^2 / r, so r = m * v / (q * B); with alpha charge q = 2e, r = m * v / (2e * B), matching option d uniquely."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "electromagnetism",
+    "magnetic-force"
+  ],
+  "translations": {}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-math-137",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "mathematics",
+  "domainSlug": "cents-mathematics",
+  "skillSlug": "cents-math-statistics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which of the following datasets has the largest standard deviation?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$\\{1, 5, 10, 15, 19\\}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$\\{9, 10, 10, 10, 11\\}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$\\{8, 9, 10, 11, 12\\}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$\\{10, 10, 10, 10, 10\\}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$\\{10, 10, 10, 10, 14\\}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "a"
+  },
+  "explanationMd": "Dataset D $(\\{1, 5, 10, 15, 19\\})$ has values spread widely across the range $1$ to $19$, resulting in the largest dispersion and standard deviation compared to the tightly clustered alternatives.",
+  "distractorRationale": {
+    "d": "Has zero dispersion since all values are identical.",
+    "b": "Has extremely narrow dispersion close to the mean.",
+    "c": "Has consecutive integers with very small variance.",
+    "e": "Has a minor outlier, but its overall spread is much smaller than Dataset D."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "Which dataset has the largest standard deviation? The choices are sets of numbers with varying degrees of spread and dispersion.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-mathematics-author-5",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-mathematics-author-5",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "a",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Dataset {1, 5, 10, 15, 19} has the largest spread and dispersion from the mean, resulting in the largest standard deviation."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "mathematics",
+    "cents-math-statistics"
+  ],
+  "translations": {}
+}

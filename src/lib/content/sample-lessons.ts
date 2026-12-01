@@ -47,6 +47,19 @@ export const SAMPLE_LESSONS: Readonly<Record<string, SampleLesson>> = {
   'imat-sample-water-molecules': { course: 'imat', lesson: 'moles-and-stoichiometry', title: 'Moles and stoichiometry' },
   'imat-sample-hair-dryer': { course: 'imat', lesson: 'work-energy-and-momentum', title: 'Work, energy and momentum' },
 
+  // CISIA CEnT-S hub (/exams/cisia-cent-s and /it/exams/cisia-cent-s)
+  'cents-hub-sample-logarithm-domain': { course: 'cent-s', lesson: 'exponentials-and-logarithms', title: 'Exponential and logarithmic equations and bounds' },
+  'cents-hub-sample-table-rate': { course: 'cent-s', lesson: 'tables-charts-and-multi-variable-data', title: 'Reading tables, charts, shares and percentage points' },
+  'cents-hub-sample-dilution-ph': { course: 'cent-s', lesson: 'acids-bases-ph-buffers-and-redox', title: 'Acids, bases, pH, buffers and redox balancing' },
+
+  // CISIA CEnT-S sample questions guide (/guides/cent-s-sample-questions)
+  'cents-guide-sample-reading': { course: 'cent-s', lesson: 'inference-and-implicit-meaning', title: 'Strict inference and unstated assumptions in B2 texts' },
+  'cents-guide-sample-math': { course: 'cent-s', lesson: 'plane-solid-cartesian-geometry-and-trigonometry', title: 'Plane, solid, Cartesian geometry and trigonometry' },
+  'cents-guide-sample-reasoning': { course: 'cent-s', lesson: 'propositional-logic-quantifiers-and-sets', title: 'Conditionals, contrapositives, quantifiers and sets' },
+  'cents-guide-sample-biology': { course: 'cent-s', lesson: 'cell-division-dna-and-mendelian-inheritance', title: 'Mitosis, meiosis, gene expression and inheritance' },
+  'cents-guide-sample-chemistry': { course: 'cent-s', lesson: 'chemical-bonding-geometry-and-stoichiometry', title: 'Bonding, VSEPR geometry, moles and limiting reagents' },
+  'cents-guide-sample-physics': { course: 'cent-s', lesson: 'dynamics-work-energy-and-fluids', title: 'Newtonian dynamics, mechanical energy and fluid laws' },
+
   // Bocconi admission test sample questions guide
   'percentage-changes': { course: 'bocconi', lesson: 'percentages-and-unit-conversion', title: 'Percentages and unit conversions' },
   'absolute-value-inequality': { course: 'bocconi', lesson: 'absolute-values', title: 'Equations and inequalities with absolute values' },

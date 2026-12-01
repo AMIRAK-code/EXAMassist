@@ -1,7 +1,7 @@
 import katex from 'katex';
 import { getExamConfig } from '@/lib/exams/registry';
 import { TITLE_BUDGET } from '@/lib/seo/title';
-import type { Course, Lesson } from './types';
+import type { Course, CourseSlideDeck, Lesson } from './types';
 
 /** A course's short name sits beside each lesson title in the page's <title> (types.ts). */
 const SHORT_TITLE_MAX = 24;
@@ -23,7 +23,7 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f]|\t/;
 /** Claims a course may never make about its own material. */
 const OFFICIAL_CLAIMS =
-  /\b(official (?:question|item|test question)s?|past (?:paper|exam question)s?|real (?:GRE|GMAT|Bocconi|IMAT) question|actual (?:GRE|GMAT|Bocconi|IMAT) question|taken from the (?:GRE|GMAT|Bocconi|IMAT)|domande? (?:ufficial[ei]|degli anni passati|reali dell)|quesiti (?:ufficiali|degli anni passati|reali)|tratt[aoie] dal(?:l'|l’| )(?:IMAT|test ufficiale))/i;
+  /\b(official (?:question|item|test question)s?|past (?:paper|exam question)s?|real (?:GRE|GMAT|Bocconi|IMAT|CEnT-S|CISIA) question|actual (?:GRE|GMAT|Bocconi|IMAT|CEnT-S|CISIA) question|taken from the (?:GRE|GMAT|Bocconi|IMAT|CEnT-S|CISIA)|domande? (?:ufficial[ei]|degli anni passati|reali dell)|quesiti (?:ufficiali|degli anni passati|reali)|tratt[aoie] dal(?:l'|l’| )(?:IMAT|CEnT-S|test ufficiale))/i;
 
 /** Every TeX fragment in a Markdown string, in the delimiters src/lib/markdown.ts uses. */
 export function mathFragments(source: string): string[] {
@@ -72,6 +72,7 @@ export function validateLesson(lesson: Lesson, where: string): CourseIssue[] {
   const fail = (problem: string, at = where) => issues.push({ where: at, problem });
 
   if (!SLUG.test(lesson.slug)) fail(`slug "${lesson.slug}" is not kebab-case`);
+  if (lesson.slug === 'slides') fail('lesson slug "slides" is reserved for the course slide deck route');
   if (!lesson.title.trim()) fail('empty title');
   if (lesson.title.length > TITLE_BUDGET && !lesson.metaTitle) fail(`title is ${lesson.title.length} characters; give a metaTitle of at most ${TITLE_BUDGET} for search results`);
   if (lesson.metaTitle !== undefined && (!lesson.metaTitle.trim() || lesson.metaTitle.length > TITLE_BUDGET)) fail(`metaTitle is ${lesson.metaTitle.length} characters; keep it between 1 and ${TITLE_BUDGET}`);
@@ -183,6 +184,70 @@ export function validateCourse(course: Course): CourseIssue[] {
       issues.push(...validateLesson(lesson, `${course.slug}/${unit.slug}/${lesson.slug}`));
     }
   }
+  if (course.slideDeck) {
+    issues.push(...validateSlideDeck(course.slideDeck, units, lessons, `${course.slug}/slides`));
+  }
+  return issues;
+}
+
+export function validateSlideDeck(
+  deck: CourseSlideDeck,
+  units: ReadonlySet<string>,
+  lessons: ReadonlySet<string>,
+  where: string,
+): CourseIssue[] {
+  const issues: CourseIssue[] = [];
+  const fail = (problem: string, at = where) => issues.push({ where: at, problem });
+
+  if (!deck.title.trim()) fail('empty slide deck title');
+  if (!deck.metaTitle.trim() || deck.metaTitle.length > TITLE_BUDGET) {
+    fail(`slideDeck metaTitle is ${deck.metaTitle.length} characters; keep it between 1 and ${TITLE_BUDGET}`);
+  }
+  if (deck.description.length < 50 || deck.description.length > 160) {
+    fail(`slideDeck description is ${deck.description.length} characters; keep it between 50 and 160`);
+  }
+  if (!DATE.test(deck.updatedOn)) fail('slideDeck updatedOn must be YYYY-MM-DD');
+  if (deck.slides.length === 0) fail('slideDeck has no slides');
+
+  const checkMd = (place: string, text: string) => {
+    if (CONTROL.test(text)) fail('contains a tab or control character (a lost backslash?)', place);
+    if (OFFICIAL_CLAIMS.test(text)) fail(`presents material as official: "${OFFICIAL_CLAIMS.exec(text)![0]}"`, place);
+    const stripped = text.replace(/\$\$[\s\S]+?\$\$/g, '').replace(/(^|[^\\])\$((?:[^$\n\\]|\\[^\n])+?)\$/g, '$1');
+    if (/(^|[^\\])\$/.test(stripped)) fail('has an unmatched $ (write a literal dollar as \\$)', place);
+    if (/\\(?:frac|times|sqrt|cdot|le|ge|neq|pi|text|left|right)\b/.test(stripped)) fail('has TeX outside $...$', place);
+    for (const tex of mathFragments(text)) {
+      try {
+        katex.renderToString(tex, { throwOnError: true, strict: false });
+      } catch (error) {
+        fail(`KaTeX cannot render "${tex}": ${(error as Error).message.split('\n')[0]}`, place);
+      }
+    }
+  };
+
+  checkMd(`${where} › introMd`, deck.introMd);
+
+  const slugs = new Set<string>();
+  deck.slides.forEach((slide, index) => {
+    const at = `${where}#${slide.page}`;
+    if (slide.page !== index + 1) fail(`slide page is ${slide.page}, expected ${index + 1}`, at);
+    if (!SLUG.test(slide.slug)) fail(`slide slug "${slide.slug}" is not kebab-case`, at);
+    if (slugs.has(slide.slug)) fail(`duplicate slide slug "${slide.slug}"`, at);
+    slugs.add(slide.slug);
+    if (!units.has(slide.unitSlug)) fail(`slide unitSlug "${slide.unitSlug}" is not in the course`, at);
+    if (slide.lessonSlug && !lessons.has(slide.lessonSlug)) fail(`slide lessonSlug "${slide.lessonSlug}" is not in the course`, at);
+    if (!slide.title.trim()) fail('empty slide title', at);
+    if (!slide.subtitle.trim()) fail('empty slide subtitle', at);
+    if (slide.bodyMd.trim().length < 150) fail(`slide bodyMd is ${slide.bodyMd.trim().length} characters; keep it substantive`, at);
+    if (/^#{1,2} /m.test(slide.bodyMd)) fail('slide bodyMd uses # or ##; start at ### or ####', at);
+    if (slide.keyBoxMd.trim().length < 25) fail('slide keyBoxMd is too thin', at);
+    if (slide.notesMd.trim().length < 50) fail('slide notesMd is too thin', at);
+    checkMd(`${at} › title`, slide.title);
+    checkMd(`${at} › subtitle`, slide.subtitle);
+    checkMd(`${at} › bodyMd`, slide.bodyMd);
+    checkMd(`${at} › keyBoxMd`, slide.keyBoxMd);
+    checkMd(`${at} › notesMd`, slide.notesMd);
+  });
+
   return issues;
 }
 

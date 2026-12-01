@@ -1,0 +1,86 @@
+{
+  "id": "cent-s-reas-060",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "reasoning-on-texts-and-data",
+  "domainSlug": "cents-reasoning-data",
+  "skillSlug": "cents-reas-data-tables-charts",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "hard",
+  "difficultyBasis": "editorial",
+  "stemMd": "Which regional technology entry achieves the highest generation efficiency (annual generation divided by installed capacity)?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "South Wind"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "South Solar"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "North Solar"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "Central Solar"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "North Wind"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Computing generation per MW for each: North Solar $700/500 = 1.4$; North Wind $2400/800 = 3.0$; South Solar $1800/1200 = 1.5$; South Wind $1000/400 = 2.5$; Central Solar $900/600 = 1.5$. North Wind has the highest efficiency at 3.0 GWh/MW.",
+  "distractorRationale": {
+    "c": "North Solar has an efficiency of 1.4 GWh/MW, which is lower than North Wind.",
+    "b": "South Solar has an efficiency of 1.5 GWh/MW.",
+    "a": "South Wind has an efficiency of 2.5 GWh/MW, which is below 3.0.",
+    "d": "Central Solar has an efficiency of 1.5 GWh/MW."
+  },
+  "estimatedSeconds": 110,
+  "stimulusRef": {
+    "id": "cent-s-stim-data-002",
+    "version": 1
+  },
+  "accessibilityText": "Question asking which technology has the highest generation efficiency, with five regional technology choices in the order shown.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-reasoning-author-3",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S item."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-reasoning-author-3",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "North Wind achieves a generation efficiency of 2400/800 = 3.00 GWh/MW, the highest among all entries."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "tables",
+    "optimization"
+  ],
+  "translations": {}
+}

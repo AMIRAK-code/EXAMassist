@@ -6,7 +6,7 @@ import robots from '@/app/robots';
 import sitemap from '@/app/sitemap';
 import { courseListSchema, organizationSchema, webSiteSchema } from '@/components/seo/json-ld';
 import { listGuides } from '@/lib/content/guides';
-import { courseLessons, coursePath, isCanonicalLesson, lessonPath, listCourses } from '@/lib/courses';
+import { courseLessons, coursePath, isCanonicalLesson, lessonPath, listCourses, slidesPath } from '@/lib/courses';
 import { TRANSLATED_COURSES } from '@/lib/courses/languages';
 import { EXAM_HUBS, getConfigsForHub } from '@/lib/exams/registry';
 import { hubContent, listHubContent, listHubTranslations } from '@/lib/exams/hub-content';
@@ -50,11 +50,16 @@ const TRANSLATED = [
 // A lesson shared word for word with an earlier course is listed once, at that course's copy.
 const COURSE_PAGES = listCourses().map((course) => ({
   langs: ['en', ...(TRANSLATED_COURSES[course.slug] ?? [])],
-  paths: [coursePath(course), ...courseLessons(course).filter((lesson) => isCanonicalLesson(course, lesson)).map((lesson) => lessonPath(course, lesson))],
+  paths: [
+    coursePath(course),
+    ...(course.slideDeck ? [slidesPath(course)] : []),
+    ...courseLessons(course).filter((lesson) => isCanonicalLesson(course, lesson)).map((lesson) => lessonPath(course, lesson)),
+  ],
 }));
 const PARTLY_TRANSLATED: Record<string, string[]> = {
   '/exams/cisia-tolc': ['en', 'it'],
   '/exams/imat': ['en', 'it'],
+  '/exams/cisia-cent-s': ['en', 'it'],
   // A course written in Italian too (the IMAT course) has every page in both languages.
   ...Object.fromEntries(COURSE_PAGES.filter((course) => course.langs.length > 1).flatMap((course) => course.paths.map((path) => [path, course.langs]))),
 };
@@ -215,7 +220,7 @@ describe('canonical and hreflang on the pages', () => {
     for (const path of TRANSLATED) expect(isEnglishOnlyPath(path), path).toBe(false);
   });
 
-  it.each(['/exams/cisia-tolc', '/exams/imat'])('gives a hub translated into some languages a canonical of its own in those, and English everywhere else: %s', async (path) => {
+  it.each(['/exams/cisia-tolc', '/exams/imat', '/exams/cisia-cent-s'])('gives a hub translated into some languages a canonical of its own in those, and English everywhere else: %s', async (path) => {
     production();
     expect(isEnglishOnlyPath(path)).toBe(false);
     const languages = { en: `${SITE}${path}`, it: `${SITE}/it${path}`, 'x-default': `${SITE}${path}` };

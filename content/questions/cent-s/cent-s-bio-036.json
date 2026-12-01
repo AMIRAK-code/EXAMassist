@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-036",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-division-genetics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "easy",
+  "difficultyBasis": "editorial",
+  "stemMd": "A particular messenger RNA molecule contains a coding sequence of $300$ nucleotides (excluding start and stop codons). How many amino acids will be present in the resulting polypeptide chain?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "300 amino acids"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "150 amino acids"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "100 amino acids"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "75 amino acids"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "900 amino acids"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "c"
+  },
+  "explanationMd": "Translation reads mRNA in non-overlapping triplets of nucleotides called codons. Since each codon specifies one amino acid, dividing the $300$ coding nucleotides by $3$ gives $100$ codons, corresponding to a polypeptide of $100$ amino acids.",
+  "distractorRationale": {
+    "a": "Assumes each nucleotide directly codes for one amino acid, ignoring the triplet codon rule.",
+    "e": "Multiplies the nucleotide count by three instead of dividing by three.",
+    "b": "Divides by two instead of three, mistaking a doublet code for the standard triplet genetic code.",
+    "d": "Divides by four incorrectly, assuming four nucleotides per amino acid."
+  },
+  "estimatedSeconds": 60,
+  "stimulusRef": null,
+  "accessibilityText": "A question asking for the number of amino acids produced by 300 coding nucleotides, with five choices: 300, 900, 100, 150, and 75 amino acids.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-2",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-2",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "c",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Each amino acid is encoded by a 3-nucleotide codon; 300 nucleotides / 3 nucleotides per codon = 100 amino acids."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "division-genetics"
+  ],
+  "translations": {}
+}

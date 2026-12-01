@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-bio-008",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "biology",
+  "domainSlug": "cents-biology",
+  "skillSlug": "cents-bio-molecules",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A double-stranded DNA sample is analyzed and found to contain 28% adenine (A) bases. According to Chargaff's rules, what is the expected percentage of cytosine (C) bases in this DNA sample?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "14%"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "22%"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "28%"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "44%"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "56%"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "b"
+  },
+  "explanationMd": "According to Chargaff's rules for double-stranded DNA, the amount of adenine equals thymine ($A = T$) and the amount of guanine equals cytosine ($G = C$). If adenine is 28%, thymine is also 28%, accounting for 56% of the total bases ($28\\% + 28\\% = 56\\%$). The remaining 44% is divided equally between guanine and cytosine ($100\\% - 56\\% = 44\\%$), meaning cytosine is $44\\% / 2 = 22\\%$.",
+  "distractorRationale": {
+    "c": "28% represents the percentage of adenine, not cytosine.",
+    "d": "44% represents the combined total percentage of guanine and cytosine ($G + C$), not cytosine alone.",
+    "e": "56% represents the combined total percentage of adenine and thymine ($A + T$).",
+    "a": "14% incorrectly assumes cytosine is half of the remaining percentage without properly accounting for guanine equality."
+  },
+  "estimatedSeconds": 95,
+  "stimulusRef": null,
+  "accessibilityText": "A math and biology calculation question based on Chargaff's rules, giving 28 percent adenine and asking for the percentage of cytosine with five numerical options.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-biology-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-biology-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "By Chargaff's rules for double-stranded DNA, %A = %T and %G = %C, with %A + %T + %G + %C = 100%. Given %A = 28%, %T = 28%, so %A + %T = 56%. The remaining 100% - 56% = 44% is split equally between G and C, yielding %C = 44% / 2 = 22%."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "biology",
+    "cents-bio-molecules"
+  ],
+  "translations": {}
+}

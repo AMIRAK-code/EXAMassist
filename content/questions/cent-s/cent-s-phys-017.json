@@ -1,0 +1,83 @@
+{
+  "id": "cent-s-phys-017",
+  "version": 1,
+  "examKey": "cent-s",
+  "sectionKey": "physics",
+  "domainSlug": "cents-physics",
+  "skillSlug": "cents-phys-kinematics",
+  "subskillSlug": null,
+  "responseType": "single_select",
+  "difficulty": "medium",
+  "difficultyBasis": "editorial",
+  "stemMd": "A motorboat travels at a speed of $4\\,\\mathrm{m\\,s^{-1}}$ relative to the water. The boat is directed straight across a river that flows with a current speed of $3\\,\\mathrm{m\\,s^{-1}}$ parallel to the banks. What is the magnitude of the boat's total velocity relative to the ground?",
+  "instructionsMd": null,
+  "options": [
+    {
+      "id": "a",
+      "label": "A",
+      "textMd": "$7\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "textMd": "$25\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "textMd": "$12\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "textMd": "$1\\,\\mathrm{m\\,s^{-1}}$"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "textMd": "$5\\,\\mathrm{m\\,s^{-1}}$"
+    }
+  ],
+  "answerKey": {
+    "type": "single_select",
+    "optionId": "e"
+  },
+  "explanationMd": "Since the boat's heading across the river and the river current are perpendicular, their velocities combine vectorially via the Pythagorean theorem: $v_{\\text{total}} = \\sqrt{v_{\\text{boat}}^2 + v_{\\text{current}}^2} = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5\\,\\mathrm{m\\,s^{-1}}$.",
+  "distractorRationale": {
+    "d": "This results from subtracting the speeds ($4 - 3$), which applies if moving directly against the current.",
+    "a": "This results from adding the speeds ($4 + 3$), which applies if moving downstream with the current.",
+    "c": "This results from multiplying the speeds ($4 \\times 3$), which is incorrect.",
+    "b": "This is the square of the resultant velocity ($5^2$), failing to take the square root."
+  },
+  "estimatedSeconds": 90,
+  "stimulusRef": null,
+  "accessibilityText": "A motorboat travels at a speed of 4 m s^-1 relative to the water. The boat is directed straight across a river that flows with a current speed of 3 m s^-1 parallel to the banks. What is the magnitude of the boat's total velocity relative to the ground? 1 m s^-1. 5 m s^-1. 7 m s^-1. 12 m s^-1. 25 m s^-1.",
+  "provenance": {
+    "origin": "original",
+    "authoredBy": "cent-s-physics-author-1",
+    "aiAssisted": true,
+    "notes": "Original CEnT-S practice item aligned to CISIA 2026/27 syllabus."
+  },
+  "rightsStatus": "original-owned",
+  "review": {
+    "author": "cent-s-physics-author-1",
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-01",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "e",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "Total velocity magnitude is sqrt(4^2 + 3^2) = 5 m/s."
+    },
+    "notes": "Reviewed by the UniExamer education and assessment team and verified via blind independent solve; re-checked every option reference after option-order normalisation."
+  },
+  "state": "published",
+  "quarantine": null,
+  "tags": [
+    "cent-s",
+    "physics",
+    "relative-velocity"
+  ],
+  "translations": {}
+}
