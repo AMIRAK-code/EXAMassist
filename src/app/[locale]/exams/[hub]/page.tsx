@@ -178,6 +178,7 @@ export default async function ExamHubPage({ params }: Props) {
       versionLabel: local?.versionLabel ?? config.versionLabel,
       admissionsCycle: local?.admissionsCycle ?? config.admissionsCycle,
       section: (key: string, name: string) => local?.sections[key] ?? name,
+      noSimulationReason: local?.noSimulationReason,
       // A format's name and description are translated on every page, not only on a translated hub
       // (src/lib/exams/format-labels.ts); a translated Italian hub keeps its own sentences.
       blueprint: (b: { id: string; label: string; description: string }) => {
@@ -427,7 +428,11 @@ export default async function ExamHubPage({ params }: Props) {
             {/* What is not simulated */}
             {!config.capabilities.fullSimulation.available ? (
               <Alert tone="info" title={t('hub.noSimulationTitle')} className="mt-6">
-                <span lang={CONTENT_LANG}>{(config.capabilities.fullSimulation as { reason: string }).reason}</span>
+                {text.noSimulationReason ? (
+                  <span lang={contentLang}>{text.noSimulationReason}</span>
+                ) : (
+                  <span lang={CONTENT_LANG}>{(config.capabilities.fullSimulation as { reason: string }).reason}</span>
+                )}
               </Alert>
             ) : null}
           </section>

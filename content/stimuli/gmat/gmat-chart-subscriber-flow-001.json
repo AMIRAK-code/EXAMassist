@@ -7,25 +7,69 @@
   "bodyMd": "The graph plots two series for a subscription service over eight consecutive quarters: new subscribers gained during the quarter, and subscriptions cancelled during the quarter, both in thousands. No subscriber is counted in both series in the same quarter, and these are the only two ways the subscriber base changes.",
   "data": {
     "columns": [
-      { "key": "quarter", "label": "Quarter" },
-      { "key": "newSubscribers", "label": "New subscribers (thousands)" },
-      { "key": "cancellations", "label": "Cancellations (thousands)" }
+      {
+        "key": "quarter",
+        "label": "Quarter"
+      },
+      {
+        "key": "newSubscribers",
+        "label": "New subscribers (thousands)"
+      },
+      {
+        "key": "cancellations",
+        "label": "Cancellations (thousands)"
+      }
     ],
     "rows": [
-      { "quarter": "2024 Q1", "newSubscribers": 42, "cancellations": 18 },
-      { "quarter": "2024 Q2", "newSubscribers": 47, "cancellations": 21 },
-      { "quarter": "2024 Q3", "newSubscribers": 51, "cancellations": 26 },
-      { "quarter": "2024 Q4", "newSubscribers": 58, "cancellations": 30 },
-      { "quarter": "2025 Q1", "newSubscribers": 55, "cancellations": 35 },
-      { "quarter": "2025 Q2", "newSubscribers": 53, "cancellations": 41 },
-      { "quarter": "2025 Q3", "newSubscribers": 49, "cancellations": 44 },
-      { "quarter": "2025 Q4", "newSubscribers": 46, "cancellations": 50 }
+      {
+        "quarter": "2024 Q1",
+        "newSubscribers": 42,
+        "cancellations": 18
+      },
+      {
+        "quarter": "2024 Q2",
+        "newSubscribers": 47,
+        "cancellations": 21
+      },
+      {
+        "quarter": "2024 Q3",
+        "newSubscribers": 51,
+        "cancellations": 26
+      },
+      {
+        "quarter": "2024 Q4",
+        "newSubscribers": 58,
+        "cancellations": 30
+      },
+      {
+        "quarter": "2025 Q1",
+        "newSubscribers": 55,
+        "cancellations": 35
+      },
+      {
+        "quarter": "2025 Q2",
+        "newSubscribers": 53,
+        "cancellations": 41
+      },
+      {
+        "quarter": "2025 Q3",
+        "newSubscribers": 49,
+        "cancellations": 44
+      },
+      {
+        "quarter": "2025 Q4",
+        "newSubscribers": 46,
+        "cancellations": 50
+      }
     ],
     "caption": "New subscribers and cancellations, in thousands, for eight consecutive quarters.",
     "chart": {
       "type": "line",
       "xKey": "quarter",
-      "yKeys": ["newSubscribers", "cancellations"],
+      "yKeys": [
+        "newSubscribers",
+        "cancellations"
+      ],
       "xLabel": "Quarter",
       "yLabel": "Subscribers (thousands)"
     }
@@ -38,5 +82,5 @@
     "notes": "Original chart data. The eight quarterly pairs were constructed so the two series cross exactly once, in the final quarter, giving a single defensible answer."
   },
   "rightsStatus": "original-owned",
-  "state": "in_review"
+  "state": "published"
 }

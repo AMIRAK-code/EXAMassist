@@ -5,6 +5,26 @@ import { imat } from './hub-content-imat';
 import { imatIt } from './hub-content-imat-it';
 import { centS } from './hub-content-cent-s';
 import { centSIt } from './hub-content-cent-s-it';
+import { digitalSat } from './hub-content-digital-sat';
+import { gre } from './hub-content-gre';
+import { centSTr } from './translations/cent-s-tr';
+import { centSEs } from './translations/cent-s-es';
+import { centSPl } from './translations/cent-s-pl';
+import { centSFr } from './translations/cent-s-fr';
+import { imatTr } from './translations/imat-tr';
+import { imatEs } from './translations/imat-es';
+import { imatPl } from './translations/imat-pl';
+import { imatFr } from './translations/imat-fr';
+import { digitalSatIt } from './translations/digital-sat-it';
+import { digitalSatTr } from './translations/digital-sat-tr';
+import { digitalSatEs } from './translations/digital-sat-es';
+import { digitalSatPl } from './translations/digital-sat-pl';
+import { digitalSatFr } from './translations/digital-sat-fr';
+import { greIt } from './translations/gre-it';
+import { greTr } from './translations/gre-tr';
+import { greEs } from './translations/gre-es';
+import { grePl } from './translations/gre-pl';
+import { greFr } from './translations/gre-fr';
 import {
   POLITO_TEST_PAGE,
   POLITO_CALLS_PAGE,
@@ -344,6 +364,8 @@ const HUB_CONTENT: Readonly<Record<string, HubContent>> = {
   'cisia-cent-s': centS,
   'bocconi-master': bocconiMaster,
   imat,
+  'digital-sat': digitalSat,
+  gre,
 };
 
 /**
@@ -355,8 +377,10 @@ const HUB_CONTENT: Readonly<Record<string, HubContent>> = {
  */
 const HUB_TRANSLATIONS: Readonly<Record<string, Readonly<Record<string, HubContent>>>> = {
   'cisia-tolc': { it: cisiaIt },
-  'cisia-cent-s': { it: centSIt },
-  imat: { it: imatIt },
+  'cisia-cent-s': { it: centSIt, tr: centSTr, es: centSEs, pl: centSPl, fr: centSFr },
+  imat: { it: imatIt, tr: imatTr, es: imatEs, pl: imatPl, fr: imatFr },
+  'digital-sat': { it: digitalSatIt, tr: digitalSatTr, es: digitalSatEs, pl: digitalSatPl, fr: digitalSatFr },
+  gre: { it: greIt, tr: greTr, es: greEs, pl: grePl, fr: greFr },
 };
 
 /** The hub's editorial content in `locale`, or in English when it has no translation (`undefined` for English-only callers). */

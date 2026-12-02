@@ -1,4 +1,5 @@
 import type { Blueprint, ExamConfig } from '@/lib/assessment/types';
+import { ES, FR, IT_EXTRA, PL, TR } from './hub-details-other';
 
 /**
  * The exam details an exam hub shows from the configurations (summary,
@@ -27,6 +28,8 @@ export interface ExamDetailsTranslation {
    * translated by hand, by blueprint id.
    */
   blueprints?: Readonly<Record<string, { label: string; description: string }>>;
+  /** Optional localised explanation when fullSimulation is unavailable. */
+  noSimulationReason?: string;
 }
 
 const TOLC_CYCLE_IT = 'Anno solare 2026 (il CISIA comunica le modifiche alla struttura dei TOLC entro il 31 dicembre di ogni anno)';
@@ -107,7 +110,13 @@ const IT: Readonly<Record<string, ExamDetailsTranslation>> = {
   },
 };
 
-const TRANSLATIONS: Readonly<Record<string, Readonly<Record<string, ExamDetailsTranslation>>>> = { it: IT };
+const TRANSLATIONS: Readonly<Record<string, Readonly<Record<string, ExamDetailsTranslation>>>> = {
+  it: { ...IT, ...IT_EXTRA },
+  tr: TR,
+  es: ES,
+  pl: PL,
+  fr: FR,
+};
 
 /** The exam details of `examKey` in `locale`, or undefined when there is no translation. */
 export function examDetailsTranslation(examKey: string, locale: string): ExamDetailsTranslation | undefined {
