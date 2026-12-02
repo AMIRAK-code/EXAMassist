@@ -3,6 +3,7 @@ import { contentLocales } from '@/i18n/alternates';
 import { getConfigsForHub } from '@/lib/exams/registry';
 import { hubContent, listHubTranslations } from '@/lib/exams/hub-content';
 import { blueprintTextIt, examDetailsTranslation } from '@/lib/exams/hub-details-it';
+import { formatDescription, formatLabel } from '@/lib/exams/format-labels';
 
 /**
  * A hub translation gets its own canonical address (src/i18n/alternates.ts),
@@ -32,7 +33,14 @@ describe('translated exam hubs', () => {
         if (config.scoring.officialScale) expect(details!.scaleLabel, `${config.examKey} scale`).toBeTruthy();
         for (const section of config.sections) expect(details!.sections[section.key], `${config.examKey} ${section.key}`).toBeTruthy();
         for (const blueprint of config.blueprints) {
-          const text = locale === 'it' ? blueprintTextIt(config, blueprint) : undefined;
+          const text =
+            (locale === 'it' ? blueprintTextIt(config, blueprint) : undefined) ??
+            (locale !== 'en'
+              ? {
+                  label: formatLabel(config.examKey, blueprint, locale),
+                  description: formatDescription(config.examKey, blueprint, locale),
+                }
+              : undefined);
           expect(text, `${config.examKey} ${blueprint.id}`).toBeDefined();
           expect(text!.label).not.toBe(blueprint.label);
           // Every number in the English description survives the translation.

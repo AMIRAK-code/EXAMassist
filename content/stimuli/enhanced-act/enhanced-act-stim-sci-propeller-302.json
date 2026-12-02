@@ -7,22 +7,58 @@
   "bodyMd": "**Engineering and design.** A student team had to choose one propeller for a small survey drone. The drone must lift its camera, stay within the current its motor controller can safely pass, and be quiet enough to fly near livestock.\n\n**Design requirements.** The chosen propeller must\n\n- produce a thrust of **at least** $620$ g at full throttle;\n- draw **no more than** $18.0$ A at full throttle;\n- produce a sound level of **no more than** $78$ dB measured $1$ m away.\n\n**Procedure.** Four propellers were tested. All four had the same diameter and were made of the same plastic; they differed only in *pitch*, the distance a blade would advance in one turn. Each propeller in turn was fitted to the same motor on the same frame, clamped in the same indoor test rig, and run at full throttle from a power supply held at the same voltage. For each propeller the team measured the thrust with a bench scale, the current with the same ammeter, and the sound level with the same meter placed $1$ m from the rig. The room and the rig were unchanged between tests.\n\nTable 6 gives the results.",
   "data": {
     "columns": [
-      { "key": "pitch", "label": "Propeller pitch (cm)" },
-      { "key": "thrust", "label": "Thrust at full throttle (g)" },
-      { "key": "current", "label": "Current at full throttle (A)" },
-      { "key": "sound", "label": "Sound level at 1 m (dB)" }
+      {
+        "key": "pitch",
+        "label": "Propeller pitch (cm)"
+      },
+      {
+        "key": "thrust",
+        "label": "Thrust at full throttle (g)"
+      },
+      {
+        "key": "current",
+        "label": "Current at full throttle (A)"
+      },
+      {
+        "key": "sound",
+        "label": "Sound level at 1 m (dB)"
+      }
     ],
     "rows": [
-      { "pitch": 10, "thrust": 470, "current": 12.4, "sound": 71 },
-      { "pitch": 12, "thrust": 590, "current": 15.1, "sound": 74 },
-      { "pitch": 14, "thrust": 655, "current": 17.2, "sound": 77 },
-      { "pitch": 16, "thrust": 710, "current": 19.8, "sound": 82 }
+      {
+        "pitch": 10,
+        "thrust": 470,
+        "current": 12.4,
+        "sound": 71
+      },
+      {
+        "pitch": 12,
+        "thrust": 590,
+        "current": 15.1,
+        "sound": 74
+      },
+      {
+        "pitch": 14,
+        "thrust": 655,
+        "current": 17.2,
+        "sound": 77
+      },
+      {
+        "pitch": 16,
+        "thrust": 710,
+        "current": 19.8,
+        "sound": 82
+      }
     ],
     "caption": "Table 6. Thrust, current and sound level measured at full throttle for four propellers of equal diameter and different pitch.",
     "chart": {
       "type": "line",
       "xKey": "pitch",
-      "yKeys": ["thrust", "current", "sound"],
+      "yKeys": [
+        "thrust",
+        "current",
+        "sound"
+      ],
       "xLabel": "Propeller pitch (cm)",
       "yLabel": "Measured value"
     }
@@ -35,5 +71,5 @@
     "notes": "Original engineering-and-design passage with an invented data set. The student team, the test rig, the requirement thresholds and every figure in Table 6 are fictional. Nothing here is drawn from, or modelled on, any ACT-published Science passage or any manufacturer's published data."
   },
   "rightsStatus": "original-owned",
-  "state": "in_review"
+  "state": "published"
 }

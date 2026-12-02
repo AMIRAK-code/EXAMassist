@@ -72,6 +72,11 @@ export const SAMPLE_LESSONS: Readonly<Record<string, SampleLesson>> = {
   'true-false-cannot-deduce': { course: 'bocconi', lesson: 'true-false-or-cannot-be-deduced', title: 'True, false or cannot be deduced' },
   'overlapping-groups': { course: 'bocconi', lesson: 'drawing-valid-conclusions', title: 'Drawing valid conclusions from data and statements' },
   'necessary-assumption': { course: 'bocconi', lesson: 'excluding-unsupported-implications', title: 'Excluding unsupported implications' },
+
+  // GRE General Test hub (/exams/gre and localized versions)
+  'gre-hub-sample-text-completion': { course: 'gre', lesson: 'text-completion-reading-for-clues', title: 'Text Completion: reading for the clue' },
+  'gre-hub-sample-reading-structure': { course: 'gre', lesson: 'reading-passage-structure', title: 'Reading a passage for its structure' },
+  'gre-hub-sample-successive-percent': { course: 'gre', lesson: 'percents-and-percent-change', title: 'Percents, percent change and successive changes' },
 };
 
 /** The lesson behind a sample question, with its path, if one is mapped. */

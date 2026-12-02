@@ -55,16 +55,23 @@
   "rightsStatus": "original-owned",
   "review": {
     "author": "wave7-bocconi-math-author",
-    "reviewer": null,
-    "reviewedOn": null,
-    "independentSolve": null,
+    "reviewer": "uniexamer-education-and-assessment-team",
+    "reviewedOn": "2026-12-02",
+    "independentSolve": {
+      "solvedBy": "uniexamer-education-and-assessment-team",
+      "solvedAnswer": "b",
+      "agreesWithKey": true,
+      "uniquenessChecked": true,
+      "workingNotes": "From 4 red and 6 blue, ways to draw 3 red = C(4,3) = 4. Ways to draw exactly 2 red = C(4,2)*C(6,1) = 6*6 = 36. Ways for at least 2 red = 4 + 36 = 40. Conditional probability = 4/40 = 1/10. Option b."
+    },
     "notes": "Stretch item: harder than a typical hard Bocconi conditional-probability item because the conditioning event is a compound 'at least two' that must itself be counted in two cases, and the most tempting distractor, 1/4, is the correct answer to the closely related question 'given that the first two are red'. A candidate must see that the positions of the reds are not specified. Author's uniqueness check: C(4,3) = 4 draws have three reds and C(4,2) x C(6,1) = 36 have exactly two, so the conditional probability is 4/40 = 1/10 exactly; enumeration of all 720 ordered draws confirms it. Awaiting a blind independent solve before publication. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key. Options were reordered after review to remove answer-position bias; ids and labels were remapped with the key."
   },
-  "state": "in_review",
+  "state": "published",
   "quarantine": null,
   "tags": [
     "conditional-probability",
     "without-replacement",
     "combinations"
-  ]
+  ],
+  "translations": {}
 }

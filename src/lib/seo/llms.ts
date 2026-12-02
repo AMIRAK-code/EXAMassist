@@ -1,3 +1,6 @@
+import { contentLocales } from '@/i18n/alternates';
+import { DEFAULT_LOCALE, LOCALE_INFO, localizePath, type Locale } from '@/i18n/locales';
+import { TRANSLATED_COURSES } from '@/lib/courses/languages';
 import { EXAM_HUBS, getConfigsForHub } from '@/lib/exams/registry';
 import { listGuides } from '@/lib/content/guides';
 import { canonicalLessonPath, courseLessons, coursePath, lessonCount, listCourses, slidesPath } from '@/lib/courses/catalogue';
@@ -17,6 +20,39 @@ import { SUPPORT } from '@/lib/support';
 export function llmsTxt(): string {
   const hubs = [...EXAM_HUBS].sort((a, b) => a.order - b.order);
   const link = (label: string, path: string, note: string) => `- [${label}](${absoluteUrl(path)}): ${note}`;
+
+  const localizedHubLinks = hubs.flatMap((hub) =>
+    contentLocales(`/exams/${hub.slug}`)
+      .filter((locale) => locale !== DEFAULT_LOCALE)
+      .map((locale) =>
+        link(
+          `${hub.name} (${LOCALE_INFO[locale].nativeName})`,
+          localizePath(`/exams/${hub.slug}`, locale),
+          `complete preparation guide and exam details in ${LOCALE_INFO[locale].englishName}.`,
+        ),
+      ),
+  );
+  const localizedCourseLinks = listCourses().flatMap((course) =>
+    (TRANSLATED_COURSES[course.slug] ?? []).flatMap((lang) => {
+      const locale = lang as Locale;
+      return [
+        link(
+          `${course.title} (${LOCALE_INFO[locale].nativeName})`,
+          localizePath(coursePath(course), locale),
+          `free structured course in ${LOCALE_INFO[locale].englishName}.`,
+        ),
+        ...(course.slideDeckSummary
+          ? [
+              link(
+                `${course.title} slides (${LOCALE_INFO[locale].nativeName})`,
+                localizePath(slidesPath(course), locale),
+                `free printable slide deck in ${LOCALE_INFO[locale].englishName}.`,
+              ),
+            ]
+          : []),
+      ];
+    }),
+  );
 
   return [
     `# ${SITE.name}`,
@@ -58,6 +94,11 @@ export function llmsTxt(): string {
         : []),
       ...courseLessons(course).map((lesson) => `  ${link(lesson.title, canonicalLessonPath(course, lesson), lesson.summary)}`),
     ]),
+    '',
+    '## Multilingual exam hubs and Italian courses',
+    '',
+    ...localizedHubLinks,
+    ...localizedCourseLinks,
     '',
     `## About ${SITE.name}`,
     '',
