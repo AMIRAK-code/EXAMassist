@@ -16,9 +16,11 @@ import { allExamSaleStatuses } from '@/lib/billing/availability';
 import { loadEntitlements } from '@/lib/billing/entitlements';
 import {
   DISPLAYED_PLANS,
-  PRICES,
   featureMatrix,
   formatPrice,
+  pricesForRegion,
+  regionForCountry,
+  regionFromHeaders,
   type DisplayedPlan,
 } from '@/lib/billing/plans';
 import { Alert, Badge, Breadcrumbs, ButtonLink, Card, Container, PageHeader, buttonClass, cx, fieldClass } from '@/components/ui';
@@ -29,12 +31,14 @@ type Params = Promise<{ locale: string }>;
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale } = await params;
+  const region = regionFromHeaders(await headers());
+  const book = pricesForRegion(region);
   const t = await getTranslations({ locale, namespace: 'billing.pricing.meta' });
   const title = t('title');
   const description = t('description', {
-    passPrice: formatPrice(PRICES.exam_pass.amount, locale),
-    plusMonthly: formatPrice(PRICES.plus_month.amount, locale),
-    plusYearly: formatPrice(PRICES.plus_year.amount, locale),
+    passPrice: formatPrice(book.exam_pass.amount, locale, book.exam_pass.currency),
+    plusMonthly: formatPrice(book.plus_month.amount, locale, book.plus_month.currency),
+    plusYearly: formatPrice(book.plus_year.amount, locale, book.plus_year.currency),
   });
   const alternates = (await pageAlternates(params, '/pricing'));
   return {
@@ -60,13 +64,18 @@ export default async function PricingPage({
   searchParams,
 }: {
   params: Params;
-  searchParams: Promise<{ exam?: string; reason?: string }>;
+  searchParams: Promise<{ exam?: string; reason?: string; country?: string }>;
 }) {
   const { locale } = await params;
   const query = await searchParams;
   const t = await getTranslations({ locale, namespace: 'billing' });
   const format = await getFormatter({ locale });
-  const price = (cents: number) => formatPrice(cents, locale);
+  const reqHeaders = await headers();
+  const devCountry = process.env.NODE_ENV === 'development' && typeof query.country === 'string' ? query.country : null;
+  const region = devCountry ? regionForCountry(devCountry) : regionFromHeaders(reqHeaders);
+  const book = pricesForRegion(region);
+  const currencyCode = book.exam_pass.currency.toUpperCase();
+  const price = (cents: number) => formatPrice(cents, locale, book.exam_pass.currency);
   const db = getDb();
   const settings = billingSettings();
   const user = await getCurrentUser();
@@ -74,7 +83,7 @@ export default async function PricingPage({
   // What the learner holds, whether or not the paywall is on yet.
   const owned = user && settings.configured ? await loadEntitlements(db, user.id, { settings: { ...settings, enforced: true } }) : null;
   const exam = typeof query.exam === 'string' ? getExamConfig(query.exam) : undefined;
-  await countPageView(db, 'pricing_view', subjectFor(exam?.examKey), await headers());
+  await countPageView(db, 'pricing_view', subjectFor(exam?.examKey), reqHeaders);
 
   // What can be delivered today: a pass is sold only for an exam with an open practice format.
   const sale = new Map((await allExamSaleStatuses(db)).map((status) => [status.examKey, status]));
@@ -160,7 +169,7 @@ export default async function PricingPage({
           <p className="mt-1 text-sm text-ink-muted">{t('plans.free.tagline')}</p>
           <p className="mt-4">
             <span className="font-heading text-4xl font-semibold tracking-tight">
-              {format.number(0, { style: 'currency', currency: 'EUR', minimumFractionDigits: 0, maximumFractionDigits: 0 })}
+              {format.number(0, { style: 'currency', currency: currencyCode, minimumFractionDigits: 0, maximumFractionDigits: 0 })}
             </span>
           </p>
           <FeatureList included={matrix.filter((row) => row.free).map((row) => row.label)} labels={markLabels} />
@@ -175,7 +184,7 @@ export default async function PricingPage({
           <h2 className="font-heading text-xl font-semibold">{t('plans.exam_pass.name')}</h2>
           <p className="mt-1 text-sm text-ink-muted">{t('plans.exam_pass.tagline')}</p>
           <p className="mt-4">
-            <span className="font-heading text-4xl font-semibold tracking-tight">{price(PRICES.exam_pass.amount)}</span>
+            <span className="font-heading text-4xl font-semibold tracking-tight">{price(book.exam_pass.amount)}</span>
             <span className="text-ink-muted"> {t('pricing.pass.once')}</span>
           </p>
           <p className="mt-2 text-sm font-semibold text-accent-ink">{t('experience.passLabel')}</p>
@@ -225,7 +234,7 @@ export default async function PricingPage({
             <Badge tone="accent">{t('pricing.plus.badge')}</Badge>
           </div>
           <p className="mt-1 text-sm text-ink-muted">{t('plans.plus.tagline')}</p>
-          <PlusOffer canBuy={canBuy && openExams > 0} owned={hasAll} source={source}>
+          <PlusOffer canBuy={canBuy && openExams > 0} owned={hasAll} source={source} region={region}>
           <FeatureList included={matrix.filter((row) => !row.free && row.plans.plus).map((row) => row.label)} labels={markLabels} />
           <p className="mt-3 text-sm text-ink-muted">
             {t('pricing.plus.coverage', { open: openExams, total: EXAM_CONFIGS.length })}
@@ -243,8 +252,8 @@ export default async function PricingPage({
           <p className="mt-1 text-sm text-ink-muted">{t('plans.premium.tagline')}</p>
           <p className="mt-4 text-sm">
             {t('pricing.premium.planned', {
-              monthly: price(PRICES.premium_month.amount),
-              yearly: price(PRICES.premium_year.amount),
+              monthly: price(book.premium_month.amount),
+              yearly: price(book.premium_year.amount),
             })}
           </p>
           <FeatureList included={matrix.filter((row) => !row.free && row.plans.premium).map((row) => row.label)} labels={markLabels} />

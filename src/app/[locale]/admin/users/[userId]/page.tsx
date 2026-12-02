@@ -149,7 +149,7 @@ export default async function UserPage({ params }: { params: Promise<{ userId: s
                     {planName(pass.plan)}: {examName(pass.exam_key)}
                   </th>
                   <td className="py-2 pe-3">{pass.status}</td>
-                  <td className="py-2 pe-3 tabular-nums">{pass.amount !== null ? formatPrice(pass.amount, 'en') : '—'}</td>
+                  <td className="py-2 pe-3 tabular-nums">{pass.amount !== null ? formatPrice(pass.amount, 'en', pass.currency) : '—'}</td>
                   <td className="py-2 tabular-nums">{day(pass.access_ends_at)}</td>
                 </tr>
               ))}

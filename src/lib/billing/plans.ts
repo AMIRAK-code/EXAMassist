@@ -1,3 +1,27 @@
+import {
+  DEFAULT_REGION,
+  PRICING_REGIONS,
+  REGION_CURRENCIES,
+  type PricingRegion,
+  type SupportedCurrency,
+} from './regions';
+
+export {
+  DEFAULT_REGION,
+  PRICING_REGIONS,
+  REGION_CURRENCIES,
+  SUPPORTED_CURRENCIES,
+  detectCountryFromHeaders,
+  isLowerPricedRegion,
+  isPricingRegion,
+  isSupportedCurrency,
+  normalizeCountryCode,
+  regionForCountry,
+  regionFromHeaders,
+  type PricingRegion,
+  type SupportedCurrency,
+} from './regions';
+
 /**
  * Plans, prices and the free/paid feature matrix: the ONE place to change them.
  *
@@ -8,43 +32,15 @@
  * products and prices in Stripe. docs/BILLING.md explains how to change a
  * price safely (in short: a new price needs a new lookup key).
  *
- * Amounts are in cents and INCLUDE VAT: the price on the page is the price
- * charged. Stripe prices are created with tax_behavior 'inclusive'.
+ * Amounts are in minor currency units (cents / paise / kuruş / centavos) and
+ * INCLUDE VAT / applicable taxes: the price on the page is the price charged.
+ * Stripe prices are created with tax_behavior 'inclusive'.
  *
- * What is sold (decided by the owner on 2026-10-29):
- *
- *   Free              guides, sample questions, the free diagnostic, official
- *                     practice-score tracking
- *   Single Exam Pass  €23.99 once: one exam for six calendar months from the
- *                     confirmed payment; never renews; no AI tutor
- *   Plus              €7.99 a month or €59.99 a year (charged upfront), renews
- *                     until cancelled: every exam; no AI tutor
- *   Premium           coming soon (planned €14.99 a month or €119 a year):
- *                     Plus and the AI tutor. Not for sale; the server refuses it.
- *
- * Plans sold before keep exactly what they were sold with until they end
- * (`status: 'legacy'`): nobody is moved to a new plan or price silently.
+ * Regional pricing follows Steam's native regional model (src/lib/billing/regions.ts):
+ * each region has its own native price schedule with no crossed-out "discount"
+ * badges, while EU/EEA countries share one uniform EUR schedule.
  */
 
-/**
- * What can be free or paid. `guides` (which includes the study courses,
- * src/lib/courses), `samples` and `official_scores` are never gated in code; they are listed so the matrix on the pricing page is
- * complete.
- *
- * - `diagnostic`: the exam's free diagnostic. It is the fixed "free test"
- *   (src/lib/attempts/service.ts, chooseFreeTest): the same questions for
- *   everyone, one per exam per account. A diagnostic with freshly drawn
- *   questions counts as `practice`, so the free diagnostic cannot be used to
- *   work through the paid question bank.
- * - `official_scores`: recording results from official practice tests by
- *   hand (src/lib/learning/official-scores.ts).
- * - `practice`: untimed topic practice with worked explanations, fresh
- *   diagnostics and retries of missed questions.
- * - `timed_section`: timed sections at the published pace.
- * - `simulation`: full-length simulations.
- * - `study_plan`: the study plan and its readiness/progress view.
- * - `ai_tutor`: AI hints, deeper explanations and after-test guides.
- */
 export type Feature =
   | 'guides'
   | 'samples'
@@ -56,11 +52,6 @@ export type Feature =
   | 'study_plan'
   | 'ai_tutor';
 
-/**
- * Every kind of paid access the site knows about. `exam_pass` and `plus` are
- * on sale, `premium` is announced but not sold, and `all_access` and
- * `single_exam` are earlier plans kept for the people who hold them.
- */
 export type PlanKey = 'exam_pass' | 'plus' | 'premium' | 'all_access' | 'single_exam';
 
 /** 'on-sale' can be bought; 'coming-soon' is shown but refused at checkout; 'legacy' is honoured but no longer sold. */
@@ -147,63 +138,183 @@ export type PriceKey =
   | 'all_access_month'
   | 'single_exam_month';
 
+/** Active & planned keys that have regional equivalents. */
+export type RegionalPriceKey = 'exam_pass' | 'plus_month' | 'plus_year' | 'premium_month' | 'premium_year';
+
 export interface PriceDefinition {
   key: PriceKey;
   plan: PlanKey;
-  /** Charged once or each period, in cents, VAT included. */
+  /** Charged once or each period, in minor units (cents/paise/kuruş/centavos), taxes included. */
   amount: number;
+  /** ISO 4217 lowercase currency code for Stripe ('eur', 'usd', 'gbp', 'inr', 'try', 'brl'). */
+  currency: SupportedCurrency;
   /** 'once' for a one-time payment; otherwise how often it renews. */
   interval: 'once' | 'month' | 'year';
   /**
    * The Stripe price is found by this lookup key. Prices in Stripe cannot be
    * edited, so changing `amount` means bumping the suffix (…_v2) and running
-   * scripts/stripe-setup.ts. Existing subscribers stay on the old price until
-   * they are moved in Stripe (with notice); keep the old key resolvable.
+   * scripts/stripe-setup.ts.
    */
   lookupKey: string;
+  /** Pricing region this definition belongs to ('eur' for the base/legacy EUR catalogue). */
+  region: PricingRegion;
 }
 
+/** Base EUR price catalogue (also holds the legacy EUR subscriptions). */
 export const PRICES: Record<PriceKey, PriceDefinition> = {
-  exam_pass: { key: 'exam_pass', plan: 'exam_pass', amount: 2399, interval: 'once', lookupKey: 'examer_pass_exam_v1' },
-  plus_month: { key: 'plus_month', plan: 'plus', amount: 799, interval: 'month', lookupKey: 'examer_plus_month_v1' },
-  plus_year: { key: 'plus_year', plan: 'plus', amount: 5999, interval: 'year', lookupKey: 'examer_plus_year_v1' },
+  exam_pass: { key: 'exam_pass', plan: 'exam_pass', amount: 2399, currency: 'eur', interval: 'once', lookupKey: 'examer_pass_exam_v1', region: 'eur' },
+  plus_month: { key: 'plus_month', plan: 'plus', amount: 799, currency: 'eur', interval: 'month', lookupKey: 'examer_plus_month_v1', region: 'eur' },
+  plus_year: { key: 'plus_year', plan: 'plus', amount: 5999, currency: 'eur', interval: 'year', lookupKey: 'examer_plus_year_v1', region: 'eur' },
   // Planned, not on sale: never created in Stripe by stripe-setup, refused by the checkout.
-  premium_month: { key: 'premium_month', plan: 'premium', amount: 1499, interval: 'month', lookupKey: 'examer_premium_month_v2' },
-  premium_year: { key: 'premium_year', plan: 'premium', amount: 11900, interval: 'year', lookupKey: 'examer_premium_year_v2' },
+  premium_month: { key: 'premium_month', plan: 'premium', amount: 1499, currency: 'eur', interval: 'month', lookupKey: 'examer_premium_month_v2', region: 'eur' },
+  premium_year: { key: 'premium_year', plan: 'premium', amount: 11900, currency: 'eur', interval: 'year', lookupKey: 'examer_premium_year_v2', region: 'eur' },
   // Sold before 2026-10-29; their subscribers keep them until they end.
   all_access_month: {
     key: 'all_access_month',
     plan: 'all_access',
     amount: 3900,
+    currency: 'eur',
     interval: 'month',
     lookupKey: 'examer_all_access_monthly_eur_v1',
+    region: 'eur',
   },
   single_exam_month: {
     key: 'single_exam_month',
     plan: 'single_exam',
     amount: 1999,
+    currency: 'eur',
     interval: 'month',
     lookupKey: 'examer_single_exam_monthly_eur_v1',
+    region: 'eur',
   },
+};
+
+function makeRegionalBook(
+  region: PricingRegion,
+  amounts: { exam_pass: number; plus_month: number; plus_year: number; premium_month: number; premium_year: number },
+): Record<RegionalPriceKey, PriceDefinition> {
+  if (region === 'eur') {
+    return {
+      exam_pass: PRICES.exam_pass,
+      plus_month: PRICES.plus_month,
+      plus_year: PRICES.plus_year,
+      premium_month: PRICES.premium_month,
+      premium_year: PRICES.premium_year,
+    };
+  }
+  const currency = REGION_CURRENCIES[region];
+  return {
+    exam_pass: {
+      key: 'exam_pass',
+      plan: 'exam_pass',
+      amount: amounts.exam_pass,
+      currency,
+      interval: 'once',
+      lookupKey: `examer_pass_exam_${region}_v1`,
+      region,
+    },
+    plus_month: {
+      key: 'plus_month',
+      plan: 'plus',
+      amount: amounts.plus_month,
+      currency,
+      interval: 'month',
+      lookupKey: `examer_plus_month_${region}_v1`,
+      region,
+    },
+    plus_year: {
+      key: 'plus_year',
+      plan: 'plus',
+      amount: amounts.plus_year,
+      currency,
+      interval: 'year',
+      lookupKey: `examer_plus_year_${region}_v1`,
+      region,
+    },
+    premium_month: {
+      key: 'premium_month',
+      plan: 'premium',
+      amount: amounts.premium_month,
+      currency,
+      interval: 'month',
+      lookupKey: `examer_premium_month_${region}_v1`,
+      region,
+    },
+    premium_year: {
+      key: 'premium_year',
+      plan: 'premium',
+      amount: amounts.premium_year,
+      currency,
+      interval: 'year',
+      lookupKey: `examer_premium_year_${region}_v1`,
+      region,
+    },
+  };
+}
+
+/**
+ * Native Steam-style price schedules for every pricing region.
+ * All amounts are in 2-decimal minor units (cents, pence, paise, kuruş, centavos).
+ */
+export const REGIONAL_PRICES: Readonly<Record<PricingRegion, Readonly<Record<RegionalPriceKey, PriceDefinition>>>> = {
+  eur: makeRegionalBook('eur', { exam_pass: 2399, plus_month: 799, plus_year: 5999, premium_month: 1499, premium_year: 11900 }),
+  gbp: makeRegionalBook('gbp', { exam_pass: 1999, plus_month: 699, plus_year: 4999, premium_month: 1299, premium_year: 9900 }),
+  usd: makeRegionalBook('usd', { exam_pass: 2499, plus_month: 799, plus_year: 5999, premium_month: 1499, premium_year: 11900 }),
+  inr: makeRegionalBook('inr', { exam_pass: 89900, plus_month: 29900, plus_year: 219900, premium_month: 59900, premium_year: 449900 }),
+  try: makeRegionalBook('try', { exam_pass: 39900, plus_month: 13900, plus_year: 99900, premium_month: 26900, premium_year: 199900 }),
+  brl: makeRegionalBook('brl', { exam_pass: 6990, plus_month: 2490, plus_year: 17990, premium_month: 4490, premium_year: 34900 }),
+  usd_mid: makeRegionalBook('usd_mid', { exam_pass: 1399, plus_month: 449, plus_year: 3299, premium_month: 899, premium_year: 6900 }),
+  usd_low: makeRegionalBook('usd_low', { exam_pass: 999, plus_month: 349, plus_year: 2499, premium_month: 649, premium_year: 4900 }),
 };
 
 export const PRICE_KEYS = Object.keys(PRICES) as PriceKey[];
 
 /** What the checkout can sell today, in the order it offers them. */
-export const OFFERS = PRICE_KEYS.filter((key) => PLANS[PRICES[key].plan].status === 'on-sale');
+export const OFFERS = PRICE_KEYS.filter((key) => PLANS[PRICES[key].plan].status === 'on-sale') as Array<'exam_pass' | 'plus_month' | 'plus_year'>;
 
-/** The prices of a plan, in PRICE_KEYS order. */
-export function pricesOf(plan: PlanKey): PriceDefinition[] {
-  return PRICE_KEYS.filter((key) => PRICES[key].plan === plan).map((key) => PRICES[key]);
+/** Returns the regional price book for `region` (defaults to `eur`). */
+export function pricesForRegion(region: PricingRegion = DEFAULT_REGION): Readonly<Record<RegionalPriceKey, PriceDefinition>> {
+  return REGIONAL_PRICES[region] ?? REGIONAL_PRICES.eur;
 }
 
-/**
- * User-facing words for plans and features, in English. The site renders the
- * same words from the `billing` message catalogue (messages/<locale>/billing.json:
- * `plans.<key>.*`, `features.<feature>`), so a change here must be made there
- * too. This copy stays for the Stripe product names (scripts/stripe-setup.ts)
- * and for code without a translator.
- */
+/** Resolves a specific price key for a pricing region (legacy keys always stay on EUR). */
+export function resolvePrice(key: PriceKey, region: PricingRegion = DEFAULT_REGION): PriceDefinition {
+  const book = pricesForRegion(region);
+  if (Object.prototype.hasOwnProperty.call(book, key)) {
+    return book[key as RegionalPriceKey];
+  }
+  return PRICES[key];
+}
+
+/** Every regional PriceDefinition across all regions (including planned & legacy EUR), indexed by lookupKey. */
+const ALL_KNOWN_PRICES: ReadonlyMap<string, PriceDefinition> = (() => {
+  const map = new Map<string, PriceDefinition>();
+  for (const def of Object.values(PRICES)) map.set(def.lookupKey, def);
+  for (const region of PRICING_REGIONS) {
+    for (const def of Object.values(REGIONAL_PRICES[region])) {
+      map.set(def.lookupKey, def);
+    }
+  }
+  return map;
+})();
+
+/** Every PriceDefinition for plans currently on sale across all regions (created/verified by scripts/stripe-setup.ts). */
+export function allRegionalSalePrices(): PriceDefinition[] {
+  const list: PriceDefinition[] = [];
+  for (const region of PRICING_REGIONS) {
+    const book = REGIONAL_PRICES[region];
+    for (const offer of OFFERS) {
+      list.push(book[offer]);
+    }
+  }
+  return list;
+}
+
+/** The prices of a plan, in PRICE_KEYS order (for a given region). */
+export function pricesOf(plan: PlanKey, region: PricingRegion = DEFAULT_REGION): PriceDefinition[] {
+  return PRICE_KEYS.filter((key) => PRICES[key].plan === plan).map((key) => resolvePrice(key, region));
+}
+
 export const PLAN_COPY = {
   plans: {
     exam_pass: { name: 'Single Exam Pass', tagline: 'One exam of your choice for six months. Paid once; it does not renew.' },
@@ -212,7 +323,6 @@ export const PLAN_COPY = {
     all_access: { name: 'All access', tagline: 'Every exam on the site, plus the AI tutor. No longer sold.' },
     single_exam: { name: 'Single exam', tagline: 'One exam of your choice, billed monthly. No longer sold.' },
   } satisfies Record<PlanKey, { name: string; tagline: string }>,
-  /** Earlier Premium subscriptions (LEGACY_LOOKUP_KEYS) are named as they were sold. */
   legacyPremium: { name: 'Premium (earlier plan)' },
   free: {
     name: 'Free',
@@ -229,46 +339,20 @@ export const PLAN_COPY = {
     study_plan: 'Study plan and progress tracking',
     ai_tutor: 'AI tutor: hints, deeper explanations, after-test guides',
   } satisfies Record<Feature, string>,
-  vatNote: 'Prices in euros, VAT included.',
+  vatNote: 'VAT included where applicable.',
 } as const;
 
 /** Free without any plan. */
 export const FREE_FEATURES: readonly Feature[] = ['guides', 'samples', 'diagnostic', 'official_scores'];
 
-/**
- * Whether the free diagnostic needs a registered account. True keeps the
- * existing rule that guests try the sample questions and are asked to sign up
- * (keeping their guest history) before their first session.
- */
 export const DIAGNOSTIC_NEEDS_ACCOUNT = true;
 
-/**
- * Lookup keys of prices this site sold before PRICES existed, and the plan
- * they grant. The first "Premium" plans (monthly, 3-month, yearly) opened
- * everything including the AI tutor, so their subscribers keep exactly that
- * (the `all_access` benefits) until their subscription ends.
- */
 export const LEGACY_LOOKUP_KEYS: Readonly<Record<string, PlanKey>> = {
   examer_premium_monthly_v1: 'all_access',
   examer_premium_quarterly_v1: 'all_access',
   examer_premium_yearly_v1: 'all_access',
 };
 
-/**
- * Which subscription statuses give access, and for how long. (A Single Exam
- * Pass is not a subscription: it gives access from its confirmed payment to
- * the end of its term, see entitlements.ts.)
- *
- * - active, trialing: access until the end of the paid period, plus
- *   `renewalGraceHours` so a renewal webhook that arrives late does not lock
- *   a paying learner out for a moment.
- * - past_due (a renewal payment failed and Stripe is retrying): access
- *   continues until the current period end Stripe reports. Stripe's retry
- *   settings decide when it gives up and moves the subscription to canceled
- *   or unpaid, which ends access at once (docs/BILLING.md).
- * - everything else (incomplete, incomplete_expired, unpaid, canceled,
- *   paused): no access.
- */
 export const ACCESS_POLICY = {
   grantingStatuses: ['active', 'trialing'] as readonly string[],
   pastDueKeepsAccessUntilPeriodEnd: true,
@@ -308,10 +392,10 @@ export function planIncludes(plan: PlanKey, feature: Feature): boolean {
   return isFreeFeature(feature) || PLANS[plan].features.includes(feature);
 }
 
-/** The price behind a Stripe lookup key, when it is one of PRICES. */
+/** The price behind a Stripe lookup key, across all regional and base price books. */
 export function priceForLookupKey(lookupKey: string | null | undefined): PriceDefinition | null {
   if (!lookupKey) return null;
-  return Object.values(PRICES).find((price) => price.lookupKey === lookupKey) ?? null;
+  return ALL_KNOWN_PRICES.get(lookupKey) ?? null;
 }
 
 /** The plan a Stripe price grants, from its lookup key; null for a price that is not ours. */
@@ -325,11 +409,6 @@ export function isLegacyPremium(lookupKey: string | null | undefined): boolean {
   return Boolean(lookupKey && Object.prototype.hasOwnProperty.call(LEGACY_LOOKUP_KEYS, lookupKey));
 }
 
-/**
- * The plan to point a refused learner at: the pass for one exam, Plus without
- * an exam, nothing for a free feature or one no plan on sale includes (the AI
- * tutor, until Premium is sold).
- */
 export function suggestedPlanFor(feature: Feature, examKey: string | null = null): PlanKey | null {
   if (isFreeFeature(feature)) return null;
   const onSale = PLAN_KEYS.filter((key) => PLANS[key].status === 'on-sale' && PLANS[key].features.includes(feature));
@@ -379,6 +458,11 @@ export function annualSaving(monthly: PriceDefinition = PRICES.plus_month, yearl
   };
 }
 
+export function annualSavingForRegion(region: PricingRegion = DEFAULT_REGION) {
+  const book = pricesForRegion(region);
+  return annualSaving(book.plus_month, book.plus_year);
+}
+
 /**
  * The end of a fixed access term: `months` calendar months after `start`, at
  * the same time of day, in UTC. A day the target month lacks becomes its last
@@ -401,14 +485,23 @@ export function addCalendarMonths(start: Date, months: number): Date {
   );
 }
 
-/** A price in euros from cents, written the way the given language writes money: "€39.00" (en), "39,00 €" (it). */
-export function formatPrice(cents: number, locale = 'en'): string {
-  return new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR' }).format(cents / 100);
+/**
+ * Formats an amount in minor units (cents / paise / kuruş / centavos) in the
+ * given currency and language: "€23.99" (en, eur), "₹899.00" (en, inr),
+ * "$9.99" (en, usd), "R$ 69,90" (pt/es/it, brl).
+ */
+export function formatPrice(cents: number, locale = 'en', currency: SupportedCurrency | string = CURRENCY): string {
+  const code = (currency || CURRENCY).toUpperCase();
+  return new Intl.NumberFormat(locale, { style: 'currency', currency: code }).format(cents / 100);
 }
 
-/** A price rounded to whole euros, for "approximately €5 a month". */
-export function formatWholePrice(cents: number, locale = 'en'): string {
-  return new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, minimumFractionDigits: 0 }).format(
-    cents / 100,
-  );
+/** Formats a price rounded to whole currency units, for "approximately €5 a month". */
+export function formatWholePrice(cents: number, locale = 'en', currency: SupportedCurrency | string = CURRENCY): string {
+  const code = (currency || CURRENCY).toUpperCase();
+  return new Intl.NumberFormat(locale, {
+    style: 'currency',
+    currency: code,
+    maximumFractionDigits: 0,
+    minimumFractionDigits: 0,
+  }).format(cents / 100);
 }

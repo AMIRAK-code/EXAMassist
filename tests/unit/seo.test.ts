@@ -191,10 +191,32 @@ describe('the sitemap in production', () => {
   it('has reciprocal hreflang: every alternate is itself listed, naming the same set', () => {
     production();
     const entries = new Map(sitemap().map((entry) => [entry.url, entry.alternates?.languages as Record<string, string>]));
-    for (const [url, languages] of entries) {
+    for (const [ url, languages ] of entries) {
       for (const [code, href] of Object.entries(languages)) {
         expect(entries.has(href), `${url} -> ${code} ${href}`).toBe(true);
         expect(entries.get(href), `${url} -> ${code}`).toEqual(languages);
+      }
+    }
+  });
+
+  it('attaches real public image URLs to exam hubs, guides, courses and directory pages', () => {
+    production();
+    const byUrl = new Map(sitemap().map((entry) => [entry.url, entry.images ?? []]));
+    expect(byUrl.get(`${SITE}/exams/bocconi-online-test`)).toEqual([
+      `${SITE}/seo/exam-bocconi-online-test.png`,
+      `${SITE}/og/exam-bocconi-online-test.png`,
+    ]);
+    expect(byUrl.get(`${SITE}/guides/bocconi-test-negative-marking-when-to-guess`)).toEqual([
+      `${SITE}/seo/guide-bocconi-test-negative-marking-when-to-guess.png`,
+      `${SITE}/og/guide-bocconi-test-negative-marking-when-to-guess.png`,
+    ]);
+    expect(byUrl.get(`${SITE}/courses/bocconi`)).toEqual([`${SITE}/og/course-bocconi.png`]);
+
+    for (const [url, images] of byUrl) {
+      for (const img of images) {
+        expect(img.startsWith(`${SITE}/`), `${url}: ${img}`).toBe(true);
+        const rel = img.slice(`${SITE}/`.length);
+        expect(fs.existsSync(path.join('public', rel)), `missing file for ${img}`).toBe(true);
       }
     }
   });

@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: alternates.canonical,
       title: `${summary.metaTitle} | ${SITE.shortName}`,
       description: summary.description,
-      images: shareImages(course.hubSlug ? `exam-${course.hubSlug}` : 'site', summary.title),
+      images: shareImages(`course-${course.slug}`, summary.title),
     },
   };
 }

@@ -91,6 +91,15 @@ export function courseListSchema(urls: readonly string[]) {
  * product listing. It earns no rich result; it states what the page is about
  * and who publishes it, matching what the page says in its own text.
  */
+function normalizeSchemaImages(siteUrl: string, image?: string | readonly string[]): string[] | undefined {
+  if (!image) return undefined;
+  const list = typeof image === 'string' ? [image] : [...image];
+  const urls = list
+    .filter(Boolean)
+    .map((entry) => (entry.startsWith('/') ? `${siteUrl}${entry}` : entry));
+  return urls.length > 0 ? urls : undefined;
+}
+
 export function webPageSchema(options: {
   siteUrl: string;
   url: string;
@@ -98,9 +107,12 @@ export function webPageSchema(options: {
   description: string;
   dateModified: string;
   about: string;
+  /** Primary/share image path(s) or URL(s) for rich previews. */
+  image?: string | readonly string[];
   /** The page's language, as a BCP 47 tag. */
   inLanguage?: string;
 }) {
+  const images = normalizeSchemaImages(options.siteUrl, options.image);
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -110,6 +122,7 @@ export function webPageSchema(options: {
     description: options.description,
     inLanguage: options.inLanguage ?? 'en',
     dateModified: options.dateModified,
+    ...(images ? { image: images, primaryImageOfPage: { '@type': 'ImageObject', url: images[0] } } : {}),
     about: { '@type': 'Thing', name: options.about },
     isPartOf: { '@id': `${options.siteUrl}#website` },
     publisher: { '@id': `${options.siteUrl}#organization` },
@@ -142,19 +155,19 @@ export function articleSchema(options: {
   dateModified: string;
   publisherName: string;
   authorName: string;
-  /** The share image's path or URL (src/lib/site.ts shareImages). */
-  image?: string;
+  /** The share or infographic image path(s) or URL(s). */
+  image?: string | readonly string[];
   /** The article's language, as a BCP 47 tag; guides and exam details are English. */
   inLanguage?: string;
 }) {
-  const image = options.image ? (options.image.startsWith('/') ? `${options.siteUrl}${options.image}` : options.image) : undefined;
+  const images = normalizeSchemaImages(options.siteUrl, options.image);
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: options.headline,
     description: options.description,
     url: options.url,
-    ...(image ? { image: [image] } : {}),
+    ...(images ? { image: images } : {}),
     datePublished: options.datePublished,
     dateModified: options.dateModified,
     inLanguage: options.inLanguage ?? 'en',
@@ -184,7 +197,9 @@ export function courseSchema(options: {
   minutes: number;
   syllabus: Array<{ name: string; description: string }>;
   lessons: Array<{ name: string; url: string }>;
+  image?: string | readonly string[];
 }) {
+  const images = normalizeSchemaImages(options.siteUrl, options.image);
   return {
     '@context': 'https://schema.org',
     '@type': 'Course',
@@ -192,6 +207,7 @@ export function courseSchema(options: {
     name: options.name,
     description: options.description,
     url: options.url,
+    ...(images ? { image: images } : {}),
     inLanguage: 'en',
     dateModified: options.dateModified,
     about: { '@type': 'Thing', name: options.about },
@@ -218,7 +234,9 @@ export function lessonSchema(options: {
   minutes: number;
   datePublished: string;
   dateModified: string;
+  image?: string | readonly string[];
 }) {
+  const images = normalizeSchemaImages(options.siteUrl, options.image);
   return {
     '@context': 'https://schema.org',
     '@type': 'LearningResource',
@@ -226,6 +244,7 @@ export function lessonSchema(options: {
     name: options.name,
     description: options.description,
     url: options.url,
+    ...(images ? { image: images } : {}),
     inLanguage: 'en',
     learningResourceType: 'Lesson',
     educationalUse: 'Self-study',

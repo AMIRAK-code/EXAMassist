@@ -62,7 +62,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: alternates.canonical,
       title: `${title} | ${SITE.shortName}`,
       description: lesson.summary,
-      images: shareImages('site', lesson.title),
+      images: shareImages(`course-${course.slug}`, lesson.title),
     },
   };
 }
@@ -116,6 +116,7 @@ export default async function LessonPage({ params }: Props) {
             minutes: lesson.minutes,
             datePublished: course.publishedOn,
             dateModified: checkedOn > course.updatedOn ? checkedOn : course.updatedOn,
+            image: `/og/course-${course.slug}.png`,
           }),
         ]}
       />

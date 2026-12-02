@@ -4,14 +4,13 @@ import { useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'rea
 
 import { useLocale, useTranslations } from 'next-intl';
 import { Link, getPathname } from '@/i18n/navigation';
-import { PASS_ACCESS_MONTHS, addCalendarMonths, annualSaving, formatPrice } from '@/lib/billing/plans';
+import { CURRENCY, PASS_ACCESS_MONTHS, addCalendarMonths, annualSaving, formatPrice, type PriceKey, type SupportedCurrency } from '@/lib/billing/plans';
 import { Alert, Badge, Button, Card, cx, fieldClass } from '@/components/ui';
 
 
 import { COUNTRY_CODES } from './countries';
 import { billingErrorMessage, countryOptions } from './locale';
 import { checkoutPath } from '@/lib/billing/config';
-import type { PriceKey } from '@/lib/billing/plans';
 
 /** Branded order review; payment details are collected by Stripe Checkout. */
 
@@ -21,6 +20,7 @@ export interface CheckoutOffer {
   name: string;
   tagline: string;
   amount: number;
+  currency?: SupportedCurrency;
   interval: 'once' | 'month' | 'year';
   needsExam: boolean;
 }
@@ -36,6 +36,8 @@ export interface CheckoutFormProps {
   exams: Array<{ key: string; name: string; available: boolean }>;
   ownedExamKeys: string[];
   collectCountry: boolean;
+  defaultCountry?: string;
+  savingPercent?: number;
 }
 
 function newRequestId(): string {
@@ -60,6 +62,8 @@ function CheckoutBody({
   exams,
   ownedExamKeys,
   collectCountry,
+  defaultCountry = '',
+  savingPercent,
   testMode,
 }: CheckoutFormProps & {
   offer: string;
@@ -69,17 +73,18 @@ function CheckoutBody({
   const t = useTranslations('billing');
   const locale = useLocale();
   const id = useId();
-  const euros = (cents: number) => formatPrice(cents, locale);
+  const money = (cents: number, currency: SupportedCurrency = selected.currency ?? CURRENCY) =>
+    formatPrice(cents, locale, currency);
   const buyable = (key: string) => exams.some((e) => e.key === key && e.available) && !ownedExamKeys.includes(key);
   const [exam, setExam] = useState(initialExam && buyable(initialExam) ? initialExam : '');
-  const [country, setCountry] = useState('');
+  const [country, setCountry] = useState(defaultCountry);
   const [consent, setConsent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<{ message: string; manage?: boolean } | null>(null);
   const [touched, setTouched] = useState(false);
   const [requestId] = useState(newRequestId);
   const errorRef = useRef<HTMLDivElement>(null);
-  const saving = annualSaving();
+  const saving = { percent: savingPercent ?? annualSaving().percent };
 
   const examMissing = selected.needsExam && !exam;
   const countryMissing = collectCountry && !country;
@@ -208,7 +213,7 @@ function CheckoutBody({
                       {checked ? <span className="size-2 rounded-full bg-accent-contrast" /> : null}
                     </span>
                   </span>
-                  <span className="mt-1 text-sm font-semibold">{t(`prices.${option.key}`, { price: euros(option.amount) })}</span>
+                  <span className="mt-1 text-sm font-semibold">{t(`prices.${option.key}`, { price: money(option.amount, option.currency) })}</span>
                   {option.interval === 'year' ? (
                     <span className="mt-1 text-sm text-positive">{t('pricing.plus.yearlySaving', { percent: saving.percent })}</span>
                   ) : null}
@@ -331,7 +336,7 @@ function CheckoutBody({
         </div>
 
         <Button type="submit" size="lg" full loading={busy} disabled={busy}>
-          {busy ? t('form.paying') : t('experience.continue', { price: euros(selected.amount) })}
+          {busy ? t('form.paying') : t('experience.continue', { price: money(selected.amount) })}
         </Button>
       </form>
 
@@ -348,7 +353,7 @@ function CheckoutBody({
                 value={examName ?? <span className="text-ink-muted">{t('form.summary.examNone')}</span>}
               />
             ) : null}
-            <SummaryRow term={periodRow} value={euros(selected.amount)} />
+            <SummaryRow term={periodRow} value={money(selected.amount)} />
             <SummaryRow
               term={t('form.summary.vat')}
               value={collectCountry ? t('form.summary.vatByCountry') : t('form.summary.vatIncluded')}
@@ -356,7 +361,7 @@ function CheckoutBody({
           </dl>
           <div className="mt-4 flex items-baseline justify-between gap-3 border-t border-line pt-4">
             <span className="font-semibold">{t('form.summary.dueToday')}</span>
-            <span className="font-heading text-2xl font-semibold tabular-nums">{euros(selected.amount)}</span>
+            <span className="font-heading text-2xl font-semibold tabular-nums">{money(selected.amount)}</span>
           </div>
           {selected.interval === 'once' ? (
             <>
@@ -367,8 +372,8 @@ function CheckoutBody({
             <>
               <p className="mt-3 text-sm text-ink-muted">
                 {selected.interval === 'year'
-                  ? t('form.summary.thenYearly', { price: euros(selected.amount), date: day(dates.nextYear) })
-                  : t('form.summary.thenMonthly', { price: euros(selected.amount), date: day(dates.nextMonth) })}
+                  ? t('form.summary.thenYearly', { price: money(selected.amount), date: day(dates.nextYear) })
+                  : t('form.summary.thenMonthly', { price: money(selected.amount), date: day(dates.nextMonth) })}
               </p>
               <p className="mt-2 text-sm text-ink-muted">{t('form.summary.cancel')}</p>
             </>

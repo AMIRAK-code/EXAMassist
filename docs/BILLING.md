@@ -38,8 +38,14 @@ entitlement checks and `scripts/stripe-setup.ts` all read from it.
 | Study plan and progress tracking (`study_plan`) | – | its exam | every exam | every exam |
 | AI tutor (`ai_tutor`) | – | – | – | every exam |
 
-Lookup keys: `examer_pass_exam_v1` (one-time price), `examer_plus_month_v1`,
-`examer_plus_year_v1`. Premium's planned keys (`examer_premium_month_v2`,
+Lookup keys (EUR base): `examer_pass_exam_v1` (one-time price), `examer_plus_month_v1`,
+`examer_plus_year_v1`. Native Steam-style regional price schedules live in
+`src/lib/billing/regions.ts` and `REGIONAL_PRICES` in `src/lib/billing/plans.ts`
+(`eur`, `gbp`, `usd`, `inr`, `try`, `brl`, `usd_mid`, `usd_low`), resolved from
+Cloudflare `cf-ipcountry` / Vercel `x-vercel-ip-country` headers (with uniform
+EUR across all EU/EEA countries and country-residence + Stripe billing-address
+enforcement on lower-priced regional tiers). `npm run stripe:setup` creates all
+regional prices idempotently (`examer_pass_exam_<region>_v1`, etc.). Premium's planned keys (`examer_premium_month_v2`,
 `examer_premium_year_v2`) are defined but never created by the setup script.
 The annual copy ("Save 37% compared with monthly billing", "Approximately
 €5/month, billed €59.99 annually") is computed from the prices

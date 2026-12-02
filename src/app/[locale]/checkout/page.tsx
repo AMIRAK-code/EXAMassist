@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import { getTranslations } from 'next-intl/server';
 import { Link, redirect } from '@/i18n/navigation';
 import { pageAlternates } from '@/i18n/alternates';
@@ -9,7 +10,19 @@ import { EXAM_CONFIGS, getExamConfig } from '@/lib/exams/registry';
 import { billingSettings, checkoutPath, pricingPath } from '@/lib/billing/config';
 import { allExamSaleStatuses } from '@/lib/billing/availability';
 import { loadEntitlements } from '@/lib/billing/entitlements';
-import { OFFERS, PLANS, PRICES, isOnSale, isPriceKey, type PriceKey } from '@/lib/billing/plans';
+import {
+  OFFERS,
+  PLANS,
+  PRICES,
+  annualSavingForRegion,
+  detectCountryFromHeaders,
+  isLowerPricedRegion,
+  isOnSale,
+  isPriceKey,
+  regionForCountry,
+  resolvePrice,
+  type PriceKey,
+} from '@/lib/billing/plans';
 import { Alert, Breadcrumbs, ButtonLink, Container, PageHeader } from '@/components/ui';
 import { CheckoutForm, type CheckoutOffer } from '@/components/billing/checkout-form';
 
@@ -105,16 +118,24 @@ export default async function CheckoutPage({ params, searchParams }: { params: P
     );
   }
 
+  const geoCountry = detectCountryFromHeaders(await headers());
+  const region = regionForCountry(geoCountry);
+  const saving = annualSavingForRegion(region);
+
   // The same rule the server applies when the pass is bought (startCheckout).
   const sale = new Map((await allExamSaleStatuses(db)).map((status) => [status.examKey, status.sellable]));
-  const offers: CheckoutOffer[] = OFFERS.map((key) => ({
-    key,
-    name: t(`plans.${PRICES[key].plan}.name`),
-    tagline: t(`plans.${PRICES[key].plan}.tagline`),
-    amount: PRICES[key].amount,
-    interval: PRICES[key].interval,
-    needsExam: PLANS[PRICES[key].plan].scope === 'one-exam',
-  }));
+  const offers: CheckoutOffer[] = OFFERS.map((key) => {
+    const resolved = resolvePrice(key, region);
+    return {
+      key,
+      name: t(`plans.${resolved.plan}.name`),
+      tagline: t(`plans.${resolved.plan}.tagline`),
+      amount: resolved.amount,
+      currency: resolved.currency,
+      interval: resolved.interval,
+      needsExam: PLANS[resolved.plan].scope === 'one-exam',
+    };
+  });
 
   return (
     <Container>
@@ -135,7 +156,9 @@ export default async function CheckoutPage({ params, searchParams }: { params: P
         returnTo={returnTo}
         exams={EXAM_CONFIGS.map((config) => ({ key: config.examKey, name: config.name, available: sale.get(config.examKey) ?? false }))}
         ownedExamKeys={owned.singleExamKeys}
-        collectCountry={false}
+        collectCountry={isLowerPricedRegion(region)}
+        defaultCountry={geoCountry ?? ''}
+        savingPercent={saving.percent}
       />
       <p className="mt-4 text-sm text-ink-muted">{t('checkout.promoCode')}</p>
     </Container>
