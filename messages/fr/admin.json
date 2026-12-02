@@ -1,0 +1,193 @@
+{
+  "links": {
+    "batch": "Enregistrer les approbations des examinateurs en bloc (administrateurs)",
+    "batches": "Lots d’approbations enregistrés (administrateurs)"
+  },
+  "batchReview": {
+    "meta": { "title": "Enregistrer les approbations des examinateurs en bloc" },
+    "breadcrumb": "Approbation par lot",
+    "eyebrow": "Interne",
+    "title": "Enregistrer les approbations des examinateurs en bloc",
+    "lead": "Pour les décisions prises par un examinateur hors du site : sur le fichier CSV que nous lui avons transmis, ou sur une liste qu’il a renvoyée. Chaque approbation est enregistrée au nom de l’examinateur, pour la version exacte et le texte qu’il a consultés, avec ce lot, la date de sa décision et votre identifiant comme auteur de la saisie. Rien de ce qu’il n’a pas approuvé n’est validé.",
+    "batchesLink": "Lots enregistrés et exportations",
+    "queueLink": "Retour à la file de révision",
+    "noReviewers": {
+      "title": "Aucun examinateur ne peut encore être sélectionné",
+      "body": "Une approbation doit désigner l’examinateur qui l’a prononcée. Habilitez chaque professeur dans <link>Examinateurs</link> ; ils se connectent ensuite une fois pour confirmer la formulation publique de leurs titres. Seuls les examinateurs confirmés apparaissent ici."
+    },
+    "unconfirmed": "{count, plural, one {# examinateur habilité n’a} other {# examinateurs habilités n’ont}} pas encore confirmé leurs titres et ne peuvent pas être sélectionnés.",
+    "filters": {
+      "heading": "Questions en attente d’évaluation humaine",
+      "exam": "Examen",
+      "allExams": "Tous les examens",
+      "section": "Section",
+      "allSections": "Toutes les sections",
+      "domain": "Domaine",
+      "allDomains": "Tous les domaines",
+      "sent": "Envoyé aux examinateurs",
+      "sentAny": "Envoyé ou non",
+      "sentNever": "Jamais envoyé",
+      "sentIn": "Dans {file} ({count})",
+      "from": "Chargé depuis le",
+      "to": "Chargé jusqu’au",
+      "reset": "Effacer les filtres"
+    },
+    "selection": {
+      "summary": "{selected, plural, =0 {Aucune sélection} one {# question sélectionnée} other {# questions sélectionnées}} · {matching, plural, one {# correspondance} other {# correspondances}} avec les filtres",
+      "selectAll": "Tout sélectionner ({count} correspondantes)",
+      "clear": "Effacer la sélection",
+      "hint": "Maj-clic sur une case pour sélectionner ou désélectionner tout ce qui se trouve entre celle-ci et la dernière case cliquée.",
+      "approve": "Enregistrer les approbations pour {count, plural, one {# question} other {# questions}}",
+      "select": "Sélectionner {id}",
+      "page": "Page {page} sur {pages}",
+      "previous": "Précédent",
+      "next": "Suivant",
+      "empty": "Aucune question en attente de révision ne correspond à ces filtres."
+    },
+    "columns": {
+      "select": "Sélectionner",
+      "question": "Question",
+      "exam": "Examen",
+      "domain": "Domaine",
+      "loaded": "Chargée",
+      "sent": "Envoyée"
+    },
+    "notSent": "non envoyée",
+    "export": {
+      "heading": "Envoyer des questions aux examinateurs",
+      "body": "Téléchargez les questions correspondant aux filtres ci-dessus au format CSV, avec leur texte intégral, leur corrigé et leur explication, ainsi qu’une colonne de décision vide pour l’examinateur : « approved » uniquement lorsqu’il a vérifié la réponse correcte, l’explication, la formulation et la conformité au programme ; « changes » accompagné d’une note dans le cas contraire ; vide si non évaluée. Chaque fichier contient au maximum {max} questions et est enregistré afin que le fichier retourné puisse être vérifié par rapport à l’envoi exact.",
+      "button": "Télécharger le CSV de {count, plural, one {# question} other {# questions}}",
+      "done": "Téléchargé {file} : {count, plural, one {# question} other {# questions}}.",
+      "truncated": "Seules les {max} premières ont été incluses. Filtrez par « Jamais envoyé » et téléchargez à nouveau pour obtenir le reste."
+    },
+    "import": {
+      "heading": "Importer un CSV retourné",
+      "body": "Sélectionnez le fichier renvoyé par un examinateur. Il est lu dans votre navigateur ; seuls l’identifiant de la question, la version, l’empreinte, l’identifiant d’exportation, la décision et l’adresse e-mail de l’examinateur de chaque ligne sont transmis. Une simulation à blanc est effectuée au préalable.",
+      "file": "Fichier CSV retourné",
+      "read": "{rows, plural, one {# ligne lue} other {# lignes lues}} depuis {file}.",
+      "tooMany": "Ce fichier contient {rows} lignes. Scindez-le en fichiers de {max} lignes au maximum.",
+      "headerProblem": {
+        "empty-file": "Le fichier est vide.",
+        "no-question-id-column": "Le fichier ne contient pas de colonne question_id.",
+        "no-decision-column": "Le fichier ne contient pas de colonne decision."
+      }
+    },
+    "record": {
+      "heading": "Auteur des décisions et provenance",
+      "reviewer": "Examinateur ayant pris ces décisions",
+      "chooseReviewer": "Choisir un examinateur",
+      "reviewerOption": "{name} — {credentials}",
+      "reviewerHint": "Les approbations sont enregistrées au nom de cette personne et affichées aux apprenants avec ses titres confirmés. Vous êtes enregistré comme la personne qui les a saisies.",
+      "source": "Provenance des décisions",
+      "sourceHint": "Par exemple : « Liste approuvée envoyée par e-mail par le Prof. Rossi le 12 novembre ».",
+      "reviewedOn": "Date de décision de l’examinateur",
+      "export": "Exportation à laquelle ce fichier répond",
+      "exportFromFile": "Selon les indications du fichier",
+      "attest": "L’examinateur a confirmé avoir vérifié la réponse correcte, l’explication, la formulation et la conformité au programme pour chaque question marquée comme approuvée.",
+      "check": "Simulation à blanc",
+      "checking": "Vérification…"
+    },
+    "plan": {
+      "heading": "Simulation à blanc",
+      "willApprove": "{count, plural, =0 {Aucune question ne serait approuvée.} one {# question serait approuvée} other {# questions seraient approuvées}}",
+      "alreadyApproved": "{count, plural, one {# déjà approuvée} other {# déjà approuvées}}",
+      "changed": "{count, plural, one {# modifiée depuis son envoi : refusée} other {# modifiées depuis leur envoi : refusées}}",
+      "otherRefused": "{count, plural, one {# autre ligne refusée ou écartée} other {# autres lignes refusées ou écartées}}",
+      "breakdown": "Chaque ligne, par résultat",
+      "outcome": "Résultat",
+      "rows": "Lignes",
+      "problemRows": "Lignes non approuvées",
+      "line": "Ligne",
+      "more": "Et {count} de plus.",
+      "approve": "Approuver {count, plural, one {# question} other {# questions}}"
+    },
+    "confirm": {
+      "title": "Enregistrer {count, plural, one {# approbation} other {# approbations}} ?",
+      "body": "{count, plural, one {# question sera enregistrée comme approuvée} other {# questions seront enregistrées comme approuvées}} par {reviewer} le {date}, d’après « {source} », avec votre saisie. L’ensemble est immédiatement proposé aux apprenants. Vous pouvez retirer tout le lot ultérieurement.",
+      "yes": "Enregistrer {count, plural, one {# approbation} other {# approbations}}",
+      "cancel": "Annuler"
+    },
+    "done": {
+      "title": "Enregistré",
+      "body": "{count, plural, one {# approbation enregistrée} other {# approbations enregistrées}} sous le lot {batch}.",
+      "skipped": "{count, plural, one {# question a été modifiée ou approuvée par quelqu’un d’autre pendant l’enregistrement du lot, et a été écartée.} other {# questions ont été modifiées ou approuvées par quelqu’un d’autre pendant l’enregistrement du lot, et ont été écartées.}}",
+      "view": "Voir le lot"
+    },
+    "outcomes": {
+      "will-approve": "Sera approuvée",
+      "already-approved": "Déjà approuvée",
+      "changed-since-sent": "Modifiée depuis son envoi : l’examinateur a approuvé un autre texte",
+      "unverifiable": "Aucune version, empreinte ni exportation permettant d’identifier le texte approuvé",
+      "not-found": "Aucune question ne correspond à cet identifiant",
+      "not-reviewable": "Brouillon, mise en quarantaine ou retirée",
+      "content-integrity": "Le texte stocké ne correspond pas à son empreinte",
+      "changes-requested": "Un autre examinateur a demandé des modifications : décidez sur la page de révision",
+      "exam-not-authorised": "Examinateur non habilité pour cet examen",
+      "own-work": "L’examinateur a rédigé ou modifié cette question",
+      "other-reviewer": "La ligne mentionne un autre examinateur",
+      "not-approved": "Marquée pour modification : enregistrez-la sur la page de révision avec la note",
+      "no-decision": "Aucune décision",
+      "duplicate": "Répète une ligne précédente",
+      "conflict": "Contredit une autre ligne pour la même question",
+      "unknown-export": "Mentionne une exportation dont nous n’avons aucune trace",
+      "missing-question-id": "Identifiant de question manquant",
+      "bad-question-id": "Identifiant de question illisible",
+      "bad-version": "Version illisible",
+      "bad-fingerprint": "Empreinte illisible",
+      "bad-export-id": "Identifiant d’exportation illisible",
+      "unknown-decision": "Décision illisible",
+      "bad-reviewer-email": "Adresse e-mail de l’examinateur illisible"
+    },
+    "errors": {
+      "generic": "L’opération a échoué. Veuillez réessayer.",
+      "network": "Impossible de joindre le serveur. Rien n’a été enregistré."
+    }
+  },
+  "history": {
+    "batch": "Saisi par un administrateur pour le compte de l’examinateur, dans le <link>lot {id}</link>.",
+    "withdrawn": "Ce lot a été retiré : cette approbation n’est plus prise en compte."
+  },
+  "batches": {
+    "meta": { "title": "Lots d’approbations enregistrés" },
+    "breadcrumb": "Lots",
+    "title": "Lots d’approbations enregistrés",
+    "lead": "Chaque lot d’approbations saisi au nom d’un examinateur, du plus récent au plus ancien, ainsi que chaque fichier envoyé aux examinateurs. Le retrait d’un lot annule immédiatement la prise en compte de toutes ses approbations ; l’enregistrement demeure.",
+    "empty": "Aucun lot n’a encore été enregistré.",
+    "back": "Enregistrer des approbations en bloc",
+    "columns": {
+      "recorded": "Enregistré",
+      "reviewer": "Examinateur",
+      "source": "Provenance",
+      "approvals": "Approbations",
+      "status": "Statut"
+    },
+    "sourceCsv": "CSV : {name}",
+    "sourceSelection": "Sélection : {name}",
+    "active": "Pris en compte",
+    "withdrawn": "Retiré le {date}",
+    "exportsHeading": "Fichiers envoyés aux examinateurs",
+    "exportsEmpty": "Aucun fichier n’a encore été exporté.",
+    "exportLine": "{file} : {count, plural, one {# question} other {# questions}}, {date}",
+    "detail": {
+      "title": "Lot {id}",
+      "reviewer": "Examinateur de référence",
+      "reviewedOn": "Décision de l’examinateur le",
+      "recordedBy": "Saisi par",
+      "recordedAt": "Saisi le",
+      "source": "Provenance",
+      "sha": "SHA-256 du fichier",
+      "export": "Exportation des réponses",
+      "count": "Approbations enregistrées",
+      "withdrawnBy": "Retiré par {who} le {date} : {reason}",
+      "questions": "Questions de ce lot",
+      "questionsMore": "Affichage des {shown} premières sur {total}."
+    },
+    "withdraw": {
+      "open": "Retirer ce lot",
+      "reason": "Motif du retrait",
+      "reasonHint": "Au moins 10 caractères. Conservé avec le lot.",
+      "confirm": "Retirer {count, plural, one {# approbation} other {# approbations}}",
+      "cancel": "Annuler"
+    }
+  }
+}

@@ -48,12 +48,17 @@ export function courseData(mode: 'light' | 'full'): CourseData {
   };
 }
 
-/** Full slide decks keyed by course slug, exported to .course-data/slides.json for build-time prerendering. */
+/** Full slide decks keyed by course slug (and `slug:lang` for translations), exported to .course-data/slides.json. */
 export function slideDeckData(): Record<string, CourseSlideDeck> {
   const out: Record<string, CourseSlideDeck> = {};
   for (const course of listCourses()) {
     if (course.slideDeck && course.slideDeck.slides.length > 0) {
       out[course.slug] = course.slideDeck;
+    }
+    for (const [lang, version] of Object.entries(course.translations ?? {})) {
+      if (version?.slideDeck && version.slideDeck !== course.slideDeck && version.slideDeck.slides.length > 0) {
+        out[`${course.slug}:${lang}`] = version.slideDeck;
+      }
     }
   }
   return out;

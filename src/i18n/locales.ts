@@ -7,7 +7,7 @@
  * also offered in Italian. Translating the interface never translates a
  * question.
  */
-export const LOCALES = ['en', 'it', 'tr', 'es', 'pl'] as const;
+export const LOCALES = ['en', 'it', 'tr', 'es', 'pl', 'fr'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 
@@ -29,6 +29,7 @@ export const LOCALE_INFO: Record<Locale, LocaleInfo> = {
   tr: { code: 'tr', nativeName: 'Türkçe', englishName: 'Turkish', htmlLang: 'tr', ogLocale: 'tr_TR' },
   es: { code: 'es', nativeName: 'Español', englishName: 'Spanish', htmlLang: 'es', ogLocale: 'es_ES' },
   pl: { code: 'pl', nativeName: 'Polski', englishName: 'Polish', htmlLang: 'pl', ogLocale: 'pl_PL' },
+  fr: { code: 'fr', nativeName: 'Français', englishName: 'French', htmlLang: 'fr', ogLocale: 'fr_FR' },
 };
 
 export function isLocale(value: string | undefined | null): value is Locale {

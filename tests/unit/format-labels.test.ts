@@ -7,7 +7,7 @@ import { FORMAT_TEXT, formatDescription, formatFidelityNote, formatLabel } from 
  * lives in the exam configuration; the others in src/lib/exams/format-labels.ts.
  */
 
-const LOCALES = ['it', 'es', 'pl', 'tr'] as const;
+const LOCALES = ['it', 'es', 'pl', 'tr', 'fr'] as const;
 const numbers = (text: string) => (text.match(/\d+/g) ?? []).join(' ');
 
 describe('practice-format names', () => {
@@ -34,9 +34,11 @@ describe('practice-format names', () => {
   it('never leave the English count words in another language', () => {
     for (const { config, blueprint } of formats) {
       for (const locale of LOCALES) {
-        expect(formatLabel(config.examKey, blueprint, locale), `${config.examKey}/${blueprint.id} (${locale})`).not.toMatch(
-          /\b(?:questions?|minutes?|items?|prompt|q|min)\b/,
+        const local = formatLabel(config.examKey, blueprint, locale);
+        expect(local, `${config.examKey}/${blueprint.id} (${locale})`).not.toMatch(
+          locale === 'fr' ? /\b(?:items?|prompt|q|min)\b/ : /\b(?:questions?|minutes?|items?|prompt|q|min)\b/,
         );
+        if (locale === 'fr') expect(local, `${config.examKey}/${blueprint.id} (fr)`).not.toBe(blueprint.label);
       }
     }
   });
@@ -60,7 +62,8 @@ describe('practice-format names', () => {
         expect(FORMAT_TEXT[`${config.examKey}/${blueprint.id}`]?.[locale]?.description, where).toBeTruthy();
         const local = formatDescription(config.examKey, blueprint, locale);
         expect(digits(local), where).toBe(digits(blueprint.description));
-        expect(local, where).not.toMatch(/\b(?:questions?|minutes?|seconds?|items?)\b|-minute/);
+        expect(local, where).not.toMatch(locale === 'fr' ? /\b(?:seconds?|items?)\b|-minute/ : /\b(?:questions?|minutes?|seconds?|items?)\b|-minute/);
+        if (locale === 'fr') expect(local, where).not.toBe(blueprint.description);
       }
     }
   });
@@ -73,7 +76,8 @@ describe('practice-format names', () => {
         expect(FORMAT_TEXT[`${config.examKey}/${blueprint.id}`]?.[locale]?.fidelityNote, where).toBeTruthy();
         const local = formatFidelityNote(config.examKey, blueprint, locale);
         expect(digits(local), where).toBe(digits(blueprint.fidelityNote));
-        expect(local, where).not.toMatch(/\b(?:questions?|minutes?|seconds?|items?)\b|-minute/);
+        expect(local, where).not.toMatch(locale === 'fr' ? /\b(?:seconds?|items?)\b|-minute/ : /\b(?:questions?|minutes?|seconds?|items?)\b|-minute/);
+        if (locale === 'fr') expect(local, where).not.toBe(blueprint.fidelityNote);
       }
     }
   });

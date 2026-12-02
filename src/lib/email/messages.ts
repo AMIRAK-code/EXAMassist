@@ -3,6 +3,7 @@ import { DEFAULT_LOCALE, isLocale, type Locale } from '@/i18n/locales';
 import { SITE } from '@/lib/site';
 import en from '../../../messages/en/auth.json';
 import es from '../../../messages/es/auth.json';
+import fr from '../../../messages/fr/auth.json';
 import it from '../../../messages/it/auth.json';
 import pl from '../../../messages/pl/auth.json';
 import tr from '../../../messages/tr/auth.json';
@@ -21,7 +22,7 @@ import type { OutgoingEmail } from './send';
 
 export type CodeEmailPurpose = 'sign-in' | 'reset-password' | 'verify-email';
 
-const CATALOGUES: Record<Locale, AbstractIntlMessages> = { en, it, tr, es, pl };
+const CATALOGUES: Record<Locale, AbstractIntlMessages> = { en, it, tr, es, pl, fr };
 
 const KEYS: Record<CodeEmailPurpose, { tag: string; key: 'signIn' | 'resetPassword' | 'verifyEmail' }> = {
   'sign-in': { tag: 'sign-in-code', key: 'signIn' },

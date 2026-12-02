@@ -226,7 +226,7 @@ describe('canonical and hreflang on the pages', () => {
     const languages = { en: `${SITE}${path}`, it: `${SITE}/it${path}`, 'x-default': `${SITE}${path}` };
     expect(await pageAlternates(Promise.resolve({ locale: 'it' }), path)).toEqual({ canonical: `${SITE}/it${path}`, languages });
     expect(await pageAlternates(Promise.resolve({ locale: 'en' }), path)).toEqual({ canonical: `${SITE}${path}`, languages });
-    for (const locale of ['tr', 'es', 'pl']) {
+    for (const locale of ['tr', 'es', 'pl', 'fr']) {
       expect(await pageAlternates(Promise.resolve({ locale }), path), locale).toEqual({ canonical: `${SITE}${path}`, languages });
     }
     // Its format guide is still English only.
@@ -244,6 +244,7 @@ describe('canonical and hreflang on the pages', () => {
         tr: `${SITE}/tr/exams/bocconi-online-test`,
         es: `${SITE}/es/exams/bocconi-online-test`,
         pl: `${SITE}/pl/exams/bocconi-online-test`,
+        fr: `${SITE}/fr/exams/bocconi-online-test`,
         'x-default': `${SITE}/exams/bocconi-online-test`,
       },
     });

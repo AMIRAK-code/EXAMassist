@@ -39,11 +39,13 @@ export function ExamPreview({
   choices,
   initialHub,
   initialSample,
+  initialSamples,
   intro,
 }: {
   choices: ExamChoice[];
   initialHub: string;
   initialSample: Loaded;
+  initialSamples?: SampleView[];
   intro: ReactNode;
 }) {
   const t = useTranslations('home.sample');
@@ -52,12 +54,14 @@ export function ExamPreview({
   const locale = useLocale();
   const text = (message: Parameters<typeof homeText>[2]) =>
     homeText(tHome, (items, options) => format.list(items, options), message);
+  const seedList = initialSamples?.length ? initialSamples : initialSample ? [initialSample] : null;
   // The chips and the destination follow `selectedHub` at once. The sample card
   // follows `hub` in a transition, so the click paints before the heavier swap.
   const [selectedHub, setSelectedHub] = useState(initialHub);
   const [hub, setHub] = useState(initialHub);
   const [switching, startTransition] = useTransition();
-  const [samples, setSamples] = useState<Record<string, Loaded>>({ [initialHub]: initialSample });
+  const [sampleSets, setSampleSets] = useState<Record<string, SampleView[] | null>>({ [initialHub]: seedList });
+  const [sampleIndex, setSampleIndex] = useState(0);
   const [failed, setFailed] = useState<Record<string, boolean>>({});
   const [picked, setPicked] = useState<string | null>(null);
   const [checked, setChecked] = useState(false);
@@ -66,20 +70,22 @@ export function ExamPreview({
 
   const choice = choices.find((c) => c.hubSlug === selectedHub) ?? choices[0];
   const shown = choices.find((c) => c.hubSlug === hub) ?? choices[0];
-  const sample = samples[hub];
-  const loading = sample === undefined && !failed[hub];
+  const sampleList = sampleSets[hub];
+  const sample = sampleList ? (sampleList[sampleIndex] ?? sampleList[0] ?? null) : null;
+  const loading = sampleList === undefined && !failed[hub];
 
   async function load(target: string) {
     setFailed((current) => ({ ...current, [target]: false }));
     try {
       const response = await fetch(`/api/samples/${encodeURIComponent(target)}`);
       if (response.status === 404) {
-        setSamples((current) => ({ ...current, [target]: null }));
+        setSampleSets((current) => ({ ...current, [target]: null }));
         return;
       }
       if (!response.ok) throw new Error(String(response.status));
       const data = (await response.json()) as SampleView;
-      setSamples((current) => ({ ...current, [target]: data }));
+      const list = data.samples?.length ? data.samples : [data];
+      setSampleSets((current) => ({ ...current, [target]: list }));
     } catch {
       setFailed((current) => ({ ...current, [target]: true }));
     }
@@ -89,14 +95,22 @@ export function ExamPreview({
     setSelectedHub(target);
     startTransition(() => {
       setHub(target);
+      setSampleIndex(0);
       setPicked(null);
       setChecked(false);
     });
-    if (samples[target] === undefined) void load(target);
+    if (sampleSets[target] === undefined) void load(target);
     // Keep the choice in the address, so a reload or a shared link opens it.
     // Deferred: the router syncs its state on replaceState, and that work does
     // not belong between the click and its paint.
     window.setTimeout(() => window.history.replaceState(null, '', `?exam=${encodeURIComponent(target)}`), 0);
+  }
+
+  function selectSample(nextIndex: number) {
+    setSampleIndex(nextIndex);
+    setPicked(null);
+    setChecked(false);
+    requestAnimationFrame(() => firstOptionRef.current?.focus());
   }
 
   // The home page is served as a static file (src/lib/seo/static-pages.ts), so
@@ -219,9 +233,39 @@ export function ExamPreview({
               <span aria-hidden="true" className="text-lg font-normal leading-none">]</span>
             </h2>
             {sample ? (
-              <p className="text-[0.8125rem] font-semibold text-ink-muted">
-                {sample.examShortName} · {sample.topicLabel}
-              </p>
+              <div className="flex flex-wrap items-center gap-2">
+                <p className="text-[0.8125rem] font-semibold text-ink-muted">
+                  {sample.examShortName} · {sample.topicLabel}
+                </p>
+                {sampleList && sampleList.length > 1 ? (
+                  <div
+                    role="group"
+                    aria-label={t('itemOf', { current: sampleIndex + 1, total: sampleList.length })}
+                    className="flex flex-wrap items-center gap-1"
+                  >
+                    {sampleList.map((item, idx) => {
+                      const active = idx === sampleIndex;
+                      return (
+                        <button
+                          key={item.questionId}
+                          type="button"
+                          onClick={() => selectSample(idx)}
+                          aria-pressed={active}
+                          aria-label={`${t('itemOf', { current: idx + 1, total: sampleList.length })} · ${item.topicLabel}`}
+                          className={cx(
+                            'inline-flex h-6 min-w-6 items-center justify-center rounded-full border px-1.5 bp-mono text-[0.6875rem] font-semibold transition-colors',
+                            active
+                              ? 'border-ink bg-ink text-ink-inverse'
+                              : 'border-line-strong bg-paper text-ink-muted hover:border-ink hover:text-ink',
+                          )}
+                        >
+                          {idx + 1}
+                        </button>
+                      );
+                    })}
+                  </div>
+                ) : null}
+              </div>
             ) : null}
           </div>
 
@@ -409,6 +453,11 @@ export function ExamPreview({
                       <Link href={shown.destinations[0].href} className={cx(buttonClass({ size: 'md' }), 'w-full sm:w-auto')}>
                         {t('practiseMore', { exam: shown.label })}
                       </Link>
+                      {sampleList && sampleList.length > 1 ? (
+                        <Button variant="secondary" onClick={() => selectSample((sampleIndex + 1) % sampleList.length)}>
+                          {t('nextSample')}
+                        </Button>
+                      ) : null}
                       <Button variant="secondary" onClick={reset}>
                         {t('tryItAgain')}
                       </Button>

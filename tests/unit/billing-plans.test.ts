@@ -73,7 +73,7 @@ describe('plans', () => {
   });
 
   it('never promises unlimited AI use, in any language', () => {
-    const unlimited = /unlimited|illimitat|sınırsız|ilimitad|nieograniczon/i;
+    const unlimited = /unlimited|illimitat|sınırsız|ilimitad|nieograniczon|illimit/i;
     for (const locale of LOCALES) {
       for (const ns of ['billing', 'practice', 'about']) {
         const text = fs.readFileSync(path.resolve(`messages/${locale}/${ns}.json`), 'utf8');

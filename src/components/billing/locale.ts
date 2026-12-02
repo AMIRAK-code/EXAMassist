@@ -7,7 +7,7 @@ import { DEFAULT_LOCALE, isLocale, type Locale } from '@/i18n/locales';
  * placeholders and card errors (and the messages confirmPayment returns) match
  * the page. Every interface language is one Stripe supports.
  */
-const STRIPE_LOCALES: Record<Locale, StripeElementLocale> = { en: 'en', it: 'it', tr: 'tr', es: 'es', pl: 'pl' };
+const STRIPE_LOCALES: Record<Locale, StripeElementLocale> = { en: 'en', it: 'it', tr: 'tr', es: 'es', pl: 'pl', fr: 'fr' };
 
 export function stripeLocale(locale: string): StripeElementLocale {
   return STRIPE_LOCALES[isLocale(locale) ? locale : DEFAULT_LOCALE];

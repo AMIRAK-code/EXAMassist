@@ -19,6 +19,7 @@ function load(): Record<string, CourseSlideDeck> {
   return decks;
 }
 
-export function getSlideDeck(courseSlug: string): CourseSlideDeck | undefined {
-  return load()[courseSlug];
+export function getSlideDeck(courseSlug: string, locale?: string): CourseSlideDeck | undefined {
+  const all = load();
+  return (locale && locale !== 'en' ? all[`${courseSlug}:${locale}`] : undefined) ?? all[courseSlug];
 }

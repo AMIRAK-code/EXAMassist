@@ -105,6 +105,34 @@ export const PUBLIC_SAMPLES: readonly PublicSample[] = [
     use: 'homepage-sample',
   },
   {
+    // Reasoning on texts & data: three-set inclusion-exclusion survey item.
+    questionId: 'cent-s-reas-028',
+    examKey: 'cent-s',
+    hubSlug: 'cisia-cent-s',
+    use: 'homepage-sample',
+  },
+  {
+    // Biology: glycogen vs cellulose glycosidic linkages.
+    questionId: 'cent-s-bio-002',
+    examKey: 'cent-s',
+    hubSlug: 'cisia-cent-s',
+    use: 'homepage-sample',
+  },
+  {
+    // Chemistry: pure chemical substances vs mixtures.
+    questionId: 'cent-s-chem-001',
+    examKey: 'cent-s',
+    hubSlug: 'cisia-cent-s',
+    use: 'homepage-sample',
+  },
+  {
+    // Physics: relative velocity across a river.
+    questionId: 'cent-s-phys-017',
+    examKey: 'cent-s',
+    hubSlug: 'cisia-cent-s',
+    use: 'homepage-sample',
+  },
+  {
     // Shown with its key and explanation in the homepage's mistake-notebook
     // demonstration until that section was removed on 24 September 2026. Its
     // answer has been public, so it stays out of measurement formats.
@@ -127,6 +155,10 @@ export const WITHHELD_SAMPLES: Readonly<Record<string, string>> = {
 
 export const PUBLIC_SAMPLE_IDS: ReadonlySet<string> = new Set(PUBLIC_SAMPLES.map((s) => s.questionId));
 
+export function homepageSamplesFor(hubSlug: string): PublicSample[] {
+  return PUBLIC_SAMPLES.filter((s) => s.hubSlug === hubSlug && s.use === 'homepage-sample');
+}
+
 export function homepageSampleFor(hubSlug: string): PublicSample | undefined {
-  return PUBLIC_SAMPLES.find((s) => s.hubSlug === hubSlug && s.use === 'homepage-sample');
+  return homepageSamplesFor(hubSlug)[0];
 }
