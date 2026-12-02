@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
@@ -19,6 +20,9 @@ import { isSharedRender, localeScript } from '@/lib/seo/static-pages';
 import { sans } from '../_fonts/sans';
 
 type Props = { children: React.ReactNode; params: Promise<{ locale: string }> };
+
+/** Google Tag Manager container for uniexamer.com. */
+const GTM_ID = 'GTM-MZKG7B5R';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -84,6 +88,15 @@ export default async function LocaleLayout({ children, params }: Props) {
 
           <SiteFooter />
         </NextIntlClientProvider>
+
+        {/* Google Tag Manager. The gtm.js event is what starts the container's triggers. */}
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });`}
+        </Script>
+        <Script id="gtm" strategy="afterInteractive" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
       </body>
     </html>
   );
