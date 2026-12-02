@@ -36,7 +36,14 @@
 import { spawnSync } from 'node:child_process';
 import { loadEnvConfig } from '@next/env';
 import Stripe from 'stripe';
-import { CURRENCY, PLANS, PLAN_COPY, PRICES, PRICE_KEYS, type PriceDefinition } from '../src/lib/billing/plans';
+import {
+  PLANS,
+  PLAN_COPY,
+  PRICES,
+  PRICE_KEYS,
+  allRegionalSalePrices,
+  type PriceDefinition,
+} from '../src/lib/billing/plans';
 import { WEBHOOK_EVENTS } from '../src/lib/billing/stripe';
 
 loadEnvConfig(process.cwd(), true);
@@ -46,7 +53,9 @@ const connect = process.argv.includes('--connect');
 const site = (process.argv.find((arg) => arg.startsWith('--site='))?.slice('--site='.length) ?? 'https://uniexamer.com').replace(/\/+$/, '');
 
 function describe(price: PriceDefinition): string {
-  return price.interval === 'once' ? `${price.amount} ${CURRENCY} once` : `${price.amount} ${CURRENCY} per ${price.interval}`;
+  return price.interval === 'once'
+    ? `${price.amount} ${price.currency} once (${price.region})`
+    : `${price.amount} ${price.currency} per ${price.interval} (${price.region})`;
 }
 
 /** Drops what a terminal may add around pasted text (bracketed paste, stray control characters). */
@@ -187,8 +196,10 @@ async function main(): Promise<void> {
   let problems = 0;
   const products = new Map<string, Stripe.Product | null>();
 
-  for (const priceKey of PRICE_KEYS) {
-    const wanted = PRICES[priceKey];
+  const nonSaleKeys = PRICE_KEYS.filter((k) => PLANS[PRICES[k].plan].status !== 'on-sale').map((k) => PRICES[k]);
+  const targets: PriceDefinition[] = [...allRegionalSalePrices(), ...nonSaleKeys];
+
+  for (const wanted of targets) {
     const plan = PLANS[wanted.plan];
     const copy = PLAN_COPY.plans[wanted.plan];
 
@@ -234,7 +245,7 @@ async function main(): Promise<void> {
       const interval = price.recurring?.interval ?? 'once';
       const mismatches = [
         price.unit_amount !== wanted.amount ? `amount ${price.unit_amount} ≠ ${wanted.amount}` : null,
-        price.currency !== CURRENCY ? `currency ${price.currency} ≠ ${CURRENCY}` : null,
+        price.currency !== wanted.currency ? `currency ${price.currency} ≠ ${wanted.currency}` : null,
         interval !== wanted.interval ? `interval ${interval} ≠ ${wanted.interval}` : null,
         (price.recurring?.interval_count ?? 1) !== 1 ? 'interval count ≠ 1' : null,
         price.tax_behavior !== 'inclusive' ? `tax_behavior ${price.tax_behavior} ≠ inclusive` : null,
@@ -244,26 +255,27 @@ async function main(): Promise<void> {
         console.log(`price ${wanted.lookupKey}: ${price.id} DOES NOT MATCH plans.ts (${mismatches.join('; ')}).`);
         console.log('  Prices cannot be edited. Bump the lookup key version in plans.ts and run this again.');
       } else {
-        console.log(`price ${wanted.lookupKey}: ${price.id} matches`);
+        console.log(`price ${wanted.lookupKey}: ${price.id} matches (${wanted.currency.toUpperCase()} · ${wanted.region})`);
       }
     } else if (dryRun || !product) {
       console.log(`price ${wanted.lookupKey}: missing, would create ${describe(wanted)}`);
     } else {
+      const regionSuffix = wanted.region === 'eur' ? '' : ` [${wanted.region}]`;
       const created = await stripe.prices.create(
         {
           product: product.id,
-          currency: CURRENCY,
+          currency: wanted.currency,
           unit_amount: wanted.amount,
-          // The price on the page is the price charged: VAT is inside it.
+          // The price on the page is the price charged: VAT/taxes are inside it.
           tax_behavior: 'inclusive',
           ...(wanted.interval === 'once' ? {} : { recurring: { interval: wanted.interval, interval_count: 1 } }),
           lookup_key: wanted.lookupKey,
-          nickname: `${copy.name}, ${wanted.interval === 'once' ? 'one payment' : wanted.interval === 'year' ? 'yearly' : 'monthly'}`,
-          metadata: { plan: wanted.plan, price_key: wanted.key },
+          nickname: `${copy.name}, ${wanted.interval === 'once' ? 'one payment' : wanted.interval === 'year' ? 'yearly' : 'monthly'}${regionSuffix}`,
+          metadata: { plan: wanted.plan, price_key: wanted.key, pricing_region: wanted.region },
         },
         { idempotencyKey: `examer-setup-price-${wanted.lookupKey}` },
       );
-      console.log(`price ${wanted.lookupKey}: created ${created.id}`);
+      console.log(`price ${wanted.lookupKey}: created ${created.id} (${wanted.currency.toUpperCase()} · ${wanted.region})`);
     }
   }
 

@@ -37,6 +37,7 @@ export interface ManagedSubscription {
   live: boolean;
   /** Null for a subscription on a price from before the current catalogue. */
   amount: number | null;
+  currency?: string;
   interval: 'once' | 'month' | 'year' | null;
   /** Renewal or end of the paid period (subscription); end of access (pass). */
   periodEnd: string | null;
@@ -198,7 +199,9 @@ function SubscriptionCard({
               {subscription.examName ? <span className="font-normal text-ink-muted">: {subscription.examName}</span> : null}
             </h3>
             {subscription.amount !== null ? (
-              <p className="mt-1 text-sm text-ink-muted">{t('manager.prices.once', { price: formatPrice(subscription.amount, locale) })}</p>
+              <p className="mt-1 text-sm text-ink-muted">
+                {t('manager.prices.once', { price: formatPrice(subscription.amount, locale, subscription.currency) })}
+              </p>
             ) : null}
             {end ? <p className="mt-1 text-sm font-medium">{t('manager.passUntil', { date: end })}</p> : null}
             <p className="mt-1 text-sm text-ink-muted">{t(subscription.kind === 'grant' ? 'manager.grantNote' : 'manager.passNoRenewal')}</p>
@@ -233,7 +236,7 @@ function SubscriptionCard({
           {subscription.amount !== null ? (
             <p className="mt-1 text-sm text-ink-muted">
               {t(subscription.interval === 'year' ? 'manager.prices.year' : 'manager.prices.month', {
-                price: formatPrice(subscription.amount, locale),
+                price: formatPrice(subscription.amount, locale, subscription.currency),
               })}
             </p>
           ) : null}

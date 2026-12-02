@@ -1,25 +1,31 @@
-import { useLocale, useTranslations } from 'next-intl';
+import { headers } from 'next/headers';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { ButtonLink, Card, cx } from '@/components/ui';
 import { freeTestPath, pricingPath } from '@/lib/billing/config';
-import { PLANS, PRICES, formatPrice, type Feature } from '@/lib/billing/plans';
+import {
+  DEFAULT_REGION,
+  PLANS,
+  formatPrice,
+  pricesForRegion,
+  regionFromHeaders,
+  type Feature,
+  type PricingRegion,
+} from '@/lib/billing/plans';
 
 /**
  * What a learner sees in place of a feature their plan does not include: what
  * it is, which plans on sale open it, and the free diagnostic as the way to
- * try first. The AI tutor is in no plan on sale (Premium is coming soon), so
- * for it the prompt says so instead of offering anything to buy. Rendered by
- * the server; links only, so it works without JavaScript. Its words are in
- * the `billing` catalogue (`upgrade.*`, `plans.*`).
+ * try first. Rendered by the server with native regional prices.
  */
-
-export function UpgradePrompt({
+export async function UpgradePrompt({
   feature,
   examKey = null,
   examName,
   className,
   headingLevel = 2,
   offerDiagnostic = true,
+  region: explicitRegion,
 }: {
   feature: Feature;
   examKey?: string | null;
@@ -29,11 +35,20 @@ export function UpgradePrompt({
   headingLevel?: 2 | 3;
   /** Link to the free diagnostic for this exam. */
   offerDiagnostic?: boolean;
+  region?: PricingRegion;
 }) {
-  const t = useTranslations('billing');
-  const locale = useLocale();
+  const [t, locale, detectedRegion] = await Promise.all([
+    getTranslations('billing'),
+    getLocale(),
+    explicitRegion
+      ? Promise.resolve(explicitRegion)
+      : headers()
+          .then((h) => regionFromHeaders(h))
+          .catch(() => DEFAULT_REGION),
+  ]);
+  const book = pricesForRegion(detectedRegion);
   const Heading = headingLevel === 3 ? 'h3' : 'h2';
-  const price = (cents: number) => formatPrice(cents, locale);
+  const price = (cents: number) => formatPrice(cents, locale, book.exam_pass.currency);
   const pass = PLANS.exam_pass.status === 'on-sale' && PLANS.exam_pass.features.includes(feature);
   const plus = PLANS.plus.status === 'on-sale' && PLANS.plus.features.includes(feature);
   const nothingOnSale = !pass && !plus;
@@ -50,14 +65,16 @@ export function UpgradePrompt({
         <>
           <ul className="mt-5 grid gap-3 text-sm sm:grid-cols-2">
             {pass ? (
-              <li className="rounded-control border border-line bg-surface p-4">{t('upgrade.passLine', { plan: t('plans.exam_pass.name'), price: price(PRICES.exam_pass.amount) })}</li>
+              <li className="rounded-control border border-line bg-surface p-4">
+                {t('upgrade.passLine', { plan: t('plans.exam_pass.name'), price: price(book.exam_pass.amount) })}
+              </li>
             ) : null}
             {plus ? (
               <li className="rounded-control border border-line bg-surface p-4">
                 {t('upgrade.plusLine', {
                   plan: t('plans.plus.name'),
-                  monthly: price(PRICES.plus_month.amount),
-                  yearly: price(PRICES.plus_year.amount),
+                  monthly: price(book.plus_month.amount),
+                  yearly: price(book.plus_year.amount),
                 })}
               </li>
             ) : null}
@@ -66,9 +83,7 @@ export function UpgradePrompt({
         </>
       )}
       <div className="mt-5 flex flex-wrap items-center gap-3">
-        <ButtonLink href={pricingPath(examKey, feature)}>
-          {t('upgrade.seePlans')}
-        </ButtonLink>
+        <ButtonLink href={pricingPath(examKey, feature)}>{t('upgrade.seePlans')}</ButtonLink>
         {offerDiagnostic && examKey && feature !== 'ai_tutor' ? (
           <Link href={freeTestPath(examKey)} className="text-sm font-semibold">
             {t('upgrade.freeDiagnostic')}

@@ -10,6 +10,8 @@ import { shareImages, SITE, siteUrl } from '@/lib/site';
 import { pageTitle } from '@/lib/seo/title';
 import { Breadcrumbs, Card, Container, PageHeader, buttonClass } from '@/components/ui';
 import { JsonLd, breadcrumbSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { DIRECTORY_VISUALS } from '@/lib/seo/visuals';
 
 const PATH = '/courses';
 
@@ -83,6 +85,7 @@ export default async function CoursesPage({ params }: Props) {
 
       <p className="mt-8 max-w-2xl text-ink-muted">{t('index.freeNote')}</p>
       {locale !== 'en' ? <p className="mt-2 max-w-2xl text-sm text-ink-subtle">{t('index.english')}</p> : null}
+      <SeoFigure visual={DIRECTORY_VISUALS.courses} className="mt-10 max-w-4xl" />
     </Container>
   );
 }

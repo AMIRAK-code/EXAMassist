@@ -12,15 +12,24 @@ import {
   PLAN_KEYS,
   PRICES,
   PRICE_KEYS,
+  PRICING_REGIONS,
+  REGIONAL_PRICES,
   addCalendarMonths,
+  allRegionalSalePrices,
   annualSaving,
+  annualSavingForRegion,
+  detectCountryFromHeaders,
   featureForSession,
   featureMatrix,
   formatPrice,
   formatWholePrice,
   isLegacyPremium,
+  isLowerPricedRegion,
   planForLookupKey,
   planIncludes,
+  priceForLookupKey,
+  pricesForRegion,
+  regionForCountry,
   suggestedPlanFor,
 } from '@/lib/billing/plans';
 import { assertBillingConfig, billingConfigProblems, billingSettings, BillingConfigError } from '@/lib/billing/config';
@@ -203,5 +212,78 @@ describe('the card fields look like ours', () => {
     const appearance = buildAppearance((name) => (name === '--color-accent' ? ' #ff0000 ' : ''));
     expect(appearance.variables?.colorPrimary).toBe('#ff0000');
     expect(appearance.variables?.colorText).toBe('#082448');
+  });
+});
+
+describe('Steam-style regional pricing', () => {
+  it('keeps all EU and EEA countries on one uniform EUR schedule', () => {
+    for (const euCountry of ['IT', 'DE', 'FR', 'ES', 'PL', 'NL', 'SE', 'RO', 'GR', 'NO', 'IS', 'LI', 'CH']) {
+      expect(regionForCountry(euCountry), euCountry).toBe('eur');
+    }
+    expect(pricesForRegion('eur').exam_pass).toMatchObject({ amount: 2399, currency: 'eur', lookupKey: 'examer_pass_exam_v1' });
+  });
+
+  it('provides native local currencies for key markets and Steam-style USD tiers for developing countries', () => {
+    expect(regionForCountry('IN')).toBe('inr');
+    expect(pricesForRegion('inr').exam_pass).toMatchObject({ amount: 89900, currency: 'inr', lookupKey: 'examer_pass_exam_inr_v1' });
+    expect(pricesForRegion('inr').plus_month).toMatchObject({ amount: 29900, currency: 'inr' });
+    expect(pricesForRegion('inr').plus_year).toMatchObject({ amount: 219900, currency: 'inr' });
+    expect(formatPrice(89900, 'en', 'inr')).toBe('₹899.00');
+
+    expect(regionForCountry('TR')).toBe('try');
+    expect(pricesForRegion('try').exam_pass).toMatchObject({ amount: 39900, currency: 'try' });
+
+    expect(regionForCountry('BR')).toBe('brl');
+    expect(pricesForRegion('brl').exam_pass).toMatchObject({ amount: 6990, currency: 'brl' });
+
+    expect(regionForCountry('GB')).toBe('gbp');
+    expect(pricesForRegion('gbp').exam_pass).toMatchObject({ amount: 1999, currency: 'gbp' });
+
+    expect(regionForCountry('US')).toBe('usd');
+    expect(pricesForRegion('usd').exam_pass).toMatchObject({ amount: 2499, currency: 'usd' });
+
+    // Lower-income South Asia, SE Asia, MENA, Central Asia & Sub-Saharan Africa -> usd_low ($9.99 / $3.49 / $24.99)
+    for (const country of ['PK', 'BD', 'LK', 'NP', 'ID', 'PH', 'VN', 'EG', 'MA', 'NG', 'KE', 'GH', 'ET', 'UZ']) {
+      expect(regionForCountry(country), country).toBe('usd_low');
+    }
+    expect(pricesForRegion('usd_low').exam_pass).toMatchObject({ amount: 999, currency: 'usd', lookupKey: 'examer_pass_exam_usd_low_v1' });
+
+    // Upper-middle LATAM, Balkans/Caucasus & SEA -> usd_mid ($13.99 / $4.49 / $32.99)
+    for (const country of ['MX', 'CO', 'CL', 'PE', 'AR', 'UA', 'RS', 'GE', 'KZ', 'MY', 'TH', 'ZA']) {
+      expect(regionForCountry(country), country).toBe('usd_mid');
+    }
+    expect(pricesForRegion('usd_mid').exam_pass).toMatchObject({ amount: 1399, currency: 'usd', lookupKey: 'examer_pass_exam_usd_mid_v1' });
+  });
+
+  it('falls back safely to EUR when headers are missing, unknown (XX) or Tor (T1)', () => {
+    expect(regionForCountry(null)).toBe('eur');
+    expect(regionForCountry('')).toBe('eur');
+    expect(regionForCountry('XX')).toBe('eur');
+    expect(regionForCountry('T1')).toBe('eur');
+    expect(detectCountryFromHeaders(new Headers({ 'cf-ipcountry': 'T1' }))).toBeNull();
+    expect(detectCountryFromHeaders(new Headers({ 'cf-ipcountry': 'in' }))).toBe('IN');
+    expect(detectCountryFromHeaders(new Headers({ 'x-vercel-ip-country': 'br' }))).toBe('BR');
+  });
+
+  it('gives every regional price a unique lookup key that resolves back to its plan and currency', () => {
+    const sale = allRegionalSalePrices();
+    expect(sale).toHaveLength(PRICING_REGIONS.length * OFFERS.length);
+    const lookupKeys = sale.map((p) => p.lookupKey);
+    expect(new Set(lookupKeys).size).toBe(lookupKeys.length);
+
+    for (const region of PRICING_REGIONS) {
+      const saving = annualSavingForRegion(region);
+      expect(saving.percent, region).toBeGreaterThanOrEqual(35);
+      expect(saving.percent, region).toBeLessThanOrEqual(45);
+      for (const def of Object.values(REGIONAL_PRICES[region])) {
+        expect(priceForLookupKey(def.lookupKey)).toEqual(def);
+        expect(planForLookupKey(def.lookupKey)).toBe(def.plan);
+      }
+    }
+    expect(isLowerPricedRegion('inr')).toBe(true);
+    expect(isLowerPricedRegion('usd_low')).toBe(true);
+    expect(isLowerPricedRegion('eur')).toBe(false);
+    expect(isLowerPricedRegion('usd')).toBe(false);
+    expect(isLowerPricedRegion('gbp')).toBe(false);
   });
 });

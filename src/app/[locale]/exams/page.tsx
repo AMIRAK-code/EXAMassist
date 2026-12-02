@@ -12,6 +12,8 @@ import { shareImages, SITE, siteUrl } from '@/lib/site';
 import { pageTitle } from '@/lib/seo/title';
 import { Badge, Breadcrumbs, ButtonLink, Card, Container, PageHeader } from '@/components/ui';
 import { JsonLd, breadcrumbSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { DIRECTORY_VISUALS } from '@/lib/seo/visuals';
 
 export const dynamic = 'force-dynamic';
 
@@ -145,7 +147,9 @@ export default async function ExamsPage({ params }: Props) {
         );
       })}
 
-      <p className="mb-12 max-w-2xl text-ink-muted">{t('index.guidesNote')}</p>
+      <p className="mb-8 max-w-2xl text-ink-muted">{t('index.guidesNote')}</p>
+
+      <SeoFigure visual={DIRECTORY_VISUALS.exams} className="mb-12 max-w-4xl" />
 
       <section id="formats" aria-labelledby="formats-heading" className="mb-12">
         <h2 id="formats-heading" className="font-heading text-2xl font-semibold">

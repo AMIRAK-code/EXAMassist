@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: alternates.canonical,
       title: `${course.metaTitle} | ${SITE.shortName}`,
       description: course.description,
-      images: shareImages('site', course.title),
+      images: shareImages(`course-${course.slug}`, course.title),
     },
   };
 }
@@ -86,6 +86,7 @@ export default async function CoursePage({ params }: Props) {
             minutes: courseMinutes(course),
             syllabus: course.units.map((unit) => ({ name: unit.title, description: unit.summary })),
             lessons: lessons.map((lesson) => ({ name: lesson.title, url: absoluteUrl(lessonPath(course, lesson)) })),
+            image: `/og/course-${course.slug}.png`,
           }),
         ]}
       />

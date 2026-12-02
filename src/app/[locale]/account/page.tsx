@@ -296,6 +296,7 @@ function toManaged(row: BillingOverview['subscriptions'][number]): ManagedSubscr
     live: grantIsLive(grant),
     // The first Premium prices (LEGACY_LOOKUP_KEYS) predate PRICES: no amount is shown for them.
     amount: price?.amount ?? null,
+    currency: price?.currency ?? 'eur',
     interval: price?.interval ?? null,
     periodEnd: row.current_period_end,
     cancelAtPeriodEnd: grant.cancelAtPeriodEnd,
@@ -337,6 +338,7 @@ function passToManaged(row: BillingOverview['passes'][number]): ManagedSubscript
     status: row.status === 'paid' && !live ? 'expired' : row.status,
     live,
     amount: row.amount,
+    currency: row.currency,
     interval: 'once',
     periodEnd: row.access_ends_at,
     cancelAtPeriodEnd: false,

@@ -23,6 +23,8 @@ import {
 import { OtherRoutes } from '@/components/exams/other-routes';
 import { OfficialNote } from '@/components/exams/official-note';
 import { JsonLd, articleSchema, breadcrumbSchema, webPageSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { seoVisualForExam } from '@/lib/seo/visuals';
 import { headers } from 'next/headers';
 import { countPageView } from '@/lib/analytics/funnel';
 import { getCurrentUser } from '@/lib/auth/session';
@@ -147,6 +149,7 @@ export default async function ExamHubPage({ params }: Props) {
               // The date the Bocconi facts on the page were last checked against Bocconi's own pages.
               dateModified: BOCCONI_FACTS_CHECKED_ON,
               about: 'Bocconi Online Test',
+              image: [`/seo/exam-${hub.slug}.png`, `/og/exam-${hub.slug}.png`],
               inLanguage: LOCALE_INFO[locale as Locale].htmlLang,
             }),
           ]}
@@ -156,6 +159,7 @@ export default async function ExamHubPage({ params }: Props) {
         <PracticeClickBeacon subject={hub.slug}>
           <BocconiLanding data={data} hasFullAccess={fullAccess} billingOn={entitlements.enforced} />
         </PracticeClickBeacon>
+        <SeoFigure visual={seoVisualForExam(hub.slug)} className="mt-10 max-w-4xl" />
         <div className="mt-10">
           <CourseCard hubSlug={hub.slug} exam={hub.label} />
         </div>
@@ -212,7 +216,7 @@ export default async function ExamHubPage({ params }: Props) {
             dateModified: hubUpdatedOn(hub.slug, verifiedOn),
             publisherName: SITE.publisher,
             authorName: SITE.publisher,
-            image: `/og/exam-${hub.slug}.png`,
+            image: [`/seo/exam-${hub.slug}.png`, `/og/exam-${hub.slug}.png`],
             inLanguage: contentLang,
           }),
         ]}
@@ -236,6 +240,7 @@ export default async function ExamHubPage({ params }: Props) {
       {content?.translationNote ? <HubTranslationNote content={content} lang={contentLang} /> : null}
       {content ? <HubIntro content={content} lang={contentLang} /> : null}
       <HubEssentials hub={hub} offered={offered} billingOn={billingSettings().enforced} guides={guidesForHub(hub.slug)} />
+      <SeoFigure visual={seoVisualForExam(hub.slug)} className="max-w-4xl" />
       <CourseCard hubSlug={hub.slug} exam={hub.label} />
       {content ? <HubDetailsNote content={content} lang={contentLang} /> : null}
 

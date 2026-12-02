@@ -3,7 +3,7 @@ import { getDb } from '@/lib/db';
 import { assertSameOrigin, fail, ok, readJson, toErrorResponse } from '@/lib/api/http';
 import { callerKey, checkRateLimit } from '@/lib/auth/rate-limit';
 import { requireUser } from '@/lib/auth/session';
-import { PRICE_KEYS, type PriceKey } from '@/lib/billing/plans';
+import { PRICE_KEYS, detectCountryFromHeaders, type PriceKey } from '@/lib/billing/plans';
 import { startHostedCheckout } from '@/lib/billing/checkout-sessions';
 import { LOCALES } from '@/i18n/locales';
 import { BILLING_COPY } from '@/lib/billing/service';
@@ -58,7 +58,11 @@ export async function POST(request: Request) {
       consent: body.consent,
       requestId: body.requestId,
       country: body.country ?? null,
-    }, { origin: new URL(request.url).origin, locale: body.locale });
+    }, {
+      origin: new URL(request.url).origin,
+      locale: body.locale,
+      geoCountry: detectCountryFromHeaders(request.headers),
+    });
     return ok(started);
   } catch (error) {
     return toErrorResponse(error);

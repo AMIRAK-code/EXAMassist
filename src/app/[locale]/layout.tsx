@@ -35,8 +35,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     applicationName: SITE.name,
     // A static file with the logo pack's app icons (192 and 512 px).
     manifest: '/manifest.webmanifest',
-    // Staging and preview deployments must never be indexed.
-    robots: indexingEnabled() ? { index: true, follow: true } : { index: false, follow: false, nocache: true },
+    // Staging and preview deployments must never be indexed; production grants
+    // large image previews for Google Search & Discover.
+    robots: indexingEnabled()
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+            'max-video-preview': -1,
+          },
+        }
+      : { index: false, follow: false, nocache: true },
     // The home page in every language. Pages with their own canonical add
     // their own alternates with languageAlternates(path).
     alternates: languageAlternates('/', locale as Locale),

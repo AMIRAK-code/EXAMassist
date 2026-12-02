@@ -1,6 +1,15 @@
 import type Stripe from 'stripe';
 import { billingSettings } from '@/lib/billing/config';
-import { PRICES, type PlanKey, type PriceKey } from '@/lib/billing/plans';
+import {
+  DEFAULT_REGION,
+  PRICES,
+  allRegionalSalePrices,
+  priceForLookupKey,
+  resolvePrice,
+  type PlanKey,
+  type PriceKey,
+  type PricingRegion,
+} from '@/lib/billing/plans';
 import { PASS_INVOICE_PURPOSE } from '@/lib/billing/store';
 import type { StripeApi } from '@/lib/billing/stripe';
 
@@ -93,20 +102,26 @@ export function stripeInvoice(options: {
   lookupKey?: string;
   purpose?: string | null;
   subscription?: string | null;
+  currency?: string;
+  amount?: number;
 }): Stripe.Invoice {
   const id = options.id ?? 'in_test_1';
   const status = options.status ?? 'open';
   const paidAt = options.paidAt === undefined ? (status === 'paid' ? nowSeconds() - 60 : null) : options.paidAt;
   const paymentIntent = options.paymentIntent === undefined ? `pi_${id}` : options.paymentIntent;
+  const lookupKey = options.lookupKey ?? PRICES.exam_pass.lookupKey;
+  const resolved = priceForLookupKey(lookupKey) ?? PRICES.exam_pass;
+  const amount = options.amount ?? resolved.amount;
+  const currency = options.currency ?? resolved.currency;
   return {
     id,
     object: 'invoice',
     customer: options.customer ?? 'cus_test_1',
     status,
     created: options.created ?? nowSeconds() - 120,
-    currency: 'eur',
-    amount_due: PRICES.exam_pass.amount,
-    amount_paid: status === 'paid' ? PRICES.exam_pass.amount : 0,
+    currency,
+    amount_due: amount,
+    amount_paid: status === 'paid' ? amount : 0,
     status_transitions: { paid_at: paidAt, finalized_at: null, voided_at: null, marked_uncollectible_at: null },
     confirmation_secret: status === 'open' ? { client_secret: `pi_${id}_secret_p`, type: 'payment_intent' } : null,
     payments: {
@@ -122,20 +137,24 @@ export function stripeInvoice(options: {
       ...(options.userId ? { examer_user_id: options.userId } : {}),
       ...(options.examKey ? { exam_key: options.examKey } : {}),
       plan: 'exam_pass',
-      price_lookup_key: options.lookupKey ?? PRICES.exam_pass.lookupKey,
+      price_lookup_key: lookupKey,
     },
   } as unknown as Stripe.Invoice;
 }
 
 /** A Stripe price as prices.list returns it for a lookup key. */
-export function stripePrice(key: PriceKey, overrides: Partial<Stripe.Price> = {}): Stripe.Price {
-  const price = PRICES[key];
+export function stripePrice(
+  key: PriceKey,
+  overrides: Partial<Stripe.Price> = {},
+  region: PricingRegion = DEFAULT_REGION,
+): Stripe.Price {
+  const price = resolvePrice(key, region);
   return {
-    id: `price_${key}`,
+    id: region === 'eur' ? `price_${key}` : `price_${key}_${region}`,
     object: 'price',
     lookup_key: price.lookupKey,
     unit_amount: price.amount,
-    currency: 'eur',
+    currency: price.currency,
     tax_behavior: 'inclusive',
     type: price.interval === 'once' ? 'one_time' : 'recurring',
     recurring: price.interval === 'once' ? null : { interval: price.interval, interval_count: 1 },
@@ -168,7 +187,7 @@ export function fakeStripe(initial: Partial<FakeState> = {}) {
   const state: FakeState = {
     subscriptions: new Map(),
     invoices: new Map(),
-    prices: Object.fromEntries((['exam_pass', 'plus_month', 'plus_year'] as const).map((key) => [PRICES[key].lookupKey, stripePrice(key)])),
+    prices: Object.fromEntries(allRegionalSalePrices().map((def) => [def.lookupKey, stripePrice(def.key, {}, def.region)])),
     customerMetadata: {},
     setupIntents: {},
     nextSubscription: 1,

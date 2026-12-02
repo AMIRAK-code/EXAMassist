@@ -177,4 +177,87 @@ describe('Checkout Sessions', () => {
     expect((await buy(p, 'exam_pass', 'gmat')).url).toContain('cs_test_2');
     expect(p.creates).toHaveLength(2);
   });
+
+  it('prices Indian checkouts in INR, enforces billing-country match against VPN hopping, and records INR pass fulfilment', async () => {
+    const p = provider();
+    // Missing residence confirmation in a lower-priced region is refused.
+    await expect(
+      startHostedCheckout(
+        db,
+        user,
+        { offer: 'exam_pass', examKey: 'digital-sat', consent: true, requestId: 'req-in-1' },
+        { origin: 'https://uniexamer.com', locale: 'en', geoCountry: 'IN' },
+        { settings: ON, stripe: p.stripe },
+      ),
+    ).rejects.toMatchObject({ code: 'country-required', messageKey: 'countryRequired' });
+
+    // VPN mismatch (edge IP in India, declared residence in Germany) is refused.
+    await expect(
+      startHostedCheckout(
+        db,
+        user,
+        { offer: 'exam_pass', examKey: 'digital-sat', consent: true, requestId: 'req-in-2', country: 'DE' },
+        { origin: 'https://uniexamer.com', locale: 'en', geoCountry: 'IN' },
+        { settings: ON, stripe: p.stripe },
+      ),
+    ).rejects.toMatchObject({ code: 'country-mismatch', messageKey: 'countryMismatch' });
+
+    // Genuine Indian learner gets the native ₹899 INR price and required billing address.
+    await startHostedCheckout(
+      db,
+      user,
+      { offer: 'exam_pass', examKey: 'digital-sat', consent: true, requestId: 'req-in-3', country: 'IN' },
+      { origin: 'https://uniexamer.com', locale: 'en', geoCountry: 'IN' },
+      { settings: ON, stripe: p.stripe },
+    );
+    expect(p.creates).toHaveLength(1);
+    expect(p.creates[0]).toMatchObject({
+      billing_address_collection: 'required',
+      line_items: [{ price: 'price_exam_pass_inr', quantity: 1 }],
+      metadata: {
+        pricing_region: 'inr',
+        price_currency: 'inr',
+        price_lookup_key: 'examer_pass_exam_inr_v1',
+        billing_country: 'IN',
+      },
+    });
+
+    const session = p.sessions.get('cs_test_1')!;
+    session.status = 'complete';
+    session.payment_status = 'paid';
+    session.invoice = 'in_inr_1';
+    const invoice = stripeInvoice({
+      id: 'in_inr_1',
+      userId: user.id,
+      customer: 'cus_new',
+      examKey: 'digital-sat',
+      status: 'paid',
+      lookupKey: 'examer_pass_exam_inr_v1',
+      paymentIntent: 'pi_inr_1',
+    });
+    p.base.state.invoices.set(invoice.id, invoice);
+    await deliver(p, 'checkout.session.completed', session);
+    expect(await getPassRow(db, 'in_inr_1')).toMatchObject({
+      status: 'paid',
+      amount: 89900,
+      currency: 'inr',
+      price_lookup_key: 'examer_pass_exam_inr_v1',
+    });
+    expect((await loadEntitlements(db, user.id, { settings: ON })).can('practice', 'digital-sat')).toBe(true);
+  });
+
+  it('never grants a lower regional price when a European visitor submits a foreign country code', async () => {
+    const p = provider();
+    await startHostedCheckout(
+      db,
+      user,
+      { offer: 'plus_month', consent: true, requestId: 'req-eu-spoof', country: 'IN' },
+      { origin: 'https://uniexamer.com', locale: 'en', geoCountry: 'DE' },
+      { settings: ON, stripe: p.stripe },
+    );
+    expect(p.creates[0]).toMatchObject({
+      line_items: [{ price: 'price_plus_month', quantity: 1 }],
+      metadata: { pricing_region: 'eur', price_currency: 'eur', price_lookup_key: 'examer_plus_month_v1' },
+    });
+  });
 });

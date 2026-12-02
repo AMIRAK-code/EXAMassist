@@ -31,10 +31,12 @@ sources.
 - **Pages added or changed:** `npm run seo:indexnow` (or `-- --dry-run` to see
   the list first). It reads the live sitemap and refuses to submit if the key
   file is not live yet.
-- **A guide or exam added, or a title changed:** `npm run seo:og-images`, then
-  commit `public/og/`. `tests/unit/seo-assets.test.ts` fails while a card is
-  missing. A changed image keeps its file name, and X, LinkedIn and WhatsApp
-  cache previews for days, so an old preview can linger.
+- **A guide, course or exam added, renamed or changed:** run `npm run seo:og-images`
+  and `npm run seo:visuals`, then commit `public/og/` and `public/seo/`.
+  `tests/unit/seo-assets.test.ts` fails while any 1200 × 630 share card or
+  1200 × 675 blueprint infographic is missing. A changed image keeps its file
+  name, and X, LinkedIn and WhatsApp cache previews for days, so an old preview
+  can linger.
 
 ## In the owners' accounts (not possible from the code)
 

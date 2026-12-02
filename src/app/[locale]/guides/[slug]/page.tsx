@@ -12,6 +12,8 @@ import { GuideClickBeacon, ViewBeacon } from '@/components/exams/view-beacon';
 import { freeTestPath } from '@/lib/billing/config';
 import { Breadcrumbs, ButtonLink, Callout, Card, Container, PageHeader } from '@/components/ui';
 import { JsonLd, articleSchema, breadcrumbSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { seoVisualForGuide } from '@/lib/seo/visuals';
 import { localizePath, type Locale } from '@/i18n/locales';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -83,7 +85,7 @@ export default async function GuidePage({ params }: Props) {
             dateModified: guide.updatedOn,
             publisherName: SITE.publisher,
             authorName: SITE.publisher,
-            image: `/og/guide-${guide.slug}.png`,
+            image: [`/seo/guide-${guide.slug}.png`, `/og/guide-${guide.slug}.png`],
           }),
         ]}
       />
@@ -131,6 +133,8 @@ export default async function GuidePage({ params }: Props) {
               {` · ${t('readingTime', { minutes: guide.readingMinutes })}`}
             </p>
           </header>
+
+          <SeoFigure visual={seoVisualForGuide(guide.slug)} />
 
           <Markdown source={guide.bodyMd} className="prose-academic font-serif" />
         {guide.samples ? <SampleQuestions set={guide.samples} /> : null}

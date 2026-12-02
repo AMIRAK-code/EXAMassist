@@ -5,7 +5,18 @@ import { countEvent, subjectFor } from '@/lib/analytics/funnel';
 import { assertBillingConfig, type BillingSettings } from './config';
 import { examSaleStatus } from './availability';
 import { loadEntitlements } from './entitlements';
-import { CURRENCY, PLANS, PLAN_COPY, PRICES, isPriceKey, type PriceKey } from './plans';
+import {
+  DEFAULT_REGION,
+  PLANS,
+  PLAN_COPY,
+  PRICES,
+  isPriceKey,
+  normalizeCountryCode,
+  regionForCountry,
+  resolvePrice,
+  type PriceKey,
+  type PricingRegion,
+} from './plans';
 import {
   PASS_INVOICE_PURPOSE,
   eventSeen,
@@ -64,6 +75,8 @@ export const BILLING_COPY = {
   noBillingAccount: 'There is no billing account yet. Choose a plan first.',
   cardNotSaved: 'The new card was not confirmed. Your previous card is unchanged.',
   countryRequired: 'Choose your country, so the right VAT can be applied.',
+  countryMismatch:
+    'Your selected country of residence does not match your connection region. Turn off any VPN or proxy and reload the page.',
   deletionBlocked:
     'Your subscriptions could not be cancelled just now, so the account was not deleted. Please try again in a few minutes.',
   rateLimited: 'Too many tries. Please wait a few minutes.',
@@ -201,8 +214,12 @@ export async function ensureCustomer(db: Db, user: BillingUser, stripe: Pick<Str
  * behaviour or interval differs from plans.ts is refused: the buyer must be
  * charged exactly what the page showed.
  */
-export async function priceIdFor(stripe: Pick<StripeApi, 'prices'>, key: PriceKey): Promise<string> {
-  const wanted = PRICES[key];
+export async function priceIdFor(
+  stripe: Pick<StripeApi, 'prices'>,
+  key: PriceKey,
+  region: PricingRegion = DEFAULT_REGION,
+): Promise<string> {
+  const wanted = resolvePrice(key, region);
   const found = await stripe.prices.list({ lookup_keys: [wanted.lookupKey], active: true, limit: 1 });
   const price = found.data[0];
   if (!price) {
@@ -212,7 +229,7 @@ export async function priceIdFor(stripe: Pick<StripeApi, 'prices'>, key: PriceKe
   const interval = price.recurring?.interval ?? 'once';
   if (
     price.unit_amount !== wanted.amount ||
-    price.currency !== CURRENCY ||
+    price.currency !== wanted.currency ||
     price.tax_behavior !== 'inclusive' ||
     interval !== wanted.interval ||
     (price.recurring?.interval_count ?? 1) !== 1
@@ -302,8 +319,8 @@ export async function startCheckout(
     throw billingError('unknown-exam', 'unknownExam', 400);
   }
   const sourceExam = input.sourceExam && getExamConfig(input.sourceExam) ? input.sourceExam : null;
-  const country = input.country?.trim().toUpperCase() || null;
-  if (settings.automaticTax && !(country && /^[A-Z]{2}$/.test(country))) {
+  const country = normalizeCountryCode(input.country);
+  if (settings.automaticTax && !country) {
     throw billingError('country-required', 'countryRequired', 400);
   }
 
@@ -318,7 +335,8 @@ export async function startCheckout(
     throw billingError('exam-unavailable', 'examUnavailable', 409);
   }
 
-  const context = { user, stripe, settings, now, country, sourceExam, requestId: input.requestId };
+  const region = country ? regionForCountry(country) : DEFAULT_REGION;
+  const context = { user, stripe, settings, now, country, region, sourceExam, requestId: input.requestId };
   return withStripe(() =>
     plan.billing === 'one-time' ? createPass(db, context, input.offer, examKey!) : createSubscription(db, context, input.offer),
   );
@@ -330,13 +348,14 @@ interface CheckoutContext {
   settings: BillingSettings;
   now: Date;
   country: string | null;
+  region: PricingRegion;
   sourceExam: string | null;
   requestId: string;
 }
 
 async function prepareCustomer(db: Db, context: CheckoutContext): Promise<string> {
   const customer = await ensureCustomer(db, context.user, context.stripe, context.now);
-  if (context.settings.automaticTax && context.country) {
+  if (context.country) {
     await context.stripe.customers.update(customer, { address: { country: context.country } });
   }
   return customer;
@@ -344,8 +363,8 @@ async function prepareCustomer(db: Db, context: CheckoutContext): Promise<string
 
 /** Plus, monthly or yearly: a subscription confirmed in the browser. */
 async function createSubscription(db: Db, context: CheckoutContext, offer: PriceKey): Promise<CheckoutStarted> {
-  const { user, stripe, settings, now, sourceExam } = context;
-  const wanted = PRICES[offer];
+  const { user, stripe, settings, now, sourceExam, region } = context;
+  const wanted = resolvePrice(offer, region);
 
   // Going back and forth on the checkout page reuses the subscription that
   // is still waiting for this same price, rather than leaving a trail of them.
@@ -367,12 +386,13 @@ async function createSubscription(db: Db, context: CheckoutContext, offer: Price
   }
 
   const customer = await prepareCustomer(db, context);
-  const price = await priceIdFor(stripe, offer);
+  const price = await priceIdFor(stripe, offer, region);
   const waiverAt = now.toISOString();
   const metadata: Record<string, string> = {
     examer_user_id: user.id,
     plan: wanted.plan,
     price_key: offer,
+    pricing_region: region,
     withdrawal_waiver_at: waiverAt,
     ...(sourceExam ? { source_exam: sourceExam } : {}),
   };
@@ -386,7 +406,7 @@ async function createSubscription(db: Db, context: CheckoutContext, offer: Price
       metadata,
       ...(settings.automaticTax ? { automatic_tax: { enabled: true } } : {}),
     },
-    { idempotencyKey: `examer-sub-${user.id}-${offer}-${context.requestId}` },
+    { idempotencyKey: `examer-sub-${user.id}-${offer}${region === 'eur' ? '' : `-${region}`}-${context.requestId}` },
   );
   await storeSubscription(db, user.id, subscription, {
     syncedAt: subscription.created ?? seconds(now),
@@ -405,13 +425,15 @@ async function createSubscription(db: Db, context: CheckoutContext, offer: Price
  * records the payment (storePass), not here.
  */
 async function createPass(db: Db, context: CheckoutContext, offer: PriceKey, examKey: string): Promise<CheckoutStarted> {
-  const { user, stripe, settings, now, sourceExam } = context;
-  const wanted = PRICES[offer];
+  const { user, stripe, settings, now, sourceExam, region } = context;
+  const wanted = resolvePrice(offer, region);
 
   // Reuse the pass invoice still waiting for this exam (two tabs, a reload),
   // so one learner can never be asked to pay twice for the same exam. Older
   // unpaid ones are voided for the same reason.
-  const pending = (await listPasses(db, user.id)).filter((row) => row.status === 'pending' && row.exam_key === examKey).reverse();
+  const pending = (await listPasses(db, user.id))
+    .filter((row) => row.status === 'pending' && row.exam_key === examKey && row.price_lookup_key === wanted.lookupKey)
+    .reverse();
   for (const row of pending) {
     const current = await stripe.invoices.retrieve(row.stripe_invoice_id, { expand: ['confirmation_secret', 'payments'] });
     const fresh = now.getTime() - new Date(row.created_at).getTime() < PENDING_REUSE_MS;
@@ -429,7 +451,7 @@ async function createPass(db: Db, context: CheckoutContext, offer: PriceKey, exa
   }
 
   const customer = await prepareCustomer(db, context);
-  const price = await priceIdFor(stripe, offer);
+  const price = await priceIdFor(stripe, offer, region);
   const waiverAt = now.toISOString();
   const metadata: Record<string, string> = {
     examer_user_id: user.id,
@@ -437,15 +459,16 @@ async function createPass(db: Db, context: CheckoutContext, offer: PriceKey, exa
     plan: wanted.plan,
     price_key: offer,
     price_lookup_key: wanted.lookupKey,
+    pricing_region: region,
     exam_key: examKey,
     withdrawal_waiver_at: waiverAt,
     ...(sourceExam ? { source_exam: sourceExam } : {}),
   };
-  const key = `examer-pass-${user.id}-${examKey}-${context.requestId}`;
+  const key = `examer-pass-${user.id}-${examKey}${region === 'eur' ? '' : `-${region}`}-${context.requestId}`;
   const draft = await stripe.invoices.create(
     {
       customer,
-      currency: CURRENCY,
+      currency: wanted.currency,
       collection_method: 'charge_automatically',
       auto_advance: false,
       pending_invoice_items_behavior: 'exclude',

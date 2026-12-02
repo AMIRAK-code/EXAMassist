@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
 import { getFormatter, getTranslations } from 'next-intl/server';
 import { redirect } from '@/i18n/navigation';
@@ -13,7 +14,7 @@ import { tutorSettings } from '@/lib/tutor/config';
 import { freeTestPath, pricingPath } from '@/lib/billing/config';
 import { examSaleStatus } from '@/lib/billing/availability';
 import { loadEntitlements } from '@/lib/billing/entitlements';
-import { PRICES } from '@/lib/billing/plans';
+import { pricesForRegion, regionFromHeaders } from '@/lib/billing/plans';
 import { Breadcrumbs, Container } from '@/components/ui';
 import { Onboarding, type OnboardingStep } from './onboarding';
 
@@ -51,7 +52,10 @@ export default async function StartPage({ params }: { params: Promise<{ locale: 
   const t = await getTranslations('practice');
   const tBilling = await getTranslations('billing');
   const format = await getFormatter();
-  const price = (cents: number) => format.number(cents / 100, { style: 'currency', currency: 'EUR' });
+  const region = regionFromHeaders(await headers());
+  const book = pricesForRegion(region);
+  const currencyCode = book.exam_pass.currency.toUpperCase();
+  const price = (cents: number) => format.number(cents / 100, { style: 'currency', currency: currencyCode });
 
   const hub = getHubForConfig(config.examKey);
   // Questions a learner can actually be served (servableSql in human-review.ts).
@@ -111,13 +115,13 @@ export default async function StartPage({ params }: { params: Promise<{ locale: 
         ? t('start.paid.single', {
             plan: tBilling('plans.exam_pass.name'),
             exam: config.shortName,
-            price: price(PRICES.exam_pass.amount),
+            price: price(book.exam_pass.amount),
           })
         : t('start.paid.singleUnavailable', { plan: tBilling('plans.exam_pass.name'), exam: config.shortName }),
       t('start.paid.all', {
         plan: tBilling('plans.plus.name'),
-        monthly: price(PRICES.plus_month.amount),
-        yearly: price(PRICES.plus_year.amount),
+        monthly: price(book.plus_month.amount),
+        yearly: price(book.plus_year.amount),
       }),
       t('start.paid.vat'),
     ],

@@ -1,26 +1,43 @@
-import { useLocale, useTranslations } from 'next-intl';
+import { headers } from 'next/headers';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { Badge, Card } from '@/components/ui';
-import { PRICES, annualSaving, formatPrice } from '@/lib/billing/plans';
+import {
+  DEFAULT_REGION,
+  annualSavingForRegion,
+  formatPrice,
+  pricesForRegion,
+  regionFromHeaders,
+} from '@/lib/billing/plans';
+import { isSharedRender } from '@/lib/seo/static-pages';
+import { RegionalPriceHydrator } from './regional-price-hydrator';
 
 /**
- * The two plans on sale, side by side, for exam pages that sell them: the
- * Single Exam Pass (paid once, six months, one exam) and Plus (monthly or
- * yearly, every exam, the full yearly charge shown). Prices come from
- * plans.ts and words from the `billing` catalogue, so they always match the
- * pricing page and the checkout.
+ * The two plans on sale, side by side, for exam and results pages. Dynamic
+ * renders read the visitor's pricing region straight from request headers;
+ * static snapshots render EUR and hydrate non-EUR regional prices on mount.
  */
-export function PlanSummaryCards({ className }: { className?: string }) {
-  const t = useTranslations('billing');
-  const locale = useLocale();
-  const price = (cents: number) => formatPrice(cents, locale);
-  const saving = annualSaving();
+export async function PlanSummaryCards({ className }: { className?: string }) {
+  const [t, locale, reqHeaders] = await Promise.all([
+    getTranslations('billing'),
+    getLocale(),
+    headers().catch(() => null),
+  ]);
+  const shared = reqHeaders ? isSharedRender(reqHeaders) : false;
+  const region = !reqHeaders || shared ? DEFAULT_REGION : regionFromHeaders(reqHeaders);
+  const book = pricesForRegion(region);
+  const price = (cents: number) => formatPrice(cents, locale, book.exam_pass.currency);
+  const saving = annualSavingForRegion(region);
+
   return (
     <div className={className}>
+      {shared ? <RegionalPriceHydrator locale={locale} /> : null}
       <ul className="grid max-w-3xl gap-4 sm:grid-cols-2" aria-label={t('pricing.eyebrow')}>
         <Card as="li" padding="lg" className="border-2 border-accent">
           <h3 className="font-heading text-xl font-semibold">{t('plans.exam_pass.name')}</h3>
           <p className="mt-3">
-            <span className="font-heading text-4xl font-semibold tracking-tight">{price(PRICES.exam_pass.amount)}</span>
+            <span data-regional-price="exam_pass" className="font-heading text-4xl font-semibold tracking-tight">
+              {price(book.exam_pass.amount)}
+            </span>
             <span className="text-ink-muted"> {t('pricing.pass.once')}</span>
           </p>
           <p className="mt-1 text-sm text-ink-muted">{t('pricing.pass.term')}</p>
@@ -31,11 +48,15 @@ export function PlanSummaryCards({ className }: { className?: string }) {
             <Badge tone="accent">{t('pricing.plus.badge')}</Badge>
           </div>
           <p className="mt-3">
-            <span className="font-heading text-4xl font-semibold tracking-tight">{price(PRICES.plus_month.amount)}</span>
+            <span data-regional-price="plus_month" className="font-heading text-4xl font-semibold tracking-tight">
+              {price(book.plus_month.amount)}
+            </span>
             <span className="text-ink-muted"> {t('pricing.perMonth')}</span>
           </p>
           <p className="mt-1">
-            <span className="font-heading text-2xl font-semibold tracking-tight">{price(PRICES.plus_year.amount)}</span>
+            <span data-regional-price="plus_year" className="font-heading text-2xl font-semibold tracking-tight">
+              {price(book.plus_year.amount)}
+            </span>
             <span className="text-ink-muted"> {t('pricing.perYear')}</span>
           </p>
           <p className="mt-1 text-sm text-ink-muted">{t('pricing.plus.yearlySaving', { percent: saving.percent })}</p>

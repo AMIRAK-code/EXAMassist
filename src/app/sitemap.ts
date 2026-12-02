@@ -7,6 +7,7 @@ import { absoluteUrl, indexingEnabled } from '@/lib/site';
 import { listGuides } from '@/lib/content/guides';
 import { courseLessons, coursePath, courseUpdatedOn, isCanonicalLesson, lessonPath, listCourses } from '@/lib/courses/catalogue';
 import { PAGE_DATES } from '@/lib/content/page-dates';
+import { pageSeoImagePaths } from '@/lib/seo/visuals';
 import { contentLocales, languageAlternates } from '@/i18n/alternates';
 
 /**
@@ -98,11 +99,13 @@ function inEveryLanguage(entry: Entry): Entry[] {
 }
 
 function page(path: string, date: string | undefined, changeFrequency: Entry['changeFrequency'], priority: number): Entry {
+  const images = pageSeoImagePaths(path).map(absoluteUrl);
   return {
     url: absoluteUrl(path),
     ...(date ? { lastModified: new Date(`${date}T00:00:00Z`) } : {}),
     changeFrequency,
     priority,
+    ...(images.length > 0 ? { images } : {}),
   };
 }
 

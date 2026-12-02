@@ -7,6 +7,8 @@ import { shareImages, SITE, siteUrl } from '@/lib/site';
 import { pageTitle } from '@/lib/seo/title';
 import { Breadcrumbs, Card, Container, PageHeader } from '@/components/ui';
 import { JsonLd, breadcrumbSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { DIRECTORY_VISUALS } from '@/lib/seo/visuals';
 import { pageAlternates } from '@/i18n/alternates';
 import { localizePath, type Locale } from '@/i18n/locales';
 
@@ -84,6 +86,7 @@ export default async function GuidesPage({ params }: Props) {
       </ul>
 
       <p className="mt-8 max-w-2xl text-ink-muted">{t('index.meta.description')}</p>
+      <SeoFigure visual={DIRECTORY_VISUALS.guides} className="mt-10 max-w-4xl" />
     </Container>
   );
 }
