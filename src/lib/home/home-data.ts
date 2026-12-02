@@ -2,8 +2,8 @@ import type { Db } from '@/lib/db';
 import type { Blueprint, ExamConfig } from '@/lib/assessment/types';
 import { getPool } from '@/lib/content/repository';
 import { availabilityFromPool, type BlueprintAvailability } from '@/lib/attempts/availability';
-import { homepageSampleFor } from '@/lib/content/public-samples';
-import { loadSampleView, type SampleView } from '@/lib/content/sample-view';
+import { homepageSampleFor, homepageSamplesFor } from '@/lib/content/public-samples';
+import { loadSampleView, loadSampleViews, type SampleView } from '@/lib/content/sample-view';
 import { listHubs, requireExamConfig, type ExamHub } from '@/lib/exams/registry';
 import type { FormatStatus } from '@/components/ui';
 import { formatLabel } from '@/lib/exams/format-labels';
@@ -244,6 +244,11 @@ export async function buildHomeData(db: Db, now = new Date(), locale = 'en'): Pr
 export async function initialSample(db: Db, hubSlug: string): Promise<SampleView | null> {
   const sample = homepageSampleFor(hubSlug);
   return sample ? (await loadSampleView(db, sample)) : null;
+}
+
+/** All homepage sample questions for one exam hub (e.g. CEnT-S multi-section showcase). */
+export async function initialSamples(db: Db, hubSlug: string): Promise<SampleView[]> {
+  return loadSampleViews(db, homepageSamplesFor(hubSlug));
 }
 
 export interface SourceExample {

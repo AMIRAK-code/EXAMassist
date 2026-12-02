@@ -5,7 +5,7 @@ import { getFormatter, getLocale, getTranslations } from 'next-intl/server';
 import { getDb } from '@/lib/db';
 import { googleSiteVerification, indexingEnabled, shareImages, SITE, siteUrl } from '@/lib/site';
 import { getHub, listHubs } from '@/lib/exams/registry';
-import { buildHomeData, initialSample, sourceExample, type MatrixRow } from '@/lib/home/home-data';
+import { buildHomeData, initialSamples, sourceExample, type MatrixRow } from '@/lib/home/home-data';
 import { ExamPreview } from '@/components/home/exam-preview';
 import { EditorialLine } from '@/components/site/editorial-line';
 import { HumanSupport } from '@/components/site/human-support';
@@ -112,7 +112,8 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
   const hubSlug = query.exam && getHub(query.exam) ? query.exam : DEFAULT_HUB;
 
   const home = (await buildHomeData(db, new Date(), await getLocale()));
-  const sample = (await initialSample(db, hubSlug));
+  const sampleList = (await initialSamples(db, hubSlug));
+  const sample = sampleList[0] ?? null;
   const source = sourceExample();
   const asOf = format.dateTime(new Date(home.asOf), DATE);
   const formatList = (keys: string[]) => keys.map((key) => t(`formats.columns.${key}`)).join(', ');
@@ -150,6 +151,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
             choices={home.choices}
             initialHub={hubSlug}
             initialSample={sample}
+            initialSamples={sampleList}
             intro={
               <>
                 <p className="eyebrow">{t('hero.eyebrow', { exams: listHubs().map((h) => h.label).join(' · ') })}</p>

@@ -1,0 +1,632 @@
+{
+  "crumbs": {
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "studyPlan": "Plan d’étude",
+    "notebook": "Carnet d’erreurs",
+    "progress": "Progrès et préparation",
+    "adjust": "Ajuster"
+  },
+  "why": "Motif : {reason}",
+  "kind": {
+    "new": "Nouvelles questions uniquement",
+    "mixed": "Nouvelles questions uniquement",
+    "revision": "Révision : peut répéter des questions",
+    "review": "Révision : répète les questions manquées",
+    "timed": "Chronométré"
+  },
+  "dashboard": {
+    "meta": {
+      "title": "Votre tableau de bord",
+      "description": "Vos sessions non terminées, les prochaines étapes à travailler et votre précision par matière."
+    },
+    "title": "Votre tableau de bord",
+    "lead": "Calculé à partir de vos propres réponses. Aucun élément ici ne prédit un score.",
+    "unknownExamShowing": "Ce lien désignait un examen que nous ne proposons pas ; cet affichage présente donc votre entraînement pour {exam}.",
+    "unknownExam": "Ce lien désignait un examen que nous ne proposons pas.",
+    "doesNotTitle": "Ce que cette page ne fait pas",
+    "doesNot": "Elle ne prédit pas de score, ne vous situe pas dans un centile et n’estime pas vos chances d’admission. Chaque chiffre ci-dessus correspond uniquement au décompte de vos propres réponses.",
+    "practise": "S’entraîner à {exam}",
+    "chooseTitle": "Choisissez un examen pour commencer",
+    "chooseLead": "Cette page suit ensuite l’examen sur lequel vous vous entraînez, et vous pouvez changer d’examen ici à tout moment.",
+    "startPractising": "Commencer l’entraînement",
+    "examGuide": "Guide de l’examen",
+    "otherTitle": "Vous préparez un autre examen ?",
+    "otherLead": "Ouvrez un autre examen ici. Cela ne modifie pas l’examen que vous avez défini comme objectif.",
+    "nextStep": "Votre prochaine étape",
+    "alsoWorthDoing": "Également recommandé",
+    "error": {
+      "title": "Impossible de charger votre tableau de bord",
+      "body": "Une erreur est survenue lors de la lecture de votre historique d’entraînement. Veuillez réessayer dans un moment.",
+      "retry": "Réessayer",
+      "chooseExam": "Choisir un examen pour s’entraîner"
+    },
+    "guest": {
+      "text": "En tant qu’invité, ce navigateur conserve votre progression jusqu’au {until}. Passé cette date, ce navigateur ne pourra plus l’ouvrir. Créez un compte pour la conserver.",
+      "endsSoon": "Votre accès invité se termine bientôt",
+      "keep": "Conserver votre progression"
+    },
+    "unfinished": {
+      "title": "Reprendre là où vous vous êtes arrêté",
+      "section": "Section {part} sur {parts}",
+      "question": "Question {question} sur {questions}",
+      "answered": "Questions répondues : {count}",
+      "underAMinute": "moins d’une minute restante",
+      "minutesLeft": "Il reste {minutes} min",
+      "continue": "Continuer",
+      "clockRuns": "Le chronomètre continue de tourner pendant votre absence, comme lors du véritable examen."
+    },
+    "switcher": {
+      "label": "Examens sur votre tableau de bord",
+      "target": "objectif"
+    },
+    "summary": {
+      "label": "Vos statistiques",
+      "scored": "Questions comptabilisées",
+      "across": "sur {count, plural, one {# session terminée} other {# sessions terminées}}",
+      "correct": "Réponses correctes",
+      "correctShare": "{percent} de l’ensemble des questions qui vous ont été présentées",
+      "noneScored": "Aucune question comptabilisée pour l’instant",
+      "due": "Erreurs à revoir dès maintenant",
+      "comingLater": "{count, plural, one {# autre revient} other {# autres reviennent}} plus tard.",
+      "comingLaterOn": "{count, plural, one {# autre revient} other {# autres reviennent}} plus tard, la prochaine le {date}.",
+      "dueInterval": "Les questions manquées réapparaissent après un court intervalle.",
+      "nothingWaiting": "Rien en attente. Les questions manquées reviennent le lendemain de votre erreur.",
+      "openNotebook": "Ouvrir le carnet d’erreurs"
+    },
+    "topics": {
+      "title": "Précision par matière",
+      "lead": "Toutes les matières de {exam}, y compris celles que vous n’avez pas encore pratiquées. Un indicateur chiffré nécessite au moins {min} questions comptabilisées ; en deçà, seuls les effectifs sont affichés. Ouvrez une matière pour en voir les compétences.",
+      "notPractised": "Pas encore pratiqué",
+      "figure": "{percent} · Bonnes réponses : {correct} sur {scored}",
+      "figureTooFew": "Bonnes réponses : {correct} sur {scored} · trop peu de réponses pour un pourcentage",
+      "summary": "{skills, plural, one {# compétence} other {# compétences}} · {reviewed, plural, one {# question validée} other {# questions validées}} dans la banque",
+      "caption": "Compétences en {topic}",
+      "skill": "Compétence",
+      "inBank": "Dans la banque",
+      "scored": "Comptabilisées",
+      "correct": "Correctes",
+      "practise": "S’entraîner à {topic}"
+    },
+    "recent": {
+      "title": "Sessions récentes",
+      "noResult": "Aucun résultat enregistré",
+      "outcome": "Correctes : {correct}, fausses : {wrong}, sans réponse : {blank} sur {total}",
+      "retry": "Réessayer",
+      "status": {
+        "submitted": "Terminée",
+        "expired": "Temps écoulé",
+        "abandoned": "Abandonnée"
+      },
+      "seeResults": "Voir les résultats"
+    },
+    "noHistory": {
+      "title": "Aucune session {exam} terminée pour l’instant",
+      "continue": "Continuer votre session",
+      "start": "Commencer l’entraînement à {exam}",
+      "leadContinuing": "Terminez la session commencée afin que cette page affiche votre précision par matière, vos erreurs et ce qu’il convient de travailler ensuite, le tout calculé à partir de vos propres réponses.",
+      "lead": "Une fois une session terminée, cette page affiche votre précision par matière, vos erreurs et ce qu’il convient de travailler ensuite, le tout calculé à partir de vos propres réponses."
+    },
+    "emptyBank": {
+      "title": "Aucune question validée pour {exam} à pratiquer pour l’instant",
+      "lead": "Les questions de cet examen sont encore en cours de vérification, il n’y a donc rien à lancer. Seules les questions ayant passé la relecture sont proposées.",
+      "guide": "Lire le guide du format et de la notation"
+    }
+  },
+  "steps": {
+    "getStarted": {
+      "title": "Faire une courte session pour déterminer votre point de départ",
+      "because": "Vous n’avez encore répondu à aucune question pour cet examen, il n’y a donc aucune donnée sur laquelle fonder des conseils.",
+      "action": "Commencer l’entraînement"
+    },
+    "dueReview": {
+      "title": "Revoir {count, plural, one {# question manquée} other {# questions manquées}}",
+      "because": "Les questions manquées reviennent après un court intervalle, moment où leur révision est la plus profitable.",
+      "action": "Ouvrir le carnet d’erreurs"
+    },
+    "weakSkill": {
+      "title": "Travailler {skill}",
+      "because": "Vous avez répondu à {count, plural, one {# question rattachée} other {# questions rattachées}} à cette compétence et en avez réussi {correct} ({accuracy, number, percent}).",
+      "action": "S’entraîner sur cette compétence"
+    },
+    "slowSkill": {
+      "title": "Travailler votre rythme en {skill}",
+      "because": "Votre précision ici est de {accuracy, number, percent}, mais votre temps médian est de {seconds} secondes par question. Le problème ne vient pas de la précision, mais de la vitesse.",
+      "action": "S’entraîner en temps limité"
+    },
+    "untouchedDomain": {
+      "title": "Essayer {topic}",
+      "because": "Vous n’avez encore répondu à aucune question dans cette matière, ce qui laisse une zone d’ombre dans votre profil.",
+      "action": "S’entraîner sur cette matière"
+    },
+    "needsMoreData": {
+      "title": "Répondre à quelques questions supplémentaires avant de tirer des conclusions",
+      "because": "{count} de vos compétences comptent moins de {min} réponses, ce qui est insuffisant pour distinguer une faiblesse réelle d’un jour sans.",
+      "action": "S’entraîner davantage"
+    },
+    "broader": {
+      "label": "S’entraîner sur l’ensemble de {topic}",
+      "because": "Cette compétence ne comporte que {inSkill, plural, one {# question validée} other {# questions validées}}, l’exercice est donc court ; sa matière en compte {inTopic}."
+    }
+  },
+  "readiness": {
+    "band": {
+      "insufficient": "Données encore insuffisantes",
+      "early": "Initial",
+      "developing": "En progression",
+      "consistent": "Régulier",
+      "strong": "Solide"
+    },
+    "display": {
+      "percent": "{value, number, percent}",
+      "correctOf": "Bonnes réponses : {correct} sur {total}",
+      "notMeasurable": "Non mesurable",
+      "timedAnswers": "{count, plural, one {# réponse chronométrée} other {# réponses chronométrées}}",
+      "timingUnreliable": "Chronométrage non fiable",
+      "paceRatio": "{ratio, number, ::.00}× le rythme de l’examen",
+      "topicsCovered": "{covered} sur {total} matières",
+      "questions": "{count, plural, one {# question} other {# questions}}",
+      "sessionsOf": "{count} sur {min} sessions",
+      "spread": "±{points} points entre les sessions"
+    },
+    "signal": {
+      "accuracy": {
+        "label": "Précision",
+        "basisRaw": "Bonnes réponses : {correct} sur {scored} questions présentées, sur l’ensemble des matières pratiquées.",
+        "basisWeighted": "Votre précision dans chaque matière, pondérée selon la part officielle publiée par {publisher} pour cette matière, sur les {share, number, percent} de l’examen que vous avez pratiqués.",
+        "capNote": "En dessous de {usable} réponses, cet indicateur ne peut dépasser le niveau {band}.",
+        "basisTooFew": "Un pourcentage devient significatif à partir de {min} réponses ; vous en avez {count}."
+      },
+      "pace": {
+        "label": "Rythme",
+        "basisNoPace": "{publisher} ne publie pas assez d’informations pour établir un rythme par question pour cet examen, toute comparaison est donc impossible.",
+        "basisTooFew": "Le rythme est mesuré à partir d’au moins {min} réponses avec un temps enregistré ; vous en avez {count}.",
+        "basisUnreliable": "Votre temps médian est inférieur à {seconds} secondes par question, soit plus rapide que le temps nécessaire pour lire une question ; ce chronométrage est donc considéré comme non fiable plutôt que comme de la rapidité.",
+        "basis": "L’examen accorde environ {pace} secondes par question. Votre médiane sur {count} réponses chronométrées est de {median} secondes."
+      },
+      "coverage": {
+        "label": "Couverture des matières",
+        "basis": "Matières du programme officiel de l’examen dans lesquelles vous avez répondu à au moins {min} questions.",
+        "touchedOnly": "{count, plural, one {# autre matière compte} other {# autres matières comptent}} moins de réponses que cela."
+      },
+      "volume": {
+        "label": "Volume de preuves",
+        "basis": "En dessous de {min} réponses, un pourcentage relève du bruit statistique ; nous considérons {usable}+ comme un échantillon exploitable de votre travail."
+      },
+      "consistency": {
+        "label": "Régularité",
+        "basisTooFew": "La régularité compare au moins {min} sessions de {answers} réponses ou plus ; vous en avez {count}.",
+        "basis": "Amplitude de variation de votre précision entre vos {count} dernières sessions de {answers} réponses ou plus. Un écart important indique généralement que la répartition des matières détermine le résultat, et non votre niveau."
+      }
+    },
+    "timing": {
+      "allUntimed": "Toutes ces questions ont été traitées en entraînement non chronométré, sans contrainte de temps.",
+      "someUntimed": "{count} sur {total} de ces questions ont été traitées en entraînement non chronométré, sans contrainte de temps.",
+      "missing": "{count, plural, one {# réponse ne disposait d’aucun temps enregistré et a été écartée.} other {# réponses ne disposaient d’aucun temps enregistré et ont été écartées.}}"
+    },
+    "overall": {
+      "insufficient": "Vous avez répondu à {count, plural, one {# question} other {# questions}} pour cet examen. C’est insuffisant pour évaluer votre niveau de préparation — répondez à au moins {min} questions pour que cela devienne significatif.",
+      "weighted": "Sur l’ensemble des matières pratiquées, votre taux de réussite est de {accuracy, number, percent}, pondéré selon les coefficients officiels de l’examen. Cela décrit votre travail sur nos questions, et non une prédiction de votre score à l’examen.",
+      "unweighted": "Sur l’ensemble des matières pratiquées, votre taux de réussite est de {accuracy, number, percent}. Cela décrit votre travail sur nos questions, et non une prédiction de votre score à l’examen."
+    },
+    "projection": {
+      "condition": {
+        "noCalculator": "sans calculatrice",
+        "minutes": "{minutes} minutes",
+        "noGoingBack": "sans retour en arrière"
+      },
+      "methodBocconi": "Votre précision sur les questions tentées ({accuracy, number, percent}) et votre taux d’omission ({omission, number, percent}) appliqués à l’épreuve officielle de {items} questions, notée selon la règle publiée par Bocconi : +{correct} bonne réponse, {blank} sans réponse, {wrong} mauvaise réponse.",
+      "methodPublished": "Votre précision sur les questions tentées ({accuracy, number, percent}) et votre taux d’omission ({omission, number, percent}) appliqués à l’épreuve officielle de {items} questions, notée selon la règle publiée par {publisher} : +{correct} bonne réponse, {blank} sans réponse, {wrong} mauvaise réponse.",
+      "methodConverted": "Votre précision sur les questions tentées ({accuracy, number, percent}) et votre taux d’omission ({omission, number, percent}) appliqués à l’épreuve officielle de {items} questions, notée selon la règle publiée par {publisher} : +{correct} bonne réponse, {blank} sans réponse, {wrong} mauvaise réponse, puis convertie sur l’échelle officielle ({scale}) telle que publiée.",
+      "assumeDifficulty": "Cela suppose que nos questions soient aussi difficiles que les vraies. Leur difficulté relève de notre appréciation éditoriale et n’est pas étalonnée sur des données de candidats.",
+      "assumeConditions": "Cela suppose que vous répondiez dans les mêmes conditions : {conditions}.",
+      "assumeBocconiPenalty": "Cela pénalise chaque mauvaise réponse à hauteur de {wrong} et ignore la pénalité plus importante de −0,33 que Bocconi applique à certaines questions ; une épreuve réelle pourrait donc donner un score légèrement inférieur.",
+      "assumeArithmetic": "Il s’agit d’un calcul arithmétique fondé sur votre entraînement, et non d’une prédiction pour le jour de l’épreuve.",
+      "scoreLabelScale": "Score projeté ({scale})",
+      "scoreLabelRaw": "Score brut projeté"
+    },
+    "target": {
+      "stated": "{target} sur l’échelle {scale} ({min}–{max})",
+      "explanationConverted": "{publisher} publie intégralement les règles de notation de cet examen — un nombre fixe de questions de même valeur, une pénalité officielle pour toute réponse fausse et une table de conversion officielle vers le score final — ce qui permet de traduire votre objectif en calcul exact plutôt qu’en estimation. La projection ci-dessous applique votre propre précision d’entraînement au format officiel.",
+      "explanationPenalty": "{publisher} publie intégralement les règles de notation de cet examen — chaque question a la même valeur et la pénalité pour toute réponse fausse est officielle — ce qui permet de traduire votre objectif en calcul exact plutôt qu’en estimation. La projection ci-dessous applique votre propre précision d’entraînement au format officiel.",
+      "explanationNone": "Nous ne pouvons pas vous indiquer si votre entraînement équivaut à {target}. {publisher} ne publie pas la manière dont un score brut devient un score {scale}. Quiconque vous donne un chiffre précis procède à une estimation. Ce que nous pouvons vous montrer, c’est votre travail réel : votre précision dans chaque matière officielle et votre adéquation au rythme de l’épreuve.",
+      "explanationNoneSat": "Nous ne pouvons pas vous indiquer si votre entraînement équivaut à {target}. {publisher} ne publie pas la manière dont un score brut devient un score {scale}, et précise que deux candidats répondant correctement au même nombre de questions peuvent recevoir des scores de section différents. Quiconque vous donne un chiffre précis procède à une estimation. Ce que nous pouvons vous montrer, c’est votre travail réel : votre précision dans chaque matière officielle et votre adéquation au rythme de l’épreuve."
+    },
+    "limitations": {
+      "smallSample": "Ce résultat repose sur {count, plural, one {# réponse} other {# réponses}}, ce qui constitue un petit échantillon. Considérez-le comme une indication, et non comme une mesure fiable.",
+      "difficulty": "Chaque chiffre ici provient de vos réponses à nos propres questions. Leur difficulté relève de notre appréciation éditoriale et n’est pas étalonnée sur des données de candidats.",
+      "noPercentiles": "Nous ne communiquons pas de centiles et n’estimons aucune probabilité d’admission.",
+      "unverified": "{count, plural, one {# règle} other {# règles}} de cet examen n’ayant pas pu être vérifiée auprès d’une source officielle, certaines modalités d’entraînement fidèles à l’examen sont désactivées."
+    }
+  },
+  "suggestions": {
+    "repeatAll": "Toutes les {all} questions validées disponibles ici vous ont déjà été présentées ; cette session les répète donc.",
+    "repeatSome": "Seules {unseen} des {all} questions validées ici sont nouvelles pour vous ; cette session en répète donc certaines.",
+    "more": {
+      "title": "Répondre à davantage de questions",
+      "titleNew": "Répondre à davantage de questions inédites",
+      "why": "Encore {count} réponses et les mesures ci-dessus commenceront à prendre tout leur sens."
+    },
+    "review": {
+      "title": "Revoir {count, plural, one {# question manquée} other {# questions manquées}}",
+      "why": "Questions auxquelles vous avez mal répondu ou que vous avez laissées sans réponse, reposées intentionnellement. Une nouvelle tentative ne compte pas dans les mesures ci-dessus."
+    },
+    "untouched": {
+      "title": "S’entraîner à {topic}",
+      "why": "Vous n’avez encore répondu à rien dans cette matière, qui reste donc un angle mort dans tout ce qui figure ci-dessus."
+    },
+    "weak": {
+      "title": "Travailler {topic}",
+      "why": "Votre matière la plus faible disposant d’assez de réponses pour agir : {accuracy, number, percent} sur {answered}."
+    },
+    "timed": {
+      "title": "S’entraîner contre la montre",
+      "why": "Votre temps médian est de {ratio, number, ::.00}× le rythme de l’examen. Le format {format} se déroule en temps limité.",
+      "action": "Choisir un format chronométré"
+    }
+  },
+  "suggestionsList": {
+    "title": "Suggestions",
+    "description": "Ce qui pourrait vous aider ensuite, à partir des questions disponibles maintenant. Ce sont des suggestions, et non des mesures.",
+    "none": "Rien à suggérer pour le moment au-delà des sessions de votre plan.",
+    "start": "Lancer {count, plural, one {# question} other {# questions}}",
+    "planLink": "Votre plan daté"
+  },
+  "plan": {
+    "label": {
+      "review": "Revoir les questions manquées",
+      "mixed": "Entraînement mixte, nouvelles questions",
+      "new": "{topic}, nouvelles questions",
+      "revision": "{topic}, révision",
+      "mixedRevision": "Révision mixte"
+    },
+    "reason": {
+      "carried": "Reporté d’une session manquée.",
+      "judged": "{accuracy, number, percent} de bonnes réponses sur {count} réponses.",
+      "notAttempted": "Pas encore tenté.",
+      "tooFew": "Trop peu de réponses pour l’instant pour juger.",
+      "thinSkill": "{skill} ne compte que {count, plural, one {# question validée} other {# questions validées}}, sa matière est donc pratiquée à la place.",
+      "review": "{count, plural, one {# question manquée peut être reposée.} other {# questions manquées peuvent être reposées.}} Cela les répète intentionnellement.",
+      "mixed": "Pas encore assez de vos propres réponses pour isoler une matière.",
+      "mixedRevision": "La plupart de ces questions vous ont déjà été présentées, cette session permet donc de les réviser.",
+      "revisionAllSeen": "Vous avez déjà vu toutes les questions ici, cette session permet donc de réviser celles que vous avez vues.",
+      "revisionSomeNew": "{count, plural, one {Seule # question ici est nouvelle pour vous} other {Seules # questions ici sont nouvelles pour vous}}, cette session permet donc de réviser celles que vous avez déjà vues."
+    },
+    "openPlan": "Ouvrir votre plan"
+  },
+  "planParts": {
+    "size": "{questions} questions · {minutes} min",
+    "completed": "Terminée avec {answered, plural, one {# question traitée} other {# questions traitées}}.",
+    "completedOf": "Terminée avec {answered, plural, one {# question traitée} other {# questions traitées}} sur les {planned} prévues.",
+    "week": "Semaine {week}",
+    "weekRange": "Du {from} au {to} · {minutes} min",
+    "state": {
+      "planned": "Planifiée",
+      "completed": "Terminée",
+      "missed": "Manquée",
+      "skipped": "Ignorée"
+    },
+    "stateExplained": {
+      "planned": "Planifiée, et sa journée n’est pas encore terminée.",
+      "completed": "Vous avez terminé une session correspondante et répondu à au moins {min} de ses questions, ou à toutes si le nombre prévu est inférieur. C’est le critère pour la valider, et non l’indication que toutes les questions ont reçu une réponse : chacune indique le nombre de réponses fournies. Ouvrir une session ne suffit pas, et une session de nouvelles questions ne compte que si elle a été lancée avec de nouvelles questions uniquement, comme le fait le bouton Commencer.",
+      "missed": "Sa date est échue dans tous les fuseaux horaires : à partir de 12 h 00 UTC le lendemain (13 h 00 en Italie en hiver, 14 h 00 en été). Là où vous vous trouvez, cela se situe entre minuit suivant sa date et environ un jour plus tard, jamais plus tôt. Vous pouvez toujours l’effectuer jusqu’à ce que vous ajustiez votre plan, ce qui l’enregistre comme manquée.",
+      "skipped": "Vous avez choisi de l’ignorer. Elle reste dans votre plan comme ignorée."
+    },
+    "inputs": {
+      "date": "Date de l’examen",
+      "optional": "(facultatif)",
+      "weekly": "Temps par semaine",
+      "minutesOption": "{minutes} minutes ({hours} heures)",
+      "weeklyHint": "Les sessions durent {minutes} minutes, ce qui détermine combien vous en obtenez chaque semaine."
+    },
+    "dateConflict": {
+      "title": "Quelle est la date de votre examen {exam} ?",
+      "lead": "Nous en avons trouvé deux et avons conservé les deux plutôt que de choisir à votre place.",
+      "legend": "Choisissez la date de votre examen",
+      "fromGoal": "{date}, issue de votre objectif",
+      "fromEarlier": "{date}, issue de votre plan précédent",
+      "untilChosen": "En attendant votre choix, la date issue de votre objectif est utilisée."
+    }
+  },
+  "planning": {
+    "viewsLabel": "Vues du plan d’étude",
+    "views": {
+      "plan": "Plan",
+      "progress": "Progrès et préparation",
+      "scores": "Scores d’entraînement officiel"
+    },
+    "examsLabel": "Examens dans votre plan d’étude",
+    "notices": {
+      "planCreated": "Votre plan est enregistré. Il ne change que lorsque vous l’ajustez.",
+      "planAdjusted": "La suite de votre plan est ajustée. Les sessions terminées, ignorées et manquées sont conservées telles quelles.",
+      "planEnded": "Ce plan est terminé. Ses sessions sont conservées dans votre exportation de données.",
+      "planExists": "Vous avez déjà un plan pour cet examen, affiché ci-dessous.",
+      "planChanged": "Votre plan ou votre entraînement a changé depuis la création de cet aperçu, rien n’a donc été appliqué. Voici l’aperçu tel qu’il est maintenant.",
+      "noPlan": "Ce plan n’est plus actif.",
+      "nothingToPlan": "Il n’y a pas encore de questions validées à planifier pour cet examen.",
+      "invalidPlanInput": "Rien n’a été enregistré : choisissez un temps hebdomadaire dans la liste et une date d’examen postérieure à aujourd’hui (ou aucune).",
+      "sessionSkipped": "Session ignorée. Elle reste dans votre plan comme ignorée.",
+      "sessionClosed": "Cette session est déjà terminée, ignorée ou enregistrée comme manquée.",
+      "notEnoughNew": "Il reste trop peu de questions que vous n’avez pas encore vues pour cette session. Ajustez votre plan pour la transformer en révision, ou ignorez-la.",
+      "insufficientContent": "Il n’y a pas assez de questions validées disponibles pour cette session pour le moment.",
+      "nothingToReview": "Il n’y a aucune question manquée à reposer pour le moment : vous y avez répondu correctement depuis, ou elles sont en attente de révision.",
+      "rateLimited": "Trop de sessions ont été lancées en peu de temps. Réessayez dans quelques minutes.",
+      "dateChosen": "Date de l’examen enregistrée. C’est désormais la seule date pour cet examen."
+    }
+  },
+  "studyPlan": {
+    "meta": {
+      "title": "Votre programme d’étude",
+      "description": "Un programme d’entraînement daté, établi à partir de vos propres réponses et des questions disponibles."
+    },
+    "noExamTitle": "Aucun examen sélectionné pour l’instant",
+    "chooseExam": "Choisir un examen",
+    "noExamLead": "Sélectionnez l’épreuve que vous préparez : cette page organisera les prochaines semaines à partir des questions disponibles et de vos propres résultats.",
+    "setup": {
+      "title": "Créer un programme",
+      "preview": "Aperçu avec ces paramètres",
+      "previewTitle": "Le programme que cela donnerait",
+      "dateNotAfterToday": "Cette date n’est pas postérieure à aujourd’hui ; l’aperçu n’utilise donc aucune date d’examen.",
+      "datePassed": "Votre date d’examen, le {date}, est dépassée ; l’aperçu n’en utilise donc aucune.",
+      "dateHintEarlier": "Préremplie depuis votre précédent programme d’étude, qui n’était associé à aucun examen. Effacez-la s’il ne s’agit pas de votre date pour l’examen {exam}.",
+      "dateHint": "Votre unique date pour cet examen, partagée avec votre objectif. Laissez ce champ vide pour un programme sur six semaines.",
+      "nothingTitle": "Rien à planifier pour l’instant",
+      "nothingLead": "Il n’y a pas encore de questions révisées à planifier pour {exam}.",
+      "slotsLeftFree": "{planned} des {slots} séances permises par votre emploi du temps sont planifiées. Les autres restent libres : il n’y a pas assez de questions révisées pour {exam} pour revoir un thème plus d’une fois par semaine.",
+      "save": "Enregistrer ce programme"
+    },
+    "stats": {
+      "sessions": "Séances",
+      "new": "Nouvelles questions",
+      "revision": "Révision",
+      "review": "Relecture",
+      "completed": "Terminées",
+      "toDo": "Reste à faire",
+      "missed": "Manquées",
+      "skipped": "Ignorées"
+    },
+    "terms": {
+      "runs": "Période",
+      "range": "Du {from} au {to}",
+      "examDate": "Date d’examen",
+      "none": "Aucune",
+      "eachWeek": "Chaque semaine",
+      "minutes": "{minutes} minutes",
+      "builtFor": "Établi pour",
+      "examOn": "un examen le {date}",
+      "noExamDate": "aucune date d’examen"
+    },
+    "stored": {
+      "glance": "Votre programme en un coup d’œil",
+      "adjust": "Ajuster la suite de mon programme",
+      "missedTitle": "{count, plural, one {# séance manquée} other {# séances manquées}}",
+      "missedLead": "Vous pouvez encore les effectuer. L’ajustement les enregistre comme manquées, reporte leurs thèmes et vous affiche chaque modification avant l’enregistrement.",
+      "dateChangedTitle": "Votre date d’examen a changé",
+      "dateNow": "Elle est désormais fixée au {date} ;",
+      "dateCleared": "Elle a été effacée ;",
+      "builtFor": "ce programme avait été établi pour le {date}. L’ajustement montre ce qu’un nouveau calendrier modifierait.",
+      "builtForNone": "ce programme avait été établi sans date d’examen. L’ajustement montre ce qu’un nouveau calendrier modifierait.",
+      "weekByWeek": "Semaine par semaine",
+      "endTitle": "Terminé avec ce programme ?",
+      "endLead": "Y mettre fin conserve chaque séance telle quelle dans votre export de données et vous permet d’en créer un nouveau.",
+      "end": "Mettre fin à ce programme"
+    },
+    "actions": {
+      "seeResults": "Voir les résultats",
+      "continue": "Continuer",
+      "start": "Commencer",
+      "startAgain": "Recommencer",
+      "skip": "Ignorer"
+    },
+    "howItWorks": {
+      "title": "Fonctionnement du programme",
+      "lead": "Il est établi à partir des questions révisées actuellement disponibles et de vos propres réponses : d’abord les thèmes les moins maîtrisés, puis ceux que vous n’avez pas encore abordés. Il ne change que lorsque vous l’ajustez."
+    }
+  },
+  "adjust": {
+    "meta": {
+      "title": "Ajuster votre programme d’étude"
+    },
+    "title": "Ajuster la suite de mon programme",
+    "dateNotAfterToday": "Cette date n’est pas postérieure à aujourd’hui ; cet aperçu n’utilise donc aucune date d’examen.",
+    "datePassed": "Votre date d’examen, le {date}, est dépassée ; cet aperçu n’en utilise donc aucune.",
+    "changesTitle": "Ce qui changerait",
+    "stats": {
+      "missed": "Enregistrées comme manquées",
+      "moved": "Déplacées",
+      "added": "Ajoutées",
+      "removed": "Supprimées"
+    },
+    "terms": {
+      "unchanged": "Inchangées",
+      "unchangedValue": "{count, plural, one {# séance à venir} other {# séances à venir}}",
+      "history": "Historique conservé",
+      "historyValue": "{count} terminées ou ignorées",
+      "schedule": "Nouveau calendrier"
+    },
+    "apply": "Appliquer ces modifications",
+    "keep": "Conserver mon programme tel quel",
+    "nothing": "Rien ne changerait : votre programme correspond déjà à ces paramètres.",
+    "back": "Retour à mon programme",
+    "inputsTitle": "Temps et date",
+    "updatePreview": "Mettre à jour l’aperçu",
+    "dateHint": "Votre unique date pour cet examen. La modifier ici la modifie également pour votre objectif, une fois les changements appliqués.",
+    "detailsTitle": "Chaque modification",
+    "missedTitle": "Enregistrées comme manquées",
+    "missedEmpty": "Aucune séance manquée.",
+    "carriedTitle": "Reportées",
+    "carried": "Planifiées en premier dans le nouveau calendrier : {sessions}.",
+    "movedTitle": "Déplacées",
+    "movedEmpty": "Rien n’est déplacé.",
+    "addedTitle": "Ajoutées",
+    "addedEmpty": "Rien n’est ajouté.",
+    "removedTitle": "Supprimées",
+    "removedEmpty": "Rien n’est supprimé.",
+    "movesTo": "passe au"
+  },
+  "progress": {
+    "meta": {
+      "title": "Progression et préparation",
+      "description": "Comment votre entraînement se situe par rapport à l’examen que vous préparez."
+    },
+    "chooseLead": "Choisissez l’examen que vous préparez : cette vue évalue votre entraînement par rapport à celui-ci.",
+    "noAnswersTitle": "Aucune réponse pour l’instant pour {exam}",
+    "startPractising": "Commencer l’entraînement",
+    "noAnswersLead": "Cette page évalue votre degré de préparation à partir des questions auxquelles vous avez réellement répondu. Répondez à quelques questions pour qu’elle devienne pertinente — avant cela, nous ne pouvons rien vous indiquer d’utile.",
+    "formatLink": "À quoi ressemble concrètement l’épreuve {exam}"
+  },
+  "report": {
+    "eyebrow": "Préparation",
+    "meterLabel": "Niveau de préparation : {band}",
+    "basedOn": "D’après {count, plural, one {# question} other {# questions}} auxquelles vous avez répondu.",
+    "target": {
+      "title": "Votre objectif",
+      "floorLabel": "Seuil officiel d’admissibilité",
+      "floorHint": "Publié par l’université comme minimum requis pour que le dossier soit examiné — et non comme un score compétitif.",
+      "atOrAbove": "Selon cette projection, vous atteignez ou dépassez votre objectif de {target}.",
+      "short": "Selon cette projection, il vous manque {gap} points pour atteindre votre objectif de {target}.",
+      "belowThresholdTitle": "Sous le seuil publié ({threshold})",
+      "belowThreshold": "Selon cette projection, vous êtes en dessous de {value}.",
+      "noPassMarkTitle": "Aucun seuil d’admission unique",
+      "belowFloorTitle": "Sous le seuil officiel d’admissibilité",
+      "belowFloor": "Une candidature dont le score est inférieur à {floor} n’est pas examinée. C’est la seule valeur ici qui constitue une exigence officielle plutôt qu’un objectif que vous fixez.",
+      "howCalculated": "Comment cette projection est calculée et quelles sont ses hypothèses",
+      "noGuessTitle": "Nous ne ferons pas d’estimation à l’aveugle",
+      "officialPractice": "Les examens blancs officiels complets publiés par {publisher} sont notés selon son propre modèle ; c’est donc de là que doit provenir une estimation de score pondéré. Utilisez cette page pour le diagnostic — quels thèmes sont fragiles, si vous travaillez au rythme de l’examen — et leurs outils pour estimer votre score."
+    },
+    "signals": {
+      "title": "Ce que nous avons mesuré",
+      "description": "Chacun de ces indicateurs provient de vos propres réponses. Le fondement de chacun est précisé afin que vous puissiez juger si vous y adhérez.",
+      "meterLabel": "{signal} : {band}"
+    },
+    "gaps": {
+      "title": "Là où les acquis sont les plus fragiles",
+      "description": "Classés selon ce qui améliorerait le plus votre résultat : d’abord les thèmes que vous n’avez jamais abordés, puis votre taux de réussite le plus faible.",
+      "caption": "Votre taux de réussite par thème pour {exam}, du plus faible au plus élevé.",
+      "topic": "Thème",
+      "answered": "Répondues",
+      "accuracy": "Taux de réussite",
+      "share": "Part de l’examen",
+      "practise": "S’entraîner",
+      "notAttempted": "Non abordé",
+      "tooFew": "Trop peu de données",
+      "notPublished": "Non publié"
+    },
+    "limits": {
+      "title": "Ce que cette évaluation n’est pas"
+    }
+  },
+  "targetForm": {
+    "title": "Votre objectif",
+    "lead": "Ces deux éléments sont les seuls que cette page ne peut pas déduire d’elle-même.",
+    "errors": {
+      "title": "Non enregistré",
+      "outOfRange": "Un score sur cette échelle s’étend de {min} à {max}. {score} est en dehors de cette plage.",
+      "invalidDate": "Ce n’est pas une date calendaire valide.",
+      "notSaved": "Cet objectif n’a pas pu être enregistré."
+    },
+    "score": "Score visé",
+    "scoreHintScale": "Sur l’échelle propre à l’examen, de {min} à {max}. Laissez ce champ vide si vous n’avez pas encore de chiffre en tête.",
+    "scoreHint": "Sur l’échelle officielle de l’examen. Laissez ce champ vide si vous n’avez pas encore de chiffre en tête.",
+    "date": "Date d’examen",
+    "optional": "(facultatif)",
+    "dateHint": "Votre unique date pour cet examen. Votre programme d’étude l’utilise également et propose de s’ajuster lorsqu’elle change.",
+    "save": "Enregistrer l’objectif",
+    "saved": "Enregistré."
+  },
+  "officialScores": {
+    "meta": {
+      "title": "Scores d’entraînement officiels",
+      "description": "Consignez les scores obtenus aux tests blancs officiels et suivez leur évolution dans le temps, indépendamment de ce que mesure UniExamer."
+    },
+    "title": "Scores d’entraînement officiels",
+    "label": "Résultat d’entraînement officiel saisi par l’utilisateur — non vérifié de manière indépendante.",
+    "lead": "Consignez les scores obtenus aux tests blancs publiés par l’organisme concepteur lui-même, exactement tels que son propre outil les a indiqués. Nous les gardons séparés de ce que mesure UniExamer : nous ne les vérifions pas auprès de l’organisme, ne les convertissons pas vers une autre échelle et ne prédisons aucun score officiel à partir de votre entraînement ici.",
+    "chooseLead": "Choisissez un examen pour consigner vos résultats d’entraînement officiels.",
+    "unsupportedTitle": "Les résultats d’entraînement officiels ne peuvent pas encore être consignés pour {exam}",
+    "unsupportedBody": "Nous n’enregistrons un résultat que sur une échelle vérifiée auprès des pages officielles de l’organisme concepteur, pour un test blanc qu’il publie lui-même. Nous n’avons pas encore pu en vérifier une pour cet examen.",
+    "latest": {
+      "title": "Dernier résultat d’entraînement officiel",
+      "none": "Vous n’avez encore consigné aucun résultat d’entraînement officiel pour {exam}.",
+      "which": "{test} · {provider} · {date}",
+      "target": "Votre objectif",
+      "noTarget": "Aucun objectif défini",
+      "atTarget": "exactement votre objectif",
+      "aboveTarget": "{points} au-dessus de votre objectif",
+      "belowTarget": "{points} en dessous de votre objectif",
+      "notComparable": "Ce résultat ne repose pas sur la même échelle ni sur la même version d’épreuve que votre objectif ; les deux ne sont donc pas comparés.",
+      "repeat": "Il s’agissait de la tentative n° {n} de ce test blanc. Le fait d’avoir déjà vu les questions peut augmenter un score ultérieur ; interprétez donc toute évolution avec prudence."
+    },
+    "measured": {
+      "title": "Mesuré dans UniExamer",
+      "body": "Votre taux de réussite, votre rythme et votre couverture des thèmes issus de votre entraînement ici figurent sur la page Progression. Ils décrivent votre préparation ; ils ne constituent pas une estimation d’un score officiel et ne sont jamais mélangés aux résultats de cette page.",
+      "link": "Progression et préparation",
+      "setTarget": "Définissez un objectif sur la page Progression pour voir comment chaque résultat s’y compare."
+    },
+    "history": {
+      "title": "Historique",
+      "separateScales": "Les résultats issus de versions ou d’échelles d’examen différentes sont répertoriés séparément et ne sont jamais comparés.",
+      "caption": "Vos résultats consignés pour {version}, du plus récent au plus ancien.",
+      "date": "Date",
+      "test": "Test blanc",
+      "sections": "Scores par section",
+      "change": "Évolution",
+      "actions": "Actions",
+      "repeatBadge": "Tentative n° {n} de ce test",
+      "firstOnScale": "Premier résultat sur cette échelle",
+      "changeVs": "{change} depuis le {date}",
+      "nothingToCompare": "Aucun score commun avec le résultat précédent",
+      "edit": "Modifier",
+      "editLabel": "Modifier le résultat pour {test}",
+      "delete": "Supprimer",
+      "deleteLabel": "Supprimer le résultat pour {test}",
+      "confirmDelete": "Supprimer ce résultat ? Cette action est irréversible.",
+      "confirm": "Supprimer",
+      "cancel": "Annuler",
+      "deleteFailed": "La suppression a échoué. Veuillez réessayer."
+    },
+    "form": {
+      "addTitle": "Consigner un résultat",
+      "editTitle": "Modifier ce résultat",
+      "version": "Version d’épreuve et échelle",
+      "versionHint": "Les résultats ne sont comparés qu’à ceux obtenus sur la même version et la même échelle.",
+      "provider": "Publié par",
+      "testName": "Test blanc",
+      "testNameHint": "Tel que nommé par l’organisme concepteur, par exemple « Practice Test 4 ». C’est ainsi que les répétitions d’un même test sont repérées.",
+      "takenOn": "Date de passage",
+      "overall": "Score global",
+      "overallHint": "De {min} à {max}, par pas de {step}. Laissez vide si vous n’en avez pas reçu.",
+      "noOverall": "Cette version de l’épreuve n’indique pas de score global unique. Saisissez les scores de section obtenus.",
+      "sections": "Scores par section",
+      "sectionsHint": "Saisissez uniquement les scores obtenus et laissez les autres vides. Rien n’est prérempli pour vous.",
+      "rangeHint": "De {min} à {max}, par pas de {step}",
+      "optional": "(facultatif)",
+      "notes": "Notes",
+      "notesHint": "Vous seul les voyez : par exemple, les conditions dans lesquelles vous avez passé le test.",
+      "save": "Enregistrer le résultat",
+      "saveChanges": "Enregistrer les modifications",
+      "cancel": "Annuler",
+      "saved": "Enregistré."
+    },
+    "errors": {
+      "title": "Ce résultat n’a pas pu être enregistré",
+      "offScale": "{field} doit être compris entre {min} et {max}, par pas de {step}.",
+      "totalMismatch": "Selon la règle publiée par l’organisme concepteur, les scores de section saisis donnent un score global de {expected}. Vérifiez le score global et les sections.",
+      "noScore": "Saisissez au moins un score.",
+      "futureDate": "La date ne peut pas être dans le futur.",
+      "invalidDate": "Saisissez la date à laquelle vous avez passé le test.",
+      "notFound": "Ce résultat n’existe plus.",
+      "generic": "L’enregistrement a échoué. Vérifiez les champs et votre connexion, puis réessayez."
+    },
+    "facts": {
+      "title": "À propos de ces échelles",
+      "sources": "Vérifié sur les pages officielles de l’organisme concepteur le {date} :"
+    },
+    "summary": {
+      "title": "Résultats d’entraînement officiels",
+      "latest": "Dernier : {score} à {test}, le {date}.",
+      "separate": "Saisi par vos soins d’après les tests blancs de l’organisme concepteur ; affiché à côté, jamais à l’intérieur, de ce que mesure UniExamer.",
+      "link": "Consulter et consigner les scores d’entraînement officiels"
+    }
+  }
+}

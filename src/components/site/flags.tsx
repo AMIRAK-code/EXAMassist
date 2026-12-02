@@ -51,6 +51,13 @@ const FLAGS: Record<Locale, React.ReactNode> = {
       <rect y="15" width="60" height="15" fill="#DC143C" />
     </>
   ),
+  fr: (
+    <>
+      <rect width="20" height="30" fill="#002654" />
+      <rect x="20" width="20" height="30" fill="#fff" />
+      <rect x="40" width="20" height="30" fill="#ED2939" />
+    </>
+  ),
 };
 
 export function Flag({ locale, className = '' }: { locale: Locale; className?: string }) {

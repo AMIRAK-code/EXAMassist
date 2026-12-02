@@ -14,6 +14,7 @@
  */
 export const TRANSLATED_COURSES: Readonly<Record<string, readonly string[]>> = {
   imat: ['it'],
+  'cent-s': ['it'],
 };
 
 /** The course slug of a /courses/<slug>(/<lesson>) path, without a language prefix; null for anything else, the index included. */

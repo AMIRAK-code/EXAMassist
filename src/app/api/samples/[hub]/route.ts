@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db';
-import { homepageSampleFor } from '@/lib/content/public-samples';
-import { loadSampleView } from '@/lib/content/sample-view';
+import { homepageSamplesFor } from '@/lib/content/public-samples';
+import { loadSampleViews } from '@/lib/content/sample-view';
 
 /**
  * The public sample question for one exam hub.
@@ -12,17 +12,16 @@ import { loadSampleView } from '@/lib/content/sample-view';
  */
 export async function GET(_request: Request, { params }: { params: Promise<{ hub: string }> }) {
   const { hub } = await params;
-  const sample = homepageSampleFor(hub);
-  const view = sample ? (await loadSampleView(getDb(), sample)) : null;
+  const views = await loadSampleViews(getDb(), homepageSamplesFor(hub));
 
-  if (!view) {
+  if (views.length === 0) {
     return NextResponse.json(
       { error: { code: 'sample-unavailable', message: 'No sample question is available for this exam right now.' } },
       { status: 404, headers: { 'Cache-Control': 'public, max-age=60' } },
     );
   }
 
-  return NextResponse.json(view, {
+  return NextResponse.json({ ...views[0], samples: views }, {
     headers: { 'Cache-Control': 'public, max-age=300, stale-while-revalidate=3600' },
   });
 }

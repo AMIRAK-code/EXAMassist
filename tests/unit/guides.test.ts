@@ -51,7 +51,7 @@ const PAGES = [
 ];
 
 /** A translated page links to the same pages in its own language: /it/exams/... is /exams/... */
-const withoutLocale = (link: string) => link.replace(/^\/(?:it|tr|es|pl)(?=\/|$)/, '') || '/';
+const withoutLocale = (link: string) => link.replace(/^\/(?:it|tr|es|pl|fr)(?=\/|$)/, '') || '/';
 
 /** The ways into practice a page may link to: real exams only. */
 const PRACTICE_PATHS = new Set(EXAM_HUBS.flatMap((hub) => hub.configKeys.map((key) => `/practice/${key}`)));
@@ -103,7 +103,7 @@ describe('guide and exam hub links', () => {
       ]),
     );
     for (const page of PAGES) {
-      for (const [, localized, anchor] of page.markdown.matchAll(/\]\(((?:\/(?:it|tr|es|pl))?\/exams\/[^)#\s]+)#([^)\s]+)\)/g)) {
+      for (const [, localized, anchor] of page.markdown.matchAll(/\]\(((?:\/(?:it|tr|es|pl|fr))?\/exams\/[^)#\s]+)#([^)\s]+)\)/g)) {
         const route = withoutLocale(localized);
         expect(anchors.get(route)?.has(anchor), `${page.name}: ${route}#${anchor}`).toBe(true);
       }

@@ -159,7 +159,8 @@ export function validateCourse(course: Course): CourseIssue[] {
   for (const [lang, translation] of Object.entries(course.translations ?? {})) {
     if (translation) issues.push(...validateTranslation(course, translation, lang), ...validateCourse(translation));
   }
-  const fail = (problem: string, where = course.slug) => issues.push({ where, problem });
+  const baseWhere = course.lang && course.lang !== 'en' ? `${course.slug} (${course.lang})` : course.slug;
+  const fail = (problem: string, where = baseWhere) => issues.push({ where, problem });
   if (course.description.length > 160) fail(`description is ${course.description.length} characters; keep it to 160`);
   if (course.metaTitle.length > TITLE_BUDGET) fail(`metaTitle is ${course.metaTitle.length} characters; keep it to ${TITLE_BUDGET}`);
   if (course.shortTitle.length > SHORT_TITLE_MAX) fail(`shortTitle is ${course.shortTitle.length} characters; keep it to ${SHORT_TITLE_MAX}`);
@@ -181,11 +182,11 @@ export function validateCourse(course: Course): CourseIssue[] {
       if (course.interactive && !lesson.flashcards) fail(`lesson ${lesson.slug} needs flashcards: the course is interactive`);
       if (course.examKeys.length && !lesson.practice) fail(`lesson ${lesson.slug} needs a practice link`);
       if (lesson.practice && !course.examKeys.includes(lesson.practice.examKey)) fail(`lesson ${lesson.slug} practises ${lesson.practice.examKey}, which is not one of the course's exams`);
-      issues.push(...validateLesson(lesson, `${course.slug}/${unit.slug}/${lesson.slug}`));
+      issues.push(...validateLesson(lesson, `${baseWhere}/${unit.slug}/${lesson.slug}`));
     }
   }
   if (course.slideDeck) {
-    issues.push(...validateSlideDeck(course.slideDeck, units, lessons, `${course.slug}/slides`));
+    issues.push(...validateSlideDeck(course.slideDeck, units, lessons, `${baseWhere}/slides`));
   }
   return issues;
 }
@@ -275,6 +276,15 @@ function validateTranslation(course: Course, translation: Course, lang: string):
     if (lesson.minutes !== original.minutes) fail(`minutes ${lesson.minutes}, the original ${original.minutes}`, at);
     if (JSON.stringify(lesson.practice) !== JSON.stringify(original.practice)) fail('practice link differs from the original', at);
     if (lesson.check.map((q) => q.answer).join() !== original.check.map((q) => q.answer).join()) fail('check keys differ from the original', at);
+  }
+  if (course.slideDeck) {
+    if (!translation.slideDeck) fail('translation is missing slideDeck');
+    else {
+      const deckShape = (d: CourseSlideDeck) => d.slides.map((s) => `${s.page}:${s.slug}:${s.unitSlug}:${s.lessonSlug ?? ''}`).join('|');
+      if (deckShape(translation.slideDeck) !== deckShape(course.slideDeck)) {
+        fail('slideDeck differs from the original, in slides or order', `${where}/slides`);
+      }
+    }
   }
   return issues;
 }

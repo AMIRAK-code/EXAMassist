@@ -1,0 +1,415 @@
+{
+  "plans": {
+    "exam_pass": {
+      "name": "Pass Examen Unique",
+      "tagline": "Un examen de votre choix pendant six mois. Paiement unique, sans renouvellement."
+    },
+    "plus": {
+      "name": "Plus",
+      "tagline": "Tous les examens du site, facturé mensuellement ou annuellement jusqu’à résiliation."
+    },
+    "premium": {
+      "name": "Premium",
+      "tagline": "Tout le contenu de Plus, avec le tuteur IA."
+    },
+    "all_access": {
+      "name": "Accès complet (ancienne formule)",
+      "tagline": "Tous les examens du site, plus le tuteur IA. N’est plus commercialisé."
+    },
+    "single_exam": {
+      "name": "Examen unique (ancienne formule)",
+      "tagline": "Un examen de votre choix, facturé mensuellement. N’est plus commercialisé."
+    },
+    "legacyPremium": {
+      "name": "Premium (ancienne formule)"
+    },
+    "free": {
+      "name": "Gratuit",
+      "tagline": "Guides, questions d’exemple, un test diagnostique gratuit pour chaque examen où il est ouvert et suivi de vos scores officiels d’entraînement."
+    },
+    "vatNote": "Prix en euros, TVA incluse.",
+    "summaryNote": "TVA incluse. Le pass est réglé en une fois et ne se renouvelle pas ; Plus se renouvelle jusqu’à résiliation, et le tarif annuel est facturé en intégralité au début de chaque année."
+  },
+  "prices": {
+    "exam_pass": "{price} en une fois",
+    "plus_month": "{price} par mois",
+    "plus_year": "{price} par an"
+  },
+  "features": {
+    "guides": "Guides d’examen, cours de révision, pages de format et de notation",
+    "samples": "Questions d’exemple",
+    "diagnostic": "Le test diagnostique gratuit, pour chaque examen où il est ouvert",
+    "official_scores": "Suivi de vos scores officiels d’entraînement",
+    "practice": "Entraînement par thème et reprises avec corrigés détaillés",
+    "timed_section": "Sections chronométrées au rythme officiel",
+    "simulation": "Simulations complètes, lorsque l’examen en propose une",
+    "study_plan": "Plan de révision et suivi de progression",
+    "ai_tutor": "Tuteur IA : indices, explications approfondies, bilans après chaque test"
+  },
+  "crumbs": {
+    "home": "Accueil",
+    "pricing": "Tarifs",
+    "checkout": "Paiement",
+    "confirmation": "Confirmation"
+  },
+  "pricing": {
+    "meta": {
+      "title": "Formules et tarifs",
+      "description": "Un Pass Examen Unique à {passPrice} en une fois, ou Plus à {plusMonthly} par mois ou {plusYearly} par an. Les guides, les questions d’exemple, un test diagnostique pour chaque examen où il est ouvert et le suivi des scores officiels restent gratuits. TVA incluse."
+    },
+    "eyebrow": "Formules",
+    "heading": "Préparez l’examen que vous passez, ou préparez-les tous",
+    "headingForExam": "Formules pour votre préparation à {exam}",
+    "lead": "Les guides, les questions d’exemple, un test diagnostique pour chaque examen où il est ouvert et le suivi de vos scores officiels d’entraînement sont gratuits. Un Pass Examen Unique ou la formule Plus donne accès à l’entraînement, aux sections chronométrées, aux simulations complètes, au plan de révision et au suivi de progression, selon les formats ouverts pour chaque examen.",
+    "notEnforced": {
+      "title": "Tout est gratuit pour le moment",
+      "body": "Les paiements ne sont pas encore activés. Tous les entraînements actuellement disponibles restent gratuits."
+    },
+    "testMode": "Mode test : le paiement utilise des cartes de test Stripe et ne débite aucun montant.",
+    "reasons": {
+      "diagnosticTaken": "Vous avez déjà passé le test diagnostique gratuit. Un Pass Examen Unique ou la formule Plus vous permet de continuer à vous entraîner avec de nouvelles questions.",
+      "practice": "Les séances d’entraînement nécessitent un Pass Examen Unique ou la formule Plus.",
+      "timed_section": "Les sections chronométrées nécessitent un Pass Examen Unique ou la formule Plus.",
+      "simulation": "Les simulations complètes nécessitent un Pass Examen Unique ou la formule Plus.",
+      "study_plan": "Le plan de révision et le suivi de progression nécessitent un Pass Examen Unique ou la formule Plus.",
+      "ai_tutor": "Le tuteur IA sera inclus dans la formule Premium, bientôt disponible et pas encore ouverte à la vente."
+    },
+    "current": {
+      "allAccess": "Votre formule inclut tous les examens.",
+      "allAccessTutor": "Votre formule inclut tous les examens et le tuteur IA.",
+      "singleExam": "Vous avez accès à : {exams}.",
+      "manage": "Gérer vos formules"
+    },
+    "perMonth": "/ mois",
+    "perYear": "/ an",
+    "free": {
+      "cta": "Passer un test diagnostique gratuit",
+      "ctaExams": "Choisir un examen"
+    },
+    "pass": {
+      "once": "en une fois",
+      "term": "Six mois d’accès à compter de la confirmation de votre paiement. Sans renouvellement.",
+      "noTutor": "Le tuteur IA n’est pas inclus.",
+      "examLabel": "Examen",
+      "owned": "(vous avez déjà accès)",
+      "unavailableOption": "(pas encore disponible)",
+      "coveredByAll": "Votre formule inclut déjà tous les examens.",
+      "noneAvailable": "Aucun examen n’a encore de format d’entraînement ouvert ; aucun pass ne peut donc être acheté aujourd’hui. Les formats ouvrent à mesure que la banque de questions s’enrichit.",
+      "cta": "Continuer vers le paiement"
+    },
+    "plus": {
+      "badge": "Tous les examens",
+      "yearlySaving": "Économisez {percent}% par rapport à la facturation mensuelle.",
+      "yearlyApprox": "Environ {perMonth}/mois, facturé {price} par an.",
+      "coverage": "Couvre les formats d’entraînement ouverts pour chaque examen. Aujourd’hui, cela correspond à {open, plural, =0 {aucun examen} one {# examen} other {# examens}} sur {total} ; le tableau ci-dessous indique lesquels.",
+      "noTutor": "Le tuteur IA n’est pas inclus.",
+      "owned": "Vous disposez d’une formule qui inclut tous les examens",
+      "ctaYearly": "Choisir le tarif annuel : {price} par an",
+      "ctaMonthly": "Choisir le tarif mensuel : {price} par mois"
+    },
+    "premium": {
+      "badge": "Bientôt disponible",
+      "planned": "Tarif prévu : {monthly} par mois ou {yearly} par an.",
+      "limits": "Pas encore en vente. Le tuteur IA comportera des limites d’utilisation, précisées avant l’achat.",
+      "cta": "Pas encore en vente"
+    },
+    "exams": {
+      "heading": "Ce que vous pouvez pratiquer aujourd’hui",
+      "lead": "Un format d’entraînement s’ouvre dès que la banque contient suffisamment de questions vérifiées. Un Pass Examen Unique ne peut être acheté que pour un examen disposant d’au moins un format d’entraînement ouvert.",
+      "caption": "Formats d’entraînement ouverts, par examen",
+      "exam": "Examen",
+      "status": "Entraînement aujourd’hui",
+      "open": "{count, plural, one {# format d’entraînement ouvert : un pass est disponible} other {# formats d’entraînement ouverts : un pass est disponible}}",
+      "closed": "Pas encore disponible : aucun format d’entraînement ne dispose d’assez de questions validées"
+    },
+    "accountNote": "L’achat d’une formule nécessite un compte gratuit. Si vous vous êtes entraîné en tant qu’invité, votre historique est conservé.",
+    "matrix": {
+      "heading": "Ce que comprend chaque formule",
+      "caption": "Fonctionnalités par formule",
+      "feature": "Fonctionnalité",
+      "included": "Inclus",
+      "notIncluded": "Non inclus"
+    },
+    "smallPrint": {
+      "heading": "Fonctionnement de la facturation",
+      "currency": "Les prix sont indiqués en euros, TVA incluse.",
+      "pass": "Un Pass Examen Unique se règle en une seule fois. Ses six mois commencent à la confirmation du paiement et s’achèvent à la date indiquée dans votre compte. Il ne se renouvelle jamais et aucun autre prélèvement n’est effectué.",
+      "renewal": "La formule Plus se renouvelle chaque mois ou chaque année jusqu’à résiliation. Le tarif annuel est prélevé en intégralité au début de chaque année. Vous pouvez résilier à tout moment depuis votre compte ; Plus reste actif jusqu’à la fin de la période payée.",
+      "withdrawal": "L’accès débute dès votre paiement. Lors du règlement, il vous est demandé de confirmer que vous souhaitez un accès immédiat et que le droit de rétractation de 14 jours prend fin dès le début de cet accès.",
+      "cards": "Les coordonnées bancaires sont recueillies de manière sécurisée par Stripe. Elles ne transitent jamais par nos serveurs.",
+      "earlier": "Une formule souscrite avant ces tarifs conserve l’ensemble de ses avantages, au prix convenu, jusqu’à son terme. Nous ne transférons personne vers une nouvelle formule ou un nouveau tarif sans préavis.",
+      "terms": "Conditions générales de vente",
+      "privacy": "Politique de confidentialité"
+    }
+  },
+  "checkout": {
+    "meta": {
+      "title": "Paiement"
+    },
+    "eyebrow": "Paiement",
+    "title": "Vérifiez votre formule",
+    "lead": "Vérifiez votre formule, puis poursuivez vers Stripe pour régler. Le pass est payé en une fois ; Plus se renouvelle jusqu’à résiliation.",
+    "promoCode": "Vous avez un code promotionnel ? Saisissez-le sur la page de paiement Stripe ; le montant réduit s’affiche avant de payer.",
+    "notices": {
+      "premium": "La formule Premium arrive bientôt et ne peut pas encore être achetée. Voici les formules actuellement en vente.",
+      "earlier": "Cette formule n’est plus commercialisée. Voici les formules actuellement en vente."
+    },
+    "unavailable": {
+      "title": "Les paiements sont indisponibles pour le moment",
+      "body": "Aucun achat ne peut être effectué sur ce site actuellement ; rien ne sera donc débité. Tout ce qui est ouvert reste accessible.",
+      "back": "Retour aux tarifs"
+    },
+    "confirmEmail": {
+      "title": "Confirmez votre adresse e-mail pour continuer",
+      "body": "Avant d’acheter, confirmez l’adresse associée à votre compte à l’aide d’un code à 6 chiffres afin de recevoir votre reçu et les codes liés au compte. Cela prend une minute et vous revenez directement ici.",
+      "action": "Confirmer mon e-mail"
+    },
+    "allAccess": {
+      "title": "Votre formule inclut déjà tous les examens",
+      "body": "Tous les examens vous sont déjà ouverts ; vous n’avez rien de plus à acheter.",
+      "manage": "Gérer vos formules"
+    }
+  },
+  "complete": {
+    "meta": {
+      "title": "Votre formule"
+    },
+    "eyebrow": "Paiement",
+    "success": {
+      "title": "Votre formule est active",
+      "lead": "{plan} vous est désormais ouvert.",
+      "leadExam": "{plan} pour {exam} vous est désormais ouvert.",
+      "renews": "Elle se renouvelle le {date}, puis chaque mois jusqu’à résiliation.",
+      "renewsYearly": "Elle se renouvelle le {date}, puis chaque année jusqu’à résiliation.",
+      "passUntil": "Votre accès à {exam} est valable jusqu’au {date}. Le pass ne se renouvelle pas et aucun autre montant ne sera prélevé.",
+      "receipt": "Stripe, notre prestataire de paiement, envoie un reçu à {email}.",
+      "practise": "Commencer à s’entraîner à {exam}",
+      "exams": "Choisir un examen",
+      "manage": "Gérer votre formule"
+    },
+    "processing": {
+      "title": "Votre paiement est en cours de traitement",
+      "body": "Nous attendons la confirmation du paiement et l’activation de l’accès. Ne payez pas une seconde fois. Actualisez la page dans un instant ou vérifiez votre compte.",
+      "refresh": "Actualiser"
+    },
+    "pending": {
+      "title": "En attente de votre paiement",
+      "body": "Nous attendons la confirmation du paiement et l’activation de l’accès. Ne payez pas une seconde fois. Actualisez la page dans un instant ou vérifiez votre compte.",
+      "refresh": "Actualiser",
+      "retry": "Retour au paiement"
+    },
+    "failed": {
+      "title": "Le paiement n’a pas abouti",
+      "body": "Votre banque a refusé le paiement ou la vérification n’a pas été finalisée. Aucun montant n’a été débité. Vous pouvez réessayer avec la même carte ou une autre.",
+      "retry": "Réessayer"
+    },
+    "expired": {
+      "title": "Cette session de paiement a expiré",
+      "body": "Le paiement n’a pas été finalisé ; aucun montant n’a donc été débité. Lancez un nouveau paiement dès que vous êtes prêt.",
+      "retry": "Recommencer"
+    },
+    "missing": {
+      "title": "Nous n’avons pas retrouvé cette session de paiement",
+      "body": "Elle appartient peut-être à un autre compte. Vos formules sont répertoriées sur la page de votre compte.",
+      "account": "Votre compte"
+    },
+    "pricing": "Voir les formules",
+    "ended": {
+      "title": "Votre accès est terminé",
+      "body": "Cette formule ne donne plus accès au contenu. Consultez votre compte pour vérifier son statut et ses dates, ou choisissez une nouvelle formule.",
+      "retry": "Voir les formules disponibles"
+    }
+  },
+  "form": {
+    "planLegend": "Formule",
+    "offers": {
+      "pass": "Un examen pendant six mois. Paiement unique, sans renouvellement.",
+      "plus": "Tous les examens. Renouvellement jusqu’à résiliation."
+    },
+    "examLabel": "Examen",
+    "examPlaceholder": "Choisir un examen",
+    "examOwned": "(vous avez déjà accès)",
+    "examUnavailable": "(pas encore disponible)",
+    "examRequired": "Choisissez l’examen correspondant à ce pass.",
+    "examHint": "Un pass couvre un examen pendant six mois. Seuls les examens disposant d’au moins un format d’entraînement ouvert peuvent être choisis.",
+    "examInitialUnavailable": "L’examen depuis lequel vous venez n’a pas encore de format d’entraînement ouvert ; un pass pour celui-ci ne peut donc pas être acheté aujourd’hui.",
+    "countryLabel": "Pays de résidence",
+    "countryPlaceholder": "Choisissez votre pays",
+    "countryHint": "Utilisé pour appliquer le taux de TVA approprié. Le prix que vous payez ne change pas.",
+    "countryRequired": "Choisissez votre pays.",
+    "paymentLegend": "Paiement",
+    "testMode": "Mode test : utilisez la carte 4242 4242 4242 4242, n’importe quelle date future et n’importe quel cryptogramme. Pour 3-D Secure, utilisez 4000 0027 6000 3184.",
+    "secure": "Les coordonnées de la carte sont saisies dans des champs sécurisés fournis par Stripe et transmises directement à Stripe ; elles ne transitent jamais par nos serveurs.",
+    "loadingFields": "Chargement des champs de carte sécurisés…",
+    "consent": "Je souhaite que mon accès commence immédiatement. Je comprends que je perds mon droit de rétractation de 14 jours dès le début de l’accès.",
+    "consentTerms": "Conditions générales de vente",
+    "consentTermsNewTab": "(s’ouvre dans un nouvel onglet)",
+    "consentRequired": "Veuillez cocher cette case pour continuer.",
+    "pay": "Payer {price} et commencer",
+    "paying": "Traitement du paiement…",
+    "errorTitle": "Le paiement n’a pas abouti",
+    "networkError": "Nous n’avons pas pu confirmer l’état du paiement. Vérifiez votre connexion et votre compte avant de réessayer.",
+    "genericError": "Nous n’avons pas pu confirmer l’état du paiement. Vérifiez votre connexion et votre compte avant de réessayer.",
+    "alreadySubscribed": "Gérer vos formules",
+    "summary": {
+      "heading": "Récapitulatif de la commande",
+      "plan": "Formule",
+      "exam": "Examen",
+      "examNone": "Pas encore choisi",
+      "oneTime": "Paiement unique",
+      "monthly": "Tarif mensuel",
+      "yearly": "Tarif annuel, facturé d’avance",
+      "vat": "TVA",
+      "vatIncluded": "Incluse",
+      "vatByCountry": "Incluse, au taux de votre pays",
+      "dueToday": "Dû aujourd’hui",
+      "passTerm": "Six mois d’accès à compter de la confirmation de votre paiement : en payant aujourd’hui, jusqu’au {date}.",
+      "passNoRenewal": "Paiement unique. Sans renouvellement et sans aucun autre prélèvement.",
+      "thenMonthly": "Puis {price} chaque mois à partir du {date}, jusqu’à résiliation.",
+      "thenYearly": "Puis {price} chaque année à partir du {date}, jusqu’à résiliation.",
+      "cancel": "Résiliez à tout moment depuis votre compte. Plus reste actif jusqu’à la fin de la période payée."
+    }
+  },
+  "manager": {
+    "none": "Vous n’avez aucune formule. Les guides, les questions d’exemple et un test diagnostique pour chaque examen où il est ouvert sont gratuits.",
+    "seePlans": "Voir les formules",
+    "addPlan": "Ajouter une formule",
+    "prices": {
+      "once": "{price} en une fois, TVA incluse",
+      "month": "{price} par mois, TVA incluse",
+      "year": "{price} par an, TVA incluse"
+    },
+    "renews": "Se renouvelle le {date}",
+    "ends": "Prend fin le {date} ; ne se renouvellera pas",
+    "accessUntil": "Accès jusqu’au {date}",
+    "passUntil": "Accès jusqu’au {date}",
+    "passNoRenewal": "Payé en une fois ; ne se renouvelle pas.",
+    "grantNote": "Accordé par UniExamer : aucun montant n’est facturé et l’accès ne se renouvelle pas.",
+    "earlierNote": "Une ancienne formule : elle conserve tout ce qu’elle incluait, au tarif convenu, jusqu’à son terme.",
+    "statuses": {
+      "active": "Actif",
+      "trialing": "Actif",
+      "past_due": "Échec du paiement : nouvelle tentative",
+      "unpaid": "Impayé",
+      "paused": "En pause",
+      "canceled": "Terminé",
+      "incomplete": "En attente de paiement",
+      "incomplete_expired": "Paiement expiré",
+      "paid": "Actif",
+      "pending": "En attente de paiement",
+      "void": "Non payé",
+      "refunded": "Remboursé",
+      "expired": "Terminé"
+    },
+    "pastDue": "Le dernier paiement de renouvellement n’a pas abouti. Stripe effectuera de nouvelles tentatives au cours des prochains jours ; votre accès reste maintenu entre-temps. Mettez à jour votre carte pour régler dès maintenant.",
+    "cancel": "Résilier à la fin de la période",
+    "cancelConfirm": "Résilier cette formule ? Elle reste active jusqu’au {date} et ne sera plus facturée.",
+    "cancelYes": "Oui, résilier",
+    "cancelNo": "Conserver ma formule",
+    "resume": "Conserver ma formule",
+    "working": "Enregistrement…",
+    "changeFailed": "Impossible d’effectuer cette modification pour le moment. Veuillez réessayer.",
+    "cancelled": "Votre formule prendra fin le {date}. Vous pouvez annuler cette résiliation jusque-là.",
+    "resumed": "Votre formule se renouvellera comme d’habitude.",
+    "card": {
+      "heading": "Carte de paiement",
+      "none": "Aucune carte enregistrée.",
+      "summary": "{brand} se terminant par {last4}, expire le {month}/{year}",
+      "stale": "Les informations de la carte n’ont pas pu être chargées pour le moment.",
+      "update": "Mettre à jour la carte",
+      "save": "Enregistrer la carte",
+      "saving": "Enregistrement de la carte…",
+      "cancel": "Annuler",
+      "loading": "Chargement des champs de carte sécurisés…",
+      "secure": "Les coordonnées de la carte sont transmises directement à Stripe dans des champs sécurisés ; elles ne transitent jamais par nos serveurs.",
+      "saved": "Votre nouvelle carte est enregistrée et sera utilisée pour chaque formule renouvelable.",
+      "savedAndRetried": "Votre nouvelle carte est enregistrée et sera utilisée pour chaque formule renouvelable. Nous avons débité cette nouvelle carte pour le renouvellement qui avait échoué.",
+      "failed": "La carte n’a pas pu être enregistrée. Votre carte précédente reste inchangée.",
+      "network": "Nous n’avons pas pu joindre le serveur. Votre carte précédente reste inchangée."
+    },
+    "history": "Anciennes formules et anciens pass"
+  },
+  "upgrade": {
+    "eyebrow": "Inclus dans une formule payante",
+    "eyebrowSoon": "Bientôt disponible",
+    "titles": {
+      "practice": "{hasExam, select, yes {Entraînez-vous à {exam} aussi souvent que nécessaire} other {Entraînez-vous à cet examen aussi souvent que nécessaire}}",
+      "timed_section": "{hasExam, select, yes {Sections chronométrées pour {exam}} other {Sections chronométrées pour cet examen}}",
+      "simulation": "{hasExam, select, yes {Simulations complètes pour {exam}} other {Simulations complètes pour cet examen}}",
+      "study_plan": "{hasExam, select, yes {Un plan de révision pour {exam}} other {Un plan de révision pour cet examen}}",
+      "ai_tutor": "Le tuteur IA",
+      "diagnostic": "Le test diagnostique gratuit",
+      "official_scores": "Vos scores officiels d’entraînement",
+      "guides": "Guides",
+      "samples": "Questions d’exemple"
+    },
+    "leads": {
+      "practice": "Entraînement par thème avec corrigés détaillés et nouvelles questions à chaque séance, reprises de vos erreurs, sections chronométrées et simulations, pour les formats ouverts dans cet examen.",
+      "timed_section": "Des sections chronométrées au rythme officiel, avec des résultats par thème.",
+      "simulation": "Des simulations complètes selon les règles officielles, lorsque l’examen en propose une.",
+      "study_plan": "Un calendrier daté jusqu’au jour de votre épreuve et un suivi de progression établi à partir de vos propres résultats.",
+      "ai_tutor": "Des indices pendant l’entraînement, des explications approfondies après votre réponse et un guide après chaque test."
+    },
+    "passLine": "{plan} : {price} en une fois, six mois pour cet examen",
+    "plusLine": "{plan} : {monthly} par mois ou {yearly} par an, tous les examens",
+    "tutorComingSoon": "Le tuteur IA accompagnera la formule Premium, bientôt disponible et pas encore ouverte à la vente. Aucune formule actuellement en vente ne l’inclut.",
+    "seePlans": "Voir les formules",
+    "choosePlan": "Choisir {plan}",
+    "freeDiagnostic": "Essayer d’abord le test diagnostique gratuit"
+  },
+  "errors": {
+    "billingOff": "Les paiements ne sont pas encore activés sur ce site. Aucun montant n’a été débité.",
+    "accountRequired": "Créez d’abord un compte afin d’y associer votre formule. Vos entraînements en tant qu’invité sont conservés.",
+    "emailUnverified": "Confirmez d’abord votre adresse e-mail afin de recevoir votre reçu et vos codes de compte. Aucun montant n’a été débité.",
+    "consentRequired": "Veuillez confirmer que vous souhaitez un accès immédiat et que le droit de rétractation de 14 jours prend alors fin.",
+    "unknownPlan": "Cette formule n’est pas en vente.",
+    "comingSoon": "La formule Premium arrive bientôt et ne peut pas encore être achetée. Aucun montant n’a été débité.",
+    "unknownExam": "Choisissez l’examen correspondant à ce pass.",
+    "examUnavailable": "Un pass pour cet examen ne peut pas encore être acheté : aucun de ses formats d’entraînement ne dispose d’assez de questions vérifiées pour ouvrir. Aucun montant n’a été débité.",
+    "alreadyAllAccess": "Vous disposez déjà d’une formule qui inclut tous les examens.",
+    "alreadyThisExam": "Vous avez déjà accès à cet examen.",
+    "misconfigured": "Les paiements ne sont pas encore correctement configurés. Aucun montant n’a été débité.",
+    "unavailable": "Le prestataire de paiement est temporairement saturé. Aucun montant n’a été débité ; veuillez réessayer dans une minute.",
+    "failed": "Le prestataire de paiement n’a pas pu finaliser l’opération. Aucun montant n’a été débité.",
+    "retry": "Cette demande a déjà été envoyée avec des informations différentes. Rechargez la page et réessayez.",
+    "unknownSubscription": "Cet abonnement est introuvable.",
+    "unknownPass": "Ce pass est introuvable.",
+    "notChangeable": "Cet abonnement est déjà terminé.",
+    "noBillingAccount": "Il n’y a pas encore de compte de facturation. Choisissez d’abord une formule.",
+    "cardNotSaved": "La nouvelle carte n’a pas été confirmée. Votre carte précédente reste inchangée.",
+    "countryRequired": "Choisissez votre pays afin que la TVA appropriée puisse être appliquée.",
+    "deletionBlocked": "Vos abonnements n’ont pas pu être résiliés pour le moment ; le compte n’a donc pas été supprimé. Veuillez réessayer dans quelques minutes.",
+    "rateLimited": "Trop de tentatives. Veuillez patienter quelques minutes.",
+    "entitlement": {
+      "accountRequired": "Créez un compte gratuit pour passer le test diagnostique gratuit. Vos entraînements en tant qu’invité sont conservés.",
+      "upgradeRequired": {
+        "practice": "Les séances d’entraînement pour cet examen nécessitent un Pass Examen Unique ou la formule Plus. Le test diagnostique reste gratuit.",
+        "timed_section": "Les sections chronométrées pour cet examen nécessitent un Pass Examen Unique ou la formule Plus. Le test diagnostique reste gratuit.",
+        "simulation": "Les simulations complètes nécessitent un Pass Examen Unique ou la formule Plus. Le test diagnostique reste gratuit.",
+        "study_plan": "Le plan de révision et le suivi de progression pour cet examen nécessitent un Pass Examen Unique ou la formule Plus.",
+        "ai_tutor": "Le tuteur IA fera partie de la formule Premium, bientôt disponible et pas encore ouverte à la vente.",
+        "diagnostic": "Le test diagnostique est gratuit.",
+        "official_scores": "Le suivi de vos scores officiels d’entraînement est gratuit.",
+        "guides": "Les guides sont gratuits.",
+        "samples": "Les questions d’exemple sont gratuites."
+      }
+    }
+  },
+  "experience": {
+    "billingPeriod": "Période de facturation",
+    "month": "Mensuel",
+    "year": "Annuel",
+    "passLabel": "Paiement unique · 6 mois · Sans renouvellement",
+    "lead": "Commencez par ce qui est gratuit. Choisissez un entraînement ciblé pour un examen, ou gardez toutes les options ouvertes avec Plus.",
+    "yourFocus": "Votre objectif de préparation",
+    "focusBody": "Choisissez l’accès adapté à votre préparation. Vos ressources gratuites restent gratuites.",
+    "renewal": "Se renouvelle jusqu’à résiliation. Gérez votre formule depuis votre compte.",
+    "secureTitle": "Paiement sécurisé avec Stripe",
+    "secureBody": "Vérifiez votre commande ici, puis saisissez vos coordonnées de paiement en toute sécurité sur Stripe. Les moyens de paiement disponibles sont affichés lors du règlement.",
+    "continue": "Continuer vers le paiement · {price}",
+    "cancelled": "Le paiement a été interrompu. Votre sélection est enregistrée ci-dessous. Vérifiez votre compte avant de réessayer si vous avez déjà validé un paiement.",
+    "waiting": "Nous attendons la confirmation du paiement et l’activation de l’accès. Ne payez pas une seconde fois. Actualisez la page dans un instant ou vérifiez votre compte.",
+    "resume": "Poursuivre l’apprentissage",
+    "formatsNote": "Les formats d’entraînement varient selon l’examen. Seuls les formats indiqués comme ouverts ci-dessous sont disponibles."
+  }
+}

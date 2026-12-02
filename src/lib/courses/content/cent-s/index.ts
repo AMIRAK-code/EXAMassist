@@ -5,6 +5,7 @@ import {
   CISIA_CENT_S_UNIVERSITIES,
 } from '@/lib/exams/official-links';
 import { md, type Course, type CourseSource } from '../../types';
+import { centSCourseIt } from './it';
 import { centSSlideDeck } from './slides';
 import { gettingStartedUnit } from './units/unit-1-getting-started';
 import { readingUnit } from './units/unit-2-reading';
@@ -80,4 +81,5 @@ This course teaches every nucleus of CISIA’s published syllabus across **7 uni
     },
   },
   slideDeck: centSSlideDeck,
+  translations: { it: centSCourseIt },
 };

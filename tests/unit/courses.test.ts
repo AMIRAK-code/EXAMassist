@@ -67,14 +67,18 @@ describe('course content', () => {
     }
     for (const lesson of courseLessons(italian)) expect(lessonLang(lesson), lesson.slug).toBe('it');
     // Other interface languages show the English course.
-    for (const locale of ['es', 'pl', 'tr']) expect(getCourse('imat', locale)).toBe(english);
+    for (const locale of ['es', 'pl', 'tr', 'fr']) expect(getCourse('imat', locale)).toBe(english);
   });
 
   it('declares a course translated (for every page’s alternates) exactly when all its published lessons are', () => {
     for (const course of listCourses()) {
       const declared = TRANSLATED_COURSES[course.slug] ?? [];
       expect(Object.keys(course.translations ?? {}).sort(), course.slug).toEqual([...declared].sort());
-      for (const path of [coursePath(course), ...courseLessons(course).map((lesson) => lessonPath(course, lesson))]) {
+      for (const path of [
+        coursePath(course),
+        ...(course.slideDeck ? [slidesPath(course)] : []),
+        ...courseLessons(course).map((lesson) => lessonPath(course, lesson)),
+      ]) {
         expect(courseContentLangs(path), path).toEqual(['en', ...declared]);
       }
     }
@@ -133,19 +137,20 @@ describe('course content', () => {
         ...courseLessons(course).map((lesson) => lessonPath(course, lesson)),
       ]),
     ]);
-    for (const course of listCourses()) {
-      for (const link of internalLinks(course.introMd)) expect(known, `${course.slug} intro -> ${link}`).toContain(link);
+    const withoutLocale = (link: string) => link.replace(/^\/(?:it|tr|es|pl|fr)(?=\/|$)/, '') || '/';
+    for (const course of [...listCourses(), ...listCourses('it')]) {
+      for (const link of internalLinks(course.introMd)) expect(known, `${course.slug} (${course.lang ?? 'en'}) intro -> ${link}`).toContain(withoutLocale(link));
       if (course.slideDeck) {
-        for (const link of internalLinks(course.slideDeck.introMd)) expect(known, `${course.slug} slides intro -> ${link}`).toContain(link);
+        for (const link of internalLinks(course.slideDeck.introMd)) expect(known, `${course.slug} (${course.lang ?? 'en'}) slides intro -> ${link}`).toContain(withoutLocale(link));
         for (const slide of course.slideDeck.slides) {
           for (const text of [slide.bodyMd, slide.keyBoxMd, slide.notesMd]) {
-            for (const link of internalLinks(text)) expect(known, `${course.slug} slide ${slide.page} -> ${link}`).toContain(link);
+            for (const link of internalLinks(text)) expect(known, `${course.slug} (${course.lang ?? 'en'}) slide ${slide.page} -> ${link}`).toContain(withoutLocale(link));
           }
         }
       }
       for (const lesson of courseLessons(course)) {
         for (const [where, text] of lessonTexts(lesson)) {
-          for (const link of internalLinks(text)) expect(known, `${lesson.slug} ${where} -> ${link}`).toContain(link);
+          for (const link of internalLinks(text)) expect(known, `${lesson.slug} ${where} -> ${link}`).toContain(withoutLocale(link));
         }
       }
     }
@@ -354,9 +359,12 @@ describe('course pages in search', () => {
     expect(problems({ metaTitle: undefined }).some((problem) => problem.includes('metaTitle'))).toBe(false);
   });
 
-  it('titles each course page within the budget', () => {
+  it('titles each course and slide deck page within the budget', () => {
     for (const course of [...listCourses(), ...listCourses('it')]) {
-      expect(renderedTitle(pageTitle(course.metaTitle)).length, course.slug).toBeLessThanOrEqual(TITLE_BUDGET);
+      expect(renderedTitle(pageTitle(course.metaTitle)).length, `${course.slug} (${course.lang ?? 'en'})`).toBeLessThanOrEqual(TITLE_BUDGET);
+      if (course.slideDeck) {
+        expect(renderedTitle(pageTitle(course.slideDeck.metaTitle, course.shortTitle)).length, `${course.slug} slides (${course.lang ?? 'en'})`).toBeLessThanOrEqual(TITLE_BUDGET);
+      }
     }
   });
 
