@@ -36,7 +36,7 @@ dev server on a synced filesystem such as OneDrive.
 Local development and tests use SQLite. Production uses PostgreSQL; hosting and
 deployment are described in [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
 
-### Commands
+### Commandss
 
 | Command | What it does |
 | --- | --- |
