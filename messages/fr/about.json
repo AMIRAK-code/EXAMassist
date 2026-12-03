@@ -1,0 +1,468 @@
+{
+  "shared": {
+    "home": "Accueil",
+    "eyebrow": "À propos de {name}",
+    "inShort": "En bref",
+    "byline": "Par {publisher} · Publié le <published>{publishedDate}</published> · Mis à jour le <updated>{updatedDate}</updated>"
+  },
+  "editorialStandards": {
+    "meta": {
+      "title": "Normes éditoriales",
+      "description": "Comment UniExamer rédige et vérifie ses questions d’entraînement originales : résolution indépendante en aveugle, vérification des corrigés et mise en quarantaine au lieu de corrections silencieuses."
+    },
+    "title": "Normes éditoriales",
+    "lead": "Ce qui doit être vérifié avant qu’une question ne soit présentée à un utilisateur, et ce que nous refusons d’affirmer à son sujet par la suite.",
+    "inShort": "Chaque question d’entraînement sur {name} est un matériel original, rédigé et examiné par l’équipe d’éducation et d’évaluation d’UniExamer. Avant sa publication, un évaluateur indépendant la résout de zéro sans voir la réponse proposée, et la comparaison entre cette solution et le corrigé est effectuée par le même moteur de notation que l’application utilise. En cas de désaccord, la question est mise en quarantaine — et non corrigée discrètement. Les libellés de difficulté relèvent du jugement éditorial et non de statistiques étalonnées, et chaque affirmation concernant le format d’un examen provient du créateur du test et est datée.",
+    "original": {
+      "heading": "1. Toutes les questions sont originales",
+      "p1": "Le contrat de question n’autorise qu’une seule provenance pour tout contenu destiné à un apprenant : <code>original</code>, propriété exclusive d’UniExamer. Nous ne reproduisons, n’adaptons ni ne paraphrasons des banques de questions officielles, des formulaires retirés ou des éléments d’aucun autre éditeur, et aucun chemin de code ne permet la publication d’une question d’une autre provenance.",
+      "p2": "Chaque enregistrement de question identifie le rôle qui l’a rédigée et porte son statut de droits. Toute nouvelle question entre dans la banque en tant que <code>draft</code>, et n’atteint jamais les apprenants sans avoir franchi chaque étape ci-dessous."
+    },
+    "states": {
+      "heading": "2. Les cinq états d’une question",
+      "intro": "La publication est un état, non une opinion. Ce sont les cinq états exclusifs qu’une question peut revêtir, et un seul d’entre eux est proposé aux apprenants.",
+      "draft": "En cours de rédaction. Toute nouvelle question commence ici et ne peut contourner la file d’attente. Les brouillons ne sont jamais livrés à un apprenant.",
+      "inReview": "En attente de la résolution indépendante en aveugle. C’est le seul état pris en compte par l’exportation pour évaluation.",
+      "published": "Ayant passé avec succès chaque vérification automatique ainsi que la résolution indépendante. Seules les questions publiées sont proposées en entraînement, en diagnostic et en simulation.",
+      "quarantined": "L’évaluateur a été en désaccord avec le corrigé, ou n’a pas pu confirmer qu’une seule réponse est correcte. La question est retirée de la banque avec le motif enregistré, et y reste jusqu’à ce qu’elle soit réécrite et réussisse une nouvelle résolution en aveugle.",
+      "retired": "Retirée délibérément — remplacée ou rendue erronée par une modification de l’examen. Les résultats qui y font déjà référence restent inchangés, car une tentative pointe vers une version immuable de la question."
+    },
+    "automatic": {
+      "heading": "3. Ce que le code vérifie avant toute évaluation",
+      "intro": "Un validateur s’exécute sur chaque question du dépôt lors de chaque compilation. Ces vérifications sont peu coûteuses, systématiques et absolues : elles existent afin que l’examen porte sur la <em>justesse</em> de la question et non sur sa bonne forme.",
+      "checks": {
+        "duplicates": "Les choix de réponse ayant la même signification sont rejetés. Le texte des choix est d’abord normalisé numériquement, de sorte que « 0.50 », « .5 » et « 1/2 » entrent en collision en tant qu’une seule réponse proposée deux fois. La ponctuation n’est ignorée que lors de l’évaluation d’une lecture numérique, car aux examens du SAT et de l’ACT, la ponctuation fait souvent l’objet même de la question.",
+        "keyExists": "Le corrigé doit désigner des options existantes, et son type doit correspondre au type de réponse de la question. Une clé de sélection multiple incluant toutes les options est rejetée comme n’étant pas une vraie question.",
+        "numeric": "Les réponses numériques doivent être cohérentes : aucune plage dont le minimum excède le maximum, et aucune tolérance négative.",
+        "distractors": "Chaque mauvaise réponse nécessite une justification écrite expliquant pourquoi elle est fausse. L’absence ou la superficialité d’une telle justification bloque la publication.",
+        "explanationLength": "Les explications doivent véritablement expliquer : une explication de moins de 40 caractères n’est en aucun cas acceptée.",
+        "explanationNamesOption": "Une explication qui désigne une option comme étant la réponse — « la réponse est C », « l’option A doit donc être vraie » — doit nommer l’option clé correspondante. La vérification ne lit que les déclarations explicites ; elle constitue donc un filet de sécurité et non la preuve que chaque lettre est exacte.",
+        "references": "Une question faisant référence à un passage, un graphique ou un tableau doit pointer vers un élément existant.",
+        "reviewer": "Une question publiée doit nommer un évaluateur, et celui-ci ne doit pas être l’auteur de la question.",
+        "solveRecord": "Une question publiée doit comporter une date d’évaluation ainsi qu’un enregistrement complet de résolution indépendante dans lequel l’évaluateur était en accord avec le corrigé et a confirmé l’unicité de la réponse.",
+        "difficulty": "Une difficulté marquée comme empiriquement étalonnée est signalée, car nous ne disposons pas de données de réponses validées permettant un tel étalonnage."
+      },
+      "outro": "Une question échouant à l’une de ces vérifications n’est pas publiée. La compilation échoue en conséquence."
+    },
+    "blindSolve": {
+      "heading": "4. La résolution en aveugle par un évaluateur distinct",
+      "intro": "C’est le contrôle fondamental sur lequel repose l’ensemble du processus ; il convient donc d’être précis sur son fonctionnement. L’évaluateur n’est jamais l’auteur de la question. Un évaluateur qui peut voir la réponse proposée ne résout pas la question, il l’approuve. Par conséquent, l’évaluateur ne la voit jamais.",
+      "strippedHeading": "Le lot est épuré, puis l’épuration est vérifiée",
+      "stripped": "Les questions en attente d’évaluation sont exportées vers un fichier distinct dont le corrigé, l’explication et le raisonnement des distracteurs ont été supprimés. L’exportation relit ensuite ce qu’elle a écrit et échoue explicitement si l’un de ces trois champs apparaît n’importe où dans le fichier. Une fuite interrompt le lot plutôt que de dégrader discrètement l’évaluation.",
+      "scratchHeading": "L’évaluateur résout la question à partir de zéro",
+      "scratch": "L’évaluateur reçoit uniquement l’énoncé, les instructions, le passage ou le graphique et les choix de réponse, accompagnés d’une consigne précise sur la manière d’exprimer une réponse de ce type. Il consigne la réponse obtenue, ses notes de travail et indique s’il a confirmé qu’un seul choix est défendable.",
+      "mechanicalHeading": "La comparaison est mécanique",
+      "mechanical": "Il n’est jamais demandé à l’évaluateur s’il est d’accord. Sa réponse est analysée et soumise au même moteur de notation que celui qui évalue la tentative de l’apprenant, et c’est le moteur qui détermine si elle coïncide avec le corrigé de l’auteur. Cela élimine le mode d’échec le plus courant de la révision éditoriale : l’évaluateur qui demi-reconnaît la réponse voulue et se convainc de sa justesse.",
+      "quarantineHeading": "Le désaccord entraîne la mise en quarantaine, et non une correction",
+      "quarantine": "Si la réponse trouvée correspond au corrigé <em>et</em> que l’unicité a été confirmée, la question est publiée avec le rôle de l’évaluateur, la date et l’enregistrement complet de résolution joints. Dans tous les autres cas — non-concordance ou unicité non confirmée —, la question passe au statut <code>quarantined</code>, la réponse et les notes de l’évaluateur étant consignées dans le motif, et elle est retirée de la banque active. Rien dans ce processus ne cherche à deviner ce que l’auteur a « voulu dire ». Une question contestée demeure exclue jusqu’à ce qu’elle soit réécrite et passe avec succès une nouvelle résolution en aveugle."
+    },
+    "roles": {
+      "heading": "5. Répartition des rôles selon les registres",
+      "intro": "Voici la liste, étape par étape. Elle décrit fidèlement le contenu effectif des enregistrements de questions.",
+      "drafting": {
+        "term": "Rédaction",
+        "value": "L’équipe d’éducation et d’évaluation d’UniExamer, travaillant conformément à la taxonomie officielle de l’examen. Chaque enregistrement publié nomme le rôle de rédaction."
+      },
+      "checks": {
+        "term": "Vérifications automatiques",
+        "value": "Code : le validateur de contenu décrit à la section 3, exécuté sur chaque question à chaque compilation."
+      },
+      "blindSolve": {
+        "term": "Résolution en aveugle",
+        "value": "Un évaluateur distinct, recevant la question sans son corrigé, son explication ni les notes de distracteurs. Son rôle est consigné sur la question et ne coïncide jamais avec le rôle de rédaction."
+      },
+      "comparison": {
+        "term": "Comparaison avec le corrigé",
+        "value": "Code : le même moteur de notation qui évalue les réponses des apprenants."
+      },
+      "humanReview": {
+        "term": "Révision éditoriale",
+        "value": "L’équipe d’éducation et d’évaluation d’UniExamer examine les questions et les explications avant publication. Lorsqu’un évaluateur nommé a approuvé une version, la page de révision de la question le mentionne."
+      },
+      "reports": {
+        "term": "Signalements d’apprenants",
+        "value": "Traités dans un espace éditeur protégé par rôle via un compte éditeur authentifié."
+      }
+    },
+    "limits": {
+      "heading": "6. Ce que l’évaluation ne garantit pas",
+      "badgeEditorial": "Difficulté d’ordre éditorial",
+      "badgeNotCalibrated": "Non étalonné",
+      "badgeNoPrediction": "Aucune prédiction de score",
+      "p1": "Chaque question comporte la mention facile, moyenne ou difficile, et chacune de ces étiquettes reflète notre jugement éditorial quant à la difficulté intrinsèque de la question. Elles ne sont pas étalonnées sur des données de candidats, car nous ne disposons pas de données de réponses validées pour cela — et une étiquette prétendant le contraire constituerait une statistique inventée. Lorsqu’une question indique « empirique » comme fondement de difficulté, le validateur la signale.",
+      "p2": "Pour la même raison : une révision atteste qu’une question est correcte et non ambiguë. Elle n’indique en rien la position qu’un ensemble de telles questions vous vaudrait sur l’échelle de notation d’un examen. Les raisons pour lesquelles nous ne publions aucun score converti, centile ou estimation d’admission sont exposées dans la section <link>Fonctionnement de la notation</link>."
+    },
+    "examFacts": {
+      "heading": "7. Modalités de vérification et de datation des faits d’examen",
+      "p1": "Le format, la chronologie, la navigation, la politique relative aux calculatrices et la notation ne sont pas rédigés de mémoire. Chaque examen dispose d’un dossier de recherche consignant les affirmations vérifiées, les sources associées avec leur éditeur et leur statut de récupération, une date de vérification et — point le plus crucial — la liste explicite des éléments que le créateur du test ne publie <strong>pas</strong>.",
+      "p2": "Les documents de recherche du dépôt sont générés à partir de ces enregistrements par le biais d’une transformation pure, de manière délibérée, afin que la documentation ne puisse affirmer aucun point que l’enregistrement ne contiendrait pas déjà. Un fait change dans l’enregistrement et le document s’ensuit ; jamais l’inverse.",
+      "p3": "La liste des éléments non vérifiables possède un caractère contraignant. Lorsqu’une règle ne peut être vérifiée, la fonctionnalité qui en dépend est <em>désactivée</em> plutôt qu’estimée, et la page de l’examen indique quelle fonctionnalité est concernée et pour quelle raison. Lorsqu’une approximation est effectuée, elle est explicitement signalée comme telle sur la page correspondante : par exemple, le seuil de routage du second module dans notre simulation du Digital SAT relève de notre propre règle publiée, et non de celle du College Board.",
+      "p4": "Les faits sensibles aux dates, tels que les périodes d’inscription et les dates d’examen, font l’objet d’un cycle de révision plus court que les règles, et ces dernières sont revérifiées avant toute mise en production modifiant le comportement d’une simulation. Chaque enregistrement d’examen actuel a été vérifié le <time>{date}</time>."
+    },
+    "corrections": {
+      "heading": "8. Corrections",
+      "p1": "Les contrôles interceptent de nombreux problèmes mais jamais l’intégralité. Si une question vous paraît erronée, ambiguë ou mal formulée, signalez-le-nous. Le rapport est intégré à la file d’attente de l’espace éditeur, avec la question et la version consultée jointes.",
+      "p2": "Les corrections prennent la forme de nouvelles versions, sans jamais modifier ce qu’un apprenant a déjà visualisé. En septembre 2026, un audit a révélé qu’une réorganisation des options de réponse avait conduit 104 explications publiées à désigner les options par leurs anciennes lettres, dont 91 pointant vers une mauvaise option comme étant la réponse. Chacune a été corrigée sous forme de nouvelle version, retirée des nouvelles sessions jusqu’à ce qu’un évaluateur distinct ait revérifié les références aux options et qu’une nouvelle résolution en aveugle ait été validée, puis remise en service. Les tentatives antérieures conservent la version qui leur a été présentée. Une seconde vérification menée le même mois a permis à un évaluateur indépendant de tester chaque affirmation formulée par les 180 explications et notes de distracteurs restantes à propos des options. Elle a confirmé chaque corrigé tout en identifiant des énoncés erronés dans 37 questions, comme une note décrivant une erreur qui ne mène pas à l’option correspondante. Celles-ci ont été corrigées et examinées de la même manière, de même qu’un graphique dont les étiquettes de semaines ne correspondaient pas au texte.",
+      "cardTitle": "Vous avez repéré un problème dans une question ?",
+      "cardBody": "Aucun compte n’est requis. Cela prend environ une minute, et c’est le moyen le plus rapide d’éliminer une question défectueuse de la banque.",
+      "cardLink": "Signaler une question →"
+    },
+    "refusals": {
+      "heading": "9. Ce que nous refusons de faire",
+      "reproduce": "Reproduire, adapter ou paraphraser une question officielle. Chaque élément présent ici est le nôtre, et le contrat de contenu n’autorise rien d’autre.",
+      "scaled": "Publier un score converti, un centile, une tranche de score ou une probabilité d’admission. Aucun créateur de test que nous couvrons ne publie l’étalonnage statistique qui rendrait un tel chiffre honnête.",
+      "target": "Présenter un « score cible » pour un processus d’admission régi par un classement compétitif.",
+      "ours": "Présenter un libellé de difficulté, une règle de routage ou un aménagement de temps comme étant ceux de l’examen alors qu’ils relèvent de nos propres choix.",
+      "dates": "Actualiser une date de publication ou de mise à jour pour donner l’illusion de la fraîcheur. Les dates affichées sur ce site sont celles où le travail a réellement été effectué.",
+      "affiliation": "Prétendre à une affiliation ou à un parrainage de la part d’un créateur de test. Nous n’en avons aucun ; la mention légale figurant dans le pied de page constitue notre déclaration intégrale."
+    }
+  },
+  "howScoringWorks": {
+    "meta": {
+      "title": "Fonctionnement de la notation",
+      "description": "Ce qu’UniExamer restitue à l’issue d’une session d’entraînement (scores bruts, précision par matière, gestion du temps) et pourquoi aucun score converti, centile ou estimation d’admission n’est fourni."
+    },
+    "title": "Fonctionnement de la notation",
+    "lead": "Ce que signifie un résultat d’entraînement sur notre plateforme, ce qu’il omet délibérément, et la règle de notation réellement appliquée par chaque examen.",
+    "inShort": "Nous restituons ce que nous pouvons dénombrer : le nombre de réponses correctes, le nombre de questions laissées sans réponse, la répartition par thématique et par compétence, le temps passé et — lorsque l’examen applique une véritable pénalité pour les réponses incorrectes — vos points ajustés selon cette pénalité. Nous ne publions aucun score converti pour aucun examen, car les tables de conversion des réponses brutes en score normé ne sont rendues publiques pour aucun des tests que nous couvrons. Nous ne fournissons par ailleurs aucun centile ni aucune estimation d’issue d’admission.",
+    "report": {
+      "heading": "1. Contenu d’un résultat",
+      "raw": {
+        "term": "Scores bruts",
+        "value": "Le nombre de questions résolues correctement, le nombre d’erreurs et le nombre de questions omises."
+      },
+      "points": {
+        "term": "Points, en présence d’une pénalité d’examen",
+        "value": "Sur un examen comportant une notation négative, nous affichons également les points obtenus par rapport aux points possibles, en appliquant la pénalité officielle de l’examen. Pour un examen dépourvu de pénalité, les points et le score brut sont identiques."
+      },
+      "topic": {
+        "term": "Précision par thématique et compétence",
+        "value": "La même répartition ventilée par section, domaine de contenu et compétence individuelle, afin qu’une lacune reste visible plutôt que d’être lissée par une moyenne."
+      },
+      "pacing": {
+        "term": "Gestion du temps",
+        "value": "Le temps total ainsi que le temps médian par question, des données qui, sur un format chronométré, éclairent souvent davantage que le score brut."
+      },
+      "session": {
+        "term": "Nature de la session",
+        "value": "Chaque résultat indique la fidélité du format passé, les règles de notation officielles de l’examen telles que publiées, ainsi que la liste des règles non divulguées par le créateur du test."
+      },
+      "topicHeading": "Présentation de la précision par thématique",
+      "topicBody": "Chaque chiffre est accompagné du nombre de questions sur lequel il repose. En deçà de {min} réponses dans une thématique, le tableau de bord l’indique explicitement au lieu d’afficher un pourcentage."
+    },
+    "refuse": {
+      "heading": "2. Ce qu’un résultat ne contient jamais, et pourquoi",
+      "intro": "Il ne s’agit pas de fonctionnalités non encore développées, mais de chiffres qu’il est impossible, selon nous, de produire honnêtement à partir des publications des créateurs de tests. Par conséquent, le champ destiné à abriter un score officiel est laissé vide dans notre base de données plutôt que d’être rempli par une estimation.",
+      "scaled": {
+        "claim": "Un score converti (400–1600, 1–36, 120–180, 205–805, 130–170, etc.)",
+        "why": "Chacune de ces échelles résulte d’un étalonnage statistique, et aucun créateur de test que nous couvrons ne publie les tables, les paramètres d’items ou les transformations mis en œuvre. Un nombre généré en l’absence de ces données serait purement inventé, aussi sophistiqué soit son habillage."
+      },
+      "percentile": {
+        "claim": "Un centile ou une tranche de score",
+        "why": "Un centile est une mesure relative à une population de référence. Nous ne disposons d’aucune population de référence étalonnée, et un centile calculé à partir des utilisateurs ayant fréquenté ce site ne décrirait que nos visiteurs, et non les candidats à l’examen."
+      },
+      "admission": {
+        "claim": "Une probabilité d’admission ou un « score cible »",
+        "why": "Les décisions d’admission sont prononcées par des établissements selon des critères qu’ils maîtrisent, et plusieurs des processus que nous couvrons — dont celui de Bocconi — reposent sur des classements compétitifs sans seuil d’élimination publié. Il n’existe aucune arithmétique honnête permettant de relier une session d’entraînement à une issue d’admission."
+      },
+      "readiness": {
+        "claim": "Un verdict de préparation déguisé en mesure",
+        "why": "Nous vous indiquerons volontiers que vous avez réussi 6 questions sur 10 en Algèbre en y consacrant 2 minutes par question. Nous refuserons en revanche de transformer cette observation en prédiction de vos performances le jour de l’examen."
+      }
+    },
+    "twoCases": {
+      "heading": "3. Deux examens démontrant pourquoi la règle n’est pas unique",
+      "intro": "L’énoncé « aucun score converti » peut paraître uniforme. Il découle en réalité de deux logiques très distinctes, parfaitement illustrées par le Digital SAT et l’Online Bocconi Test.",
+      "satHeading": "Digital SAT — absence de pénalité, mais une échelle non arithmétique",
+      "satBadge": "Aucune pénalité en cas de réponse incorrecte",
+      "satP1": "Une réponse fausse et une absence de réponse valent toutes deux zéro ; par conséquent, lors du véritable examen, deviner au hasard n’est jamais moins avantageux que de laisser une question sans réponse. Ce point est simple. L’échelle de notation ne l’est pas : le College Board génère le score de section sur 200–800 à l’aide de la théorie de réponse à l’item (IRT) appliquée aux questions spécifiques administrées, et non par simple décompte des réponses justes. Ses propres directives indiquent que deux étudiants répondant correctement au même nombre de questions dans une section peuvent obtenir des scores de section différents.",
+      "satP2": "Les paramètres des items et la fonction de transformation vers l’échelle de notation ne sont pas publiés ; il n’existe donc aucun calcul permettant de convertir « 38 réponses correctes sur 44 à nos questions » en un score de section SAT. L’échelle 400–1600 est consignée sur nos pages d’examen en tant que fait objectif concernant le test. Nous n’y positionnons pas votre résultat.",
+      "bocconiHeading": "Online Bocconi Test — la pénalité est réelle et le total brut constitue le score",
+      "bocconiBadge": "Notation négative",
+      "bocconiP1": "Bocconi publie explicitement ses règles de notation : une réponse correcte rapporte +1 point, une absence de réponse rapporte 0, et une réponse fausse retranche 0,2 point — voire 0,33 point pour les questions de pensée critique comportant seulement trois options. La pénalité est attachée à l’item et non à l’examen global, raison pour laquelle le tableau ci-dessous indique la règle générale de l’épreuve tandis que notre moteur applique la pénalité renforcée aux items concernés.",
+      "bocconiP2": "Il en découle deux conséquences pratiques et non théoriques. Premièrement, omettre une réponse l’emporte incontestablement sur la devinette aveugle, ce qui contredit le conseil valable pour le SAT. Deuxièmement, il n’y a aucune échelle à estimer : le résultat communiqué par Bocconi <em>est</em> le total brut ajusté des pénalités sur 50, accompagné de sous-scores par domaine et des décomptes de réponses correctes, fausses et omises. Notre écran de résultats adopte donc la même structure d’information, sans aller au-delà.",
+      "bocconiP3": "Bocconi précise qu’un candidat obtenant un score inférieur à 17 « ne sera pas pris en considération dans le processus de sélection ». Il s’agit d’un plancher d’admissibilité et non d’une note de passage ou d’un objectif : l’admission est déterminée par un classement compétitif pondérant le test à 55 % et la moyenne du lycée à 45 %, sans qu’aucun seuil ne soit publié pour un programme ou une session de recrutement."
+    },
+    "table": {
+      "heading": "4. La règle de notation pour chaque examen couvert",
+      "intro": "Il s’agit des règles officielles publiées par les examens eux-mêmes, que notre moteur applique lors d’une tentative d’entraînement. L’échelle officielle rapportée dans la dernière colonne constitue un fait relatif à l’examen : nous l’enregistrons, sans générer de score sur cette base.",
+      "caption": "Points attribués par réponse et échelle officielle rapportée par le créateur du test. Aucun examen de ce tableau ne dispose d’une table de conversion publique de score brut en score converti ; aucun score normé n’est par conséquent produit.",
+      "exam": "Examen",
+      "correct": "Correct",
+      "wrong": "Faux",
+      "omitted": "Omis",
+      "scale": "Échelle officielle rapportée",
+      "negativeMarking": "Notation négative",
+      "noPenalty": "Aucune pénalité",
+      "noScale": "Aucune échelle unique rapportée",
+      "exception": "Une exception non représentable dans le tableau : sur les deux variantes de Bocconi, les questions de pensée critique proposées avec trois choix de réponses entraînent une pénalité alourdie de 0,33 point au lieu de 0,2. Cette pénalité s’applique à l’item individuel, la colonne ci-dessus indiquant la règle générale de l’examen."
+    },
+    "noScaled": {
+      "heading": "5. Les raisons de l’absence de score converti, examen par examen",
+      "intro": "Les motifs diffèrent suffisamment pour justifier une lecture attentive concernant l’examen que vous préparez. Chacun correspond au motif consigné dans notre configuration d’examen, auquel renvoie également la note méthodologique de votre écran de résultats.",
+      "summary": "Pourquoi aucun score converti pour l’examen {exam} ?"
+    },
+    "ours": {
+      "heading": "6. Les éléments qui nous appartiennent, signalés comme tels",
+      "intro": "Certains aspects nécessitent un choix de notre part, en l’absence de publication par le créateur du test. Le cas échéant, ce choix est explicitement mentionné sur l’écran concerné et n’est jamais présenté comme une règle officielle de l’examen :",
+      "difficulty": "<strong>Libellés de difficulté.</strong> Les mentions facile, moyen et difficile relèvent de notre jugement éditorial. Elles ne sont pas étalonnées sur des données de candidats — voir les <link>normes éditoriales</link>.",
+      "routing": "<strong>Seuils de routage adaptatif.</strong> Lorsqu’un examen bascule d’un module à l’autre, le seuil réel n’est pas public. Le seuil que nous utilisons est le nôtre, il est indiqué sur la simulation et conservé avec la tentative afin qu’une reprise restitue le même parcours.",
+      "counts": "<strong>Nombre d’items lorsque l’examen ne les publie pas,</strong> ainsi que tout paramètre de temps additionnel, conçu comme un outil d’étude et non comme la réplique d’un aménagement d’épreuve."
+    },
+    "using": {
+      "heading": "7. Tirer parti d’un résultat malgré tout",
+      "body": "Le score brut d’une seule session constitue un échantillon restreint, et l’assimiler à une mesure définitive est le meilleur moyen d’être induit en erreur. Deux éléments d’un résultat s’avèrent véritablement instructifs dès le début : les domaines de contenu où vous commettez des erreurs répétées, et la gestion de votre temps. Tous deux sont présentés par thématique et par compétence précisément parce qu’ils sont actionnables, contrairement à un chiffre global isolé.",
+      "alertTitle": "Un résultat d’entraînement est un signal d’étude, et non une note",
+      "alertBody": "Rien ici ne constitue une prédiction de vos performances le jour J ou d’une décision d’admission. Si vous souhaitez comprendre la signification d’un score donné pour un examen, son guide de format consigne l’échelle officielle, les règles publiées ainsi que les éléments que le créateur du test ne publie pas.",
+      "browse": "Consulter les guides de format et de notation des examens →"
+    }
+  },
+  "privacy": {
+    "meta": {
+      "title": "Politique de confidentialité",
+      "description": "Politique de confidentialité : deux cookies (session et langue), aucune publicité ni outil d’analyse tiers, paiements traités via Stripe, et exportation ou suppression depuis votre compte."
+    },
+    "breadcrumb": "Politique de confidentialité",
+    "languageVersions": "Cette politique est publiée en anglais, italien, turc, espagnol et polonais. En cas de divergence entre les versions linguistiques, la version anglaise fait foi.",
+    "title": "Politique de confidentialité",
+    "lead": "Ce que cette application stocke, pourquoi elle le stocke et ce qu’elle s’abstient délibérément de collecter.",
+    "inShort": "Vous pouvez utiliser {name} sans nous fournir aucune information : pratiquer sans compte crée un enregistrement d’invité qui ne contient aucune donnée personnelle. Si vous créez un compte, nous conservons votre adresse électronique, un hachage salé de votre mot de passe, vos paramètres d’étude ainsi que votre historique d’entraînement. Nous déposons deux cookies propres : l’un sert uniquement à vous maintenir connecté, et l’autre retient exclusivement la langue que vous avez choisie (Stripe ajoute ses propres cookies de prévention des fraudes uniquement là où vous saisissez une carte bancaire). Aucune publicité ni aucun outil d’analyse tiers n’est utilisé. Si vous achetez une formule, Stripe traite le paiement dans ses propres champs de carte sécurisés et nous conservons uniquement les formules que vous détenez. Vous pouvez exporter ou supprimer vos données depuis votre <link>page de compte</link>. La connexion avec Google est facultative : si vous l’utilisez, Google nous transmet votre adresse électronique et votre nom, et un troisième cookie qui nous appartient ne persiste que pendant les quelques minutes que dure la connexion.",
+    "updated": "Publié par {publisher} · dernière mise à jour le <time>{date}</time>",
+    "hold": {
+      "heading": "1. Ce que nous conservons",
+      "session": {
+        "term": "Un cookie de session",
+        "value": "Un cookie nommé examer_session. Il contient un jeton aléatoire, est configuré avec les attributs HttpOnly et SameSite=Lax, est marqué Secure en production et dure 30 jours pour un compte ou 7 jours pour une session invité. Le serveur stocke uniquement un hachage SHA-256 du jeton, de sorte que la table des sessions ne peut en aucun cas servir à usurper l’identité de quiconque."
+      },
+      "language": {
+        "term": "Un cookie de langue",
+        "value": "Un cookie nommé NEXT_LOCALE. Il est défini lorsque vous ouvrez une page dans une langue donnée ou en sélectionnez une dans le menu des langues, et il ne contient que le code de cette langue (par exemple « it »), afin qu’un lien sans indication de langue s’ouvre dans celle que vous avez utilisée en dernier. Il dure jusqu’à un an et est configuré avec l’attribut SameSite=Lax. Il s’agit d’un cookie fonctionnel : il n’est pas lié à votre compte, aucune information le concernant n’est stockée sur notre serveur et il n’est employé ni pour le suivi, ni pour la publicité, ni pour la mesure d’audience."
+      },
+      "guest": {
+        "term": "Un compte invité, si vous ne vous inscrivez jamais",
+        "value": "Pratiquer sans compte crée un véritable enregistrement utilisateur afin que votre historique soit conservé et puisse être récupéré ultérieurement. Il ne contient ni adresse électronique, ni mot de passe, ni nom — rien qui permette d’identifier une personne."
+      },
+      "credentials": {
+        "term": "Votre adresse électronique et votre mot de passe, si vous créez un compte",
+        "value": "L’adresse électronique est stockée telle que vous l’avez saisie, convertie en minuscules. Le mot de passe n’est jamais stocké : nous conservons un hachage salé au format scrypt et effectuons la comparaison avec celui-ci. Nous consignons également le moment où vous avez confirmé l’adresse à l’aide d’un code, le cas échéant."
+      },
+      "google": {
+        "term": "Les détails de votre compte Google, si vous vous connectez avec Google",
+        "value": "La connexion avec Google est facultative. Si vous la choisissez, Google nous transmet l’identifiant de votre compte Google, votre adresse électronique, l’indication que Google a confirmé cette adresse, votre nom ainsi que l’adresse Web de votre photo de profil. Nous conservons l’identifiant du compte afin que seul ce compte Google puisse accéder à votre compte, même si une adresse électronique venait à changer par la suite ; l’adresse électronique, en tant qu’adresse de votre compte, marquée comme confirmée ; et, pour un nouveau compte, votre prénom comme nom d’affichage, que vous pouvez modifier ou effacer. Votre nom complet et votre photo ne sont pas stockés. Nous ne voyons jamais votre mot de passe Google et ne demandons rien d’autre à Google : ni contacts, ni calendrier, ni accès ultérieur à votre compte Google. Pendant que vous naviguez sur les pages de Google, un cookie qui nous appartient, nommé examer_google, détient une valeur aléatoire reliant la réponse de Google à votre navigateur ; il dure au maximum 10 minutes et est supprimé dès votre retour. Le serveur conserve un bref enregistrement de chaque tentative de connexion initiée (valeurs aléatoires à usage unique, principalement sous forme de hachages, ainsi que la page vers laquelle vous rediriger), qui est consommé à votre retour et supprimé un jour après son expiration. Si un compte possédant la même adresse existe déjà et que cette adresse n’a jamais été confirmée, l’association de Google à ce compte supprime son mot de passe et le déconnecte partout, car quiconque a choisi ce mot de passe n’a jamais prouvé être propriétaire de l’adresse ; vous pourrez en définir un nouveau grâce à un code de réinitialisation."
+      },
+      "codes": {
+        "term": "Codes électroniques à usage unique, si vous en faites la demande",
+        "value": "Lorsque vous demandez un code de connexion ou de réinitialisation de mot de passe, ou lorsque vous confirmez votre adresse, nous enregistrons l’objet du code, l’adresse destinataire, ses dates d’émission et d’expiration, le nombre de tentatives erronées ainsi que son statut d’utilisation. Le code lui-même n’est jamais stocké : seul un hachage associé à une clé secrète est conservé. Un code fonctionne une seule fois et expire au bout de 10 minutes. La demande d’un nouveau code supprime le précédent, et les codes expirés depuis plus d’un jour sont supprimés lors de la demande de code suivante."
+      },
+      "profile": {
+        "term": "Profil et paramètres d’étude facultatifs",
+        "value": "Un nom d’affichage, un examen cible, une date cible, un objectif d’étude hebdomadaire en minutes et une mention déclarative indiquant si vous avez moins de 16 ans. Nous ne demandons ni date de naissance, ni établissement scolaire, ni pays, ni numéro de téléphone."
+      },
+      "history": {
+        "term": "Votre historique d’entraînement",
+        "value": "Les tentatives que vous débutez, les réponses que vous fournissez, les questions que vous marquez d’un drapeau, le temps passé sur chaque question ainsi que le résultat calculé de chaque tentative."
+      },
+      "reports": {
+        "term": "Signalements de questions que vous nous envoyez",
+        "value": "La question signalée, la raison choisie, le texte saisi dans le champ de détails ainsi que votre identifiant utilisateur si vous étiez connecté lors de l’envoi."
+      },
+      "tutor": {
+        "term": "Requêtes auprès du tuteur par IA (uniquement si vous l’utilisez)",
+        "value": "Lorsque vous appuyez sur un bouton pour demander un indice, une explication approfondie ou un guide post-examen au tuteur par IA optionnel, nous consignons votre demande, l’horodatage et sa réussite afin de faire respecter le quota quotidien. Les guides post-examen sont stockés sur votre compte pour que vous puissiez les consulter à nouveau ; les indices et explications concernent une question plutôt que vous-même et sont enregistrés sans votre identifiant."
+      },
+      "billing": {
+        "term": "Facturation (uniquement si vous achetez une formule)",
+        "value": "Lorsque vous achetez une formule, nous créons un profil client pour vous auprès de Stripe, notre prestataire de paiement, avec votre adresse électronique, votre nom d’affichage (le cas échéant) et votre identifiant de compte. Nous conservons les identifiants client et d’abonnement Stripe, chaque formule ainsi que l’examen couvert, son statut, sa date de renouvellement, ainsi que la date à laquelle vous avez demandé un accès immédiat et reconnu la perte du droit de rétractation. Les détails de votre carte sont saisis dans des champs fournis par Stripe sur nos pages de paiement et de compte, et sont transmis directement à Stripe ; ils n’atteignent jamais nos serveurs. Nous affichons la marque de la carte et les quatre derniers chiffres récupérés auprès de Stripe sur votre page de compte."
+      },
+      "staff": {
+        "term": "Ce que notre équipe peut consulter et modifier",
+        "value": "Nos administrateurs peuvent consulter votre compte : votre adresse électronique, votre nom d’affichage, vos dates d’inscription et de dernière activité, votre mode de connexion, vos formules et paiements tels qu’enregistrés ici, ainsi que les totaux de vos entraînements. Ils utilisent ces informations pour répondre aux demandes d’assistance et gérer les accès. Ils peuvent vous attribuer une formule pour un nombre de jours défini sans paiement, mettre fin à un accès qu’ils ont accordé et modifier le rôle d’un compte ; chacune de ces modifications est enregistrée avec l’identité de son auteur, la date et le motif, et figure dans votre exportation de données. Ils ne voient jamais votre mot de passe ni les détails de votre carte."
+      },
+      "rateLimits": {
+        "term": "Compteurs de limitation de débit (rate-limiting)",
+        "value": "Pour contrer les abus, nous comptabilisons les requêtes par appelant sur des fenêtres temporelles fixes. La clé du compteur correspond à un hachage SHA-256 d’un identifiant, de sorte qu’aucune adresse IP brute n’est jamais écrite dans la base de données."
+      },
+      "totals": {
+        "term": "Totaux quotidiens (sans données personnelles)",
+        "value": "Pour évaluer l’utilité de nos pages d’examens, nous conservons de simples totaux quotidiens pour quelques événements : les consultations des pages d’examens et de la page des tarifs, les processus de paiement initialisés et les formules achetées, chacun associé à l’examen concerné ainsi qu’à une source générale pour les consultations de pages (moteur de recherche, assistant IA, ce site, un autre site ou aucune). Chaque total représente uniquement un nombre pour une journée. Aucun identifiant de compte, cookie, adresse IP, détail de navigateur ni adresse de provenance complète n’est enregistré, ce qui garantit qu’aucun total ne peut être relié à votre personne. Le fait d’avoir commencé ou achevé un test gratuit relève de votre historique d’entraînement mentionné ci-dessus."
+      }
+    },
+    "doNot": {
+      "heading": "2. Ce que nous ne faisons pas",
+      "advertising": "Aucune publicité, ni aucun pixel publicitaire ou de traçage de quelque nature que ce soit.",
+      "analytics": "Aucun outil d’analyse tiers. Il n’y a ni Google Analytics, ni SDK d’analyse de produit, ni enregistrement de session.",
+      "cards": "Aucune information de carte bancaire. Les numéros de carte sont saisis dans les champs sécurisés de Stripe sur notre page de paiement, de sorte qu’ils sont envoyés à Stripe et ne sont jamais stockés ni consultés par nous.",
+      "cookies": "Aucun cookie autre que le cookie de session et le cookie de langue, à deux exceptions près. Lorsque vous saisissez une carte (lors du paiement ou de la mise à jour de votre carte sur la page de compte), le script de paiement de Stripe installe ses propres cookies de prévention des fraudes (__stripe_mid et __stripe_sid). Si vous choisissez de vous connecter avec Google, un cookie supplémentaire nous appartenant, examer_google, n’existe que pendant les quelques minutes que dure la connexion, tel que décrit précédemment. Rien n’est stocké sur votre appareil à des fins publicitaires, de mesure ou de personnalisation ; les totaux quotidiens décrits ci-dessus sont comptabilisés sur notre serveur et n’identifient personne. Le stockage interne du navigateur conserve deux notes de travail qui ne le quittent jamais : les réponses en attente d’envoi vers notre serveur et l’état de connexion du navigateur (en tant qu’invité ou via un compte), afin que les pages servies sous forme de fichiers prêts à l’emploi puissent afficher votre propre menu. La déconnexion efface ces deux éléments.",
+      "selling": "Aucune vente, location ou transmission de données personnelles à des tiers à leurs propres fins.",
+      "ai": "Aucune intelligence artificielle sans votre demande expresse. Le tuteur par IA optionnel ne transmet rien tant que vous n’avez pas appuyé sur l’un de ses boutons, et son usage n’est jamais requis pour s’entraîner : chaque question dispose de sa propre explication révisée.",
+      "marketing": "Aucun marketing par courrier électronique sans votre consentement. Nous vous envoyons par courriel des codes de connexion ainsi que des messages relatifs à votre compte ou à vos achats. Les actualités sur les cours et les tests, ainsi que les offres occasionnelles, ne vous sont envoyées que si vous cochez la case distincte prévue à cet effet lors de l’inscription ou si vous activez cette option dans votre compte ; vous pouvez la désactiver à tout moment depuis celui-ci ou à l’aide du lien présent dans ces courriels."
+    },
+    "why": {
+      "heading": "3. Pourquoi nous conservons ces données",
+      "signedIn": "<strong>Pour vous maintenir connecté.</strong> C’est l’unique rôle du cookie de session.",
+      "language": "<strong>Pour afficher le site dans votre langue.</strong> C’est l’unique rôle du cookie de langue.",
+      "history": "<strong>Pour vous restituer votre historique d’entraînement.</strong> Les résultats, les ventilations par thèmes et le comportement « ne plus me montrer cette question avant un mois » nécessitent tous la conservation de l’historique.",
+      "fix": "<strong>Pour corriger les questions défectueuses.</strong> Un signalement indique à nos éditeurs quelle question et quelle version examiner.",
+      "tutor": "<strong>Pour répondre à une requête de tuteur par IA que vous avez initiée.</strong> Uniquement lorsque vous activez le bouton, et exclusivement avec le contenu de la question ainsi que les indicateurs de performance décrits à la section « Services que nous utilisons » ci-dessous.",
+      "codes": "<strong>Pour envoyer les codes que vous demandez.</strong> Un code de connexion, un code de réinitialisation de mot de passe ou le code confirmant votre adresse lors de la création d’un compte.",
+      "google": "<strong>Pour vous permettre de vous connecter avec Google, si vous le souhaitez.</strong> Les informations transmises par Google sont utilisées exclusivement pour rechercher ou créer votre compte et pour confirmer votre adresse.",
+      "abuse": "<strong>Pour prévenir les abus.</strong> Les tentatives de connexion, les inscriptions, la création de comptes invités, le lancement de tentatives, l’enregistrement de réponses, les codes électroniques et les signalements de questions font tous l’objet d’une limitation de débit.",
+      "noProfiling": "Nous ne dressons pas votre profil, nous ne constituons aucun public cible publicitaire et nous n’utilisons pas votre historique d’entraînement à d’autres fins que de vous l’afficher et de sélectionner des questions que vous n’avez pas vues récemment."
+    },
+    "security": {
+      "heading": "4. Comment ces données sont protégées",
+      "passwords": "Les mots de passe sont hachés à l’aide de scrypt et d’un sel propre à chaque mot de passe. La fuite d’une base de données ne compromet pas les mots de passe en clair.",
+      "sessions": "Les jetons de session sont stockés uniquement sous forme de hachages SHA-256, de sorte qu’une base de données compromise ne divulgue pas non plus de sessions actives.",
+      "codes": "Les codes envoyés par courriel sont stockés uniquement sous la forme de hachages générés avec une clé secrète absente de la base de données. Chacun est à usage unique, expire au bout de 10 minutes et cesse de fonctionner après cinq erreurs de saisie.",
+      "google": "La connexion avec Google emploie le flux par code d’autorisation avec PKCE. Chaque connexion est à usage unique et ne fonctionne que dans le navigateur qui l’a initiée ; nous vérifions la signature ainsi que chaque déclaration du jeton transmis par Google avant de lui accorder notre confiance. Un compte est lié à l’identifiant permanent du compte Google, et non à son adresse électronique.",
+      "scoping": "Chaque page privée et chaque route API privée résout votre identité côté serveur et filtre les données en fonction de votre propre identifiant utilisateur. Un identifiant présent dans une URL n’est jamais considéré comme fiable pour vous identifier.",
+      "origin": "Les requêtes modifiant l’état sont vérifiées par rapport à l’origine propre du site, en plus du paramètre de cookie SameSite.",
+      "rateLimitKeys": "Les clés de limitation de débit sont hachées, de sorte qu’aucune adresse IP brute n’est stockée."
+    },
+    "services": {
+      "heading": "Services que nous utilisons",
+      "intro": "Ces services externes reçoivent des données uniquement aux fins décrites dans les présentes.",
+      "email": "<strong>Brevo (courrier électronique).</strong> Assure l’acheminement des codes de connexion à usage unique. Pour chaque message contenant un code, le service reçoit l’adresse du destinataire, l’objet ainsi que le message en texte brut renfermant le code. Brevo est également utilisé pour l’envoi des courriels relatifs au compte et des actualités aux utilisateurs qui en ont fait la demande : à cette fin, il conserve votre adresse électronique, votre langue d’interface et votre souhait de recevoir ou non les actualités.",
+      "payments": "<strong>Stripe (paiements).</strong> Lorsque vous achetez une formule, nous créons un client Stripe contenant l’adresse électronique de votre compte, votre nom d’affichage (le cas échéant) et votre identifiant de compte ; Stripe collecte votre carte dans ses propres champs sécurisés sur notre page de paiement. Le script Stripe.js est chargé depuis js.stripe.com exclusivement sur les pages de paiement et de compte.",
+      "google": "<strong>Google (connexion facultative).</strong> Si vous choisissez de vous connecter avec Google, Google est informé de votre connexion à ce site et nous transmet votre adresse électronique ainsi que votre nom.",
+      "ai": "<strong>Anthropic (tuteur par IA optionnel).</strong> Lorsque vous actionnez un bouton du tuteur, le serveur transmet à Anthropic, via son API, la question, ses propositions, notre explication révisée, la réponse que vous avez sélectionnée ainsi que, pour un guide post-examen, les résultats agrégés de la session. Aucun nom, aucune adresse électronique, aucun identifiant de compte ni aucun texte libre saisi par vos soins n’est transmis.",
+      "retention": "<strong>Durée de conservation.</strong> Les sessions prennent fin après 30 jours (7 jours pour un invité), les fenêtres de limitation de débit sont purgées après 24 heures, les codes électroniques expirent selon les modalités décrites ci-dessus, et le cookie de langue demeure un an dans votre navigateur. Votre compte et votre historique d’entraînement sont conservés jusqu’à ce que vous supprimiez votre compte."
+    },
+    "controls": {
+      "heading": "5. Ce que vous pouvez faire",
+      "export": "<strong>Exporter.</strong> Téléchargez l’intégralité des données associées à votre compte depuis votre page de compte.",
+      "delete": "<strong>Supprimer.</strong> Supprimez votre compte depuis le même emplacement. Le compte est alors marqué comme supprimé : il cesse de fonctionner et n’apparaît plus nulle part sur le site.",
+      "signOut": "<strong>Se déconnecter partout.</strong> La déconnexion détruit la session ; la réinitialisation de votre mot de passe détruit l’ensemble des sessions associées au compte.",
+      "guest": "<strong>Rester invité.</strong> Si vous ne vous inscrivez jamais, aucune donnée personnelle n’est à exporter ou à supprimer de toute façon — la suppression du cookie de session met fin à la session.",
+      "language": "<strong>Modifier ou effacer votre langue.</strong> Sélectionnez une autre langue dans le menu des langues à tout moment, ou supprimez le cookie de langue dans votre navigateur ; le site affichera alors l’anglais ou la langue demandée par votre navigateur.",
+      "accountLink": "Accéder à votre page de compte →"
+    }
+  },
+  "terms": {
+    "meta": {
+      "title": "Conditions d’utilisation",
+      "description": "Conditions d’utilisation de ce site de préparation aux examens : nature du service, comptes, formules payantes, utilisation acceptable et notre contenu."
+    },
+    "breadcrumb": "Conditions d’utilisation",
+    "title": "Conditions d’utilisation",
+    "languageVersions": "Ces conditions sont publiées en anglais, italien, turc, espagnol et polonais. En cas de divergence entre les versions linguistiques, la version anglaise fait foi.",
+    "updated": "Dernière mise à jour le <time>{date}</time>.",
+    "service": {
+      "heading": "Nature du service",
+      "p1": "{name} est un outil d’étude. Il fournit des questions d’entraînement originales, des explications détaillées et des guides décrivant le format officiel et les règles de notation de plusieurs tests d’admission universitaires. Il s’agit d’une aide à la préparation et de rien d’autre.",
+      "p2": "Les guides, les exemples de questions et les pages de présentation des formats sont accessibles à tous. Un compte gratuit permet également de passer le test diagnostique gratuit de chaque examen qui en propose un (avec les mêmes questions fixes pour chaque compte et des résultats complets) et d’enregistrer ses scores aux tests d’entraînement officiels. Les séances d’entraînement, les sections chronométrées, les simulations complètes, le plan d’étude et le suivi des progressions requièrent un Passe Examen Unique ou une formule Plus, décrits ci-dessous. Le tuteur par IA n’est pas en vente pour le moment."
+    },
+    "plans": {
+      "heading": "Formules et paiements",
+      "plans": "Un <strong>Passe Examen Unique</strong> donne accès aux formats d’entraînement actuellement disponibles pour l’examen unique de votre choix, assortis d’explications détaillées, du plan d’étude et du suivi de progression, pour une durée de six mois civils à compter de la confirmation du paiement. Payé en une seule fois sans renouvellement, il n’est commercialisé que pour un examen disposant d’au moins un format d’entraînement ouvert. La formule <strong>Plus</strong> offre les mêmes avantages pour l’ensemble des examens, facturée mensuellement ou annuellement ; le montant annuel est prélevé en totalité au début de chaque année. Aucune de ces formules n’inclut le tuteur par IA. La formule <strong>Premium</strong>, qui l’intégrera, a été annoncée mais n’est pas encore en vente. Les formules et les tarifs figurent sur la <link>page des tarifs</link>. Les prix sont facturés dans la devise indiquée lors du paiement et s’entendent TVA incluse, le cas échéant.",
+      "payment": "Le paiement est prélevé par Stripe, notre prestataire de paiement : en une seule fois pour un passe, et au début de chaque mois ou année pour la formule Plus. Les informations de carte bancaire sont saisies dans les champs sécurisés fournis par Stripe sur notre page de paiement et sont transmises directement à Stripe ; elles ne nous parviennent jamais.",
+      "renewal": "L’abonnement Plus se renouvelle automatiquement à la fin de chaque mois ou année jusqu’à sa résiliation. Vous pouvez l’annuler à tout moment depuis <link>votre compte</link> ; il reste alors actif jusqu’à la fin de la période déjà réglée, et aucun prélèvement supplémentaire n’est effectué. Un Passe Examen Unique ne se renouvelle jamais.",
+      "start": "Un passe ou une formule prend effet dès la confirmation de votre paiement. Les six mois d’un passe sont comptés à partir de cet instant et prennent fin à la date indiquée dans votre compte. Lors du paiement, vous nous demandez expressément de démarrer l’accès immédiatement et reconnaissez qu’une fois cet accès débuté, vous perdez votre droit de rétractation de 14 jours. Nous conservons un enregistrement de cette action.",
+      "failed": "En cas d’échec du paiement de renouvellement pour la formule Plus, Stripe effectue de nouvelles tentatives pendant une période limitée et votre accès est maintenu jusqu’à la fin de la période couverte par le paiement précédent. Si l’échec persiste, la formule prend fin.",
+      "priceChange": "En cas de modification tarifaire, un abonnement Plus bascule au nouveau tarif uniquement lors d’un renouvellement ultérieur, et nous vous en informerons au préalable. Une formule achetée avant une modification conserve ce qu’elle incluait, à son tarif initial, jusqu’à son terme.",
+      "deletion": "La suppression de votre compte annule immédiatement vos abonnements et met un terme à tout passe, de sorte qu’aucun frais supplémentaire n’est prélevé pour un compte qui n’existe plus.",
+      "refund": "Si un paiement fait l’objet d’un remboursement intégral, l’accès correspondant prend fin dès l’exécution du remboursement. Les conditions d’attribution des remboursements sont encore en cours de définition."
+    },
+    "independence": {
+      "heading": "Indépendance et marques",
+      "descriptive": "Les noms d’examens sont employés à des fins descriptives, afin d’indiquer l’examen auquel se rapporte un guide ou une série de questions. Aucune mention ici ne saurait être interprétée comme une revendication de partenariat, de parrainage, de licence ou d’accréditation."
+    },
+    "noPromise": {
+      "heading": "Ce que nous ne garantissons pas",
+      "score": "Nous ne garantissons aucun score, aucune progression de score, aucun résultat d’admission ni aucune probabilité d’admission. Nous ne calculons pas de telles estimations, car aucune des données en notre possession ne le permettrait.",
+      "fidelity": "Nous ne garantissons pas que notre entraînement restitue fidèlement un examen réel. Chaque format d’entraînement comporte une mention indiquant son degré de similarité ainsi que ses divergences.",
+      "current": "Nous ne garantissons pas que les informations relatives aux examens présentées ici soient actualisées. Les concepteurs de tests modifient leurs épreuves. Chaque affirmation factuelle mentionne sa source ainsi que la date de notre vérification, et la source officielle prévaut toujours. Veuillez effectuer vos propres vérifications avant de vous y fier pour prendre une décision.",
+      "service": "Nous ne garantissons pas un service ininterrompu ou exempt d’erreurs, et ce cadre ne constitue pas un environnement sécurisé pour des examens à fort enjeu. L’entraînement sur navigateur ne saurait faire l’objet d’une surveillance."
+    },
+    "conduct": {
+      "heading": "Votre compte et votre conduite",
+      "noAccount": "Vous pouvez consulter les guides et tester l’exemple de question sans posséder de compte. Les séances d’entraînement en requièrent un.",
+      "password": "Si vous créez un compte, gardez votre mot de passe strictement confidentiel. Informez-nous si vous soupçonnez qu’une tierce personne l’a utilisé.",
+      "abuse": "Ne tentez pas d’accéder au compte ou aux données d’autrui, de perturber le service ou d’extraire massivement la banque de questions.",
+      "delete": "Vous pouvez supprimer votre compte à tout moment depuis <link>les paramètres de votre compte</link>, ce qui aura pour effet de supprimer votre historique d’entraînement."
+    },
+    "content": {
+      "heading": "Notre contenu",
+      "body": "Les questions, explications et guides figurant sur ce site constituent notre œuvre originale. Vous pouvez les utiliser dans le cadre de vos études personnelles. Vous n’êtes pas autorisé à les republier, les revendre, les redistribuer ou à les employer pour entraîner un modèle d’apprentissage automatique sans autorisation préalable."
+    },
+    "reporting": {
+      "heading": "Signaler un problème",
+      "body": "Si une question vous semble erronée, <link>signalez-la</link>. Nous préférons retirer un élément que de laisser une question défectueuse dans la banque."
+    },
+    "changes": {
+      "heading": "Modifications",
+      "body": "En cas de modification substantielle des présentes conditions, la date indiquée ci-dessus sera mise à jour en conséquence, sans rétroactivité."
+    },
+    "privacyLink": "Politique de confidentialité"
+  },
+  "reportQuestion": {
+    "meta": {
+      "title": "Signaler une question",
+      "description": "Signalez-nous une question qui vous paraît erronée, ambiguë ou incomplète."
+    },
+    "title": "Signaler une question",
+    "lead": "Si une question vous semble erronée, ambiguë ou incomplète, faites-le-nous savoir. Nous préférons retirer un élément que de laisser une question défectueuse dans la banque.",
+    "process": {
+      "heading": "Traitement de votre signalement",
+      "resolve": "Un éditeur résout de nouveau la question de manière indépendante, sans consulter la correction enregistrée.",
+      "quarantine": "Si la correction est erronée ou si une seconde réponse s’avère véritablement défendable, la question est placée en <strong>quarantaine</strong>, plutôt que d’être modifiée discrètement. Les éléments mis en quarantaine quittent immédiatement la banque active.",
+      "replacement": "Une question de remplacement est rédigée et fait l’objet de la même résolution indépendante en aveugle avant d’être publiée.",
+      "pinned": "Les résultats que vous avez déjà consultés ne sont pas modifiés. Chaque tentative est rattachée à la version exacte de la question qui vous a été présentée.",
+      "noAccount": "Vous n’avez pas besoin d’un compte pour signaler une question, et nous ne requérons pas votre adresse électronique."
+    },
+    "form": {
+      "questionId": "Identifiant de la question",
+      "questionIdHint": "Affiché sous chaque question sur votre page de résultats. Ce champ est pré-rempli si vous avez suivi le lien depuis cette page.",
+      "reasonLegend": "Quelle est la nature du problème ?",
+      "reasons": {
+        "wrongAnswer": "La réponse indiquée semble incorrecte",
+        "ambiguous": "Plus d’une réponse paraît défendable",
+        "missingMaterial": "Un élément nécessaire pour répondre est manquant",
+        "explanation": "L’explication est erronée ou peu claire",
+        "typo": "Une coquille ou un problème de mise en forme",
+        "other": "Autre problème"
+      },
+      "details": "Détails <muted>(facultatif)</muted>",
+      "detailsHint": "Si vous estimez qu’une autre réponse est correcte, nous indiquer laquelle et pour quelles raisons constitue la contribution la plus utile que vous puissiez formuler ici.",
+      "submit": "Envoyer le signalement",
+      "sending": "Envoi en cours…",
+      "errors": {
+        "generic": "Nous n’avons pas pu envoyer ce signalement. Veuillez réessayer.",
+        "rateLimited": "Vous avez déjà soumis plusieurs signalements. Veuillez réessayer ultérieurement.",
+        "unknownQuestion": "Nous n’avons pas trouvé cette question. Vérifiez l’identifiant de la question et réessayez.",
+        "invalid": "Veuillez vérifier l’identifiant de la question ainsi que les détails, puis réessayez."
+      },
+      "sentTitle": "Merci — votre signalement a bien été enregistré",
+      "sentBody": "Un éditeur va examiner cette question. Si elle s’avère erronée, elle sera retirée de la banque au lieu d’être modifiée subrepticement, et une question de remplacement sera rédigée.",
+      "another": "Signaler une autre question"
+    }
+  },
+  "support": {
+    "meta": {
+      "title": "Fonctionnement de notre assistance",
+      "description": "Pourquoi l’assistance de {name} est assurée par des humains et non par une IA : écrivez à {email} et une personne vous répondra dans un délai de {days, plural, one {un jour ouvré} other {# jours ouvrés}}."
+    },
+    "breadcrumb": "Assistance",
+    "title": "Une assistance humaine, non assurée par des agents d’IA",
+    "lead": "Lorsqu’un problème survient au beau milieu de votre préparation, vous devez pouvoir vous entretenir avec une personne en mesure de vous apporter une aide concrète. C’est pourquoi chaque message adressé à l’assistance de {name} est lu et traité par un membre de notre équipe.",
+    "why": {
+      "heading": "Pourquoi nous privilégions l’humain",
+      "p1": "De nos jours, de nombreux sites interposent un agent d’IA entre vous et leur équipe. Celui-ci répond instantanément, mais souvent sans utilité réelle : il se contente de répéter la page d’aide que vous avez déjà lue, interprète mal une question qui ne correspond pas à son script, et rend la mise en relation avec un humain plus difficile que la résolution du problème par vous-même. Lorsque vous vous inquiétez d’une date d’examen, d’un paiement ou d’une session qui refuse de s’ouvrir, c’est bien la dernière chose dont vous avez besoin.",
+      "p2": "Ces outils ont été conçus pour aider les gens à communiquer entre eux, et non pour se substituer à un être humain au moment précis où vous en avez besoin. Une personne est capable de distinguer un problème atypique d’un incident courant, d’analyser ce qui s’est réellement passé, de reconnaître une erreur et de la rectifier.",
+      "p3": "Nous n’utilisons l’intelligence artificielle que dans un seul endroit : le tuteur par IA optionnel, qui explique les questions lorsque vous le lui demandez. Nous ne l’employons jamais pour vous répondre lorsque vous sollicitez de l’aide."
+    },
+    "how": {
+      "heading": "Fonctionnement de notre assistance",
+      "write": "<strong>Écrivez-nous</strong> à l’adresse <support>{email}</support>, depuis n’importe quelle messagerie.",
+      "reply": "<strong>Une personne vous répond dans un délai de {days, plural, one {un jour ouvré} other {# jours ouvrés}}.</strong> Chaque réponse est rédigée par un membre de notre équipe et n’est jamais générée par un agent d’IA.",
+      "include": "<strong>Aidez-nous à vous aider rapidement :</strong> indiquez l’examen auquel vous vous préparez ainsi que, si une session ou un paiement est concerné, l’adresse électronique de votre compte et une estimation du moment où l’incident s’est produit.",
+      "question": "<strong>Un problème avec une question ?</strong> Utilisez le formulaire <link>signaler une question</link>, afin qu’elle parvienne à nos relecteurs avec la version exacte que vous avez consultée.",
+      "other": "Pour toute autre demande, telle que des partenariats, la presse ou des questions d’ordre général, écrivez à <info>{infoEmail}</info>."
+    },
+    "promise": {
+      "heading": "Nos engagements et nos limites",
+      "body": "Nous promettons une réponse d’une personne dans un délai de {days, plural, one {un jour ouvré} other {# jours ouvrés}}. Nous ne pouvons pas promettre que chaque problème soit résolu dès cette première réponse, mais vous saurez toujours qui s’en occupe et quelles sont les prochaines étapes.",
+      "privacy": "Votre message est lu par notre équipe afin de vous répondre. La <link>politique de confidentialité</link> détaille les autres informations que nous détenons à votre sujet."
+    }
+  }
+}

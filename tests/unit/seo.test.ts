@@ -43,7 +43,8 @@ const groupFor = (rules: Rule[], agent: string) => rules.find((r) => list(r.user
 
 /** Pages translated in full, body included: one address per language. */
 const TRANSLATED = [
-  '/', '/exams', '/guides', '/courses', '/pricing', '/exams/bocconi-online-test',
+  '/', '/exams', '/guides', '/courses', '/pricing',
+  '/exams/bocconi-online-test', '/exams/cisia-cent-s', '/exams/imat', '/exams/digital-sat', '/exams/gre',
   '/about/editorial-standards', '/about/how-scoring-works', '/about/privacy', '/about/support', '/about/terms',
 ];
 /** Pages translated into some languages only: one address per language their body exists in. */
@@ -56,16 +57,15 @@ const COURSE_PAGES = listCourses().map((course) => ({
     ...courseLessons(course).filter((lesson) => isCanonicalLesson(course, lesson)).map((lesson) => lessonPath(course, lesson)),
   ],
 }));
+const FULL_HUBS = new Set(['bocconi-online-test', 'cisia-cent-s', 'imat', 'digital-sat', 'gre']);
 const PARTLY_TRANSLATED: Record<string, string[]> = {
   '/exams/cisia-tolc': ['en', 'it'],
-  '/exams/imat': ['en', 'it'],
-  '/exams/cisia-cent-s': ['en', 'it'],
-  // A course written in Italian too (the IMAT course) has every page in both languages.
+  // A course written in Italian too (the IMAT and CEnT-S courses) has every page in both languages.
   ...Object.fromEntries(COURSE_PAGES.filter((course) => course.langs.length > 1).flatMap((course) => course.paths.map((path) => [path, course.langs]))),
 };
 /** Pages whose body exists only in English, whatever the interface language: one address. */
 const ENGLISH_ONLY = [
-  ...EXAM_HUBS.filter((hub) => hub.slug !== 'bocconi-online-test').map((hub) => `/exams/${hub.slug}`).filter((path) => !PARTLY_TRANSLATED[path]),
+  ...EXAM_HUBS.filter((hub) => !FULL_HUBS.has(hub.slug)).map((hub) => `/exams/${hub.slug}`).filter((path) => !PARTLY_TRANSLATED[path]),
   ...EXAM_HUBS.map((hub) => `/exams/${hub.slug}/format`),
   ...listGuides().map((guide) => `/guides/${guide.slug}`),
   ...COURSE_PAGES.filter((course) => course.langs.length === 1).flatMap((course) => course.paths),
@@ -242,13 +242,13 @@ describe('canonical and hreflang on the pages', () => {
     for (const path of TRANSLATED) expect(isEnglishOnlyPath(path), path).toBe(false);
   });
 
-  it.each(['/exams/cisia-tolc', '/exams/imat', '/exams/cisia-cent-s'])('gives a hub translated into some languages a canonical of its own in those, and English everywhere else: %s', async (path) => {
+  it.each(['/exams/cisia-tolc'])('gives a hub translated into some languages a canonical of its own in those, and English everywhere else: %s', async (path) => {
     production();
     expect(isEnglishOnlyPath(path)).toBe(false);
     const languages = { en: `${SITE}${path}`, it: `${SITE}/it${path}`, 'x-default': `${SITE}${path}` };
     expect(await pageAlternates(Promise.resolve({ locale: 'it' }), path)).toEqual({ canonical: `${SITE}/it${path}`, languages });
     expect(await pageAlternates(Promise.resolve({ locale: 'en' }), path)).toEqual({ canonical: `${SITE}${path}`, languages });
-    for (const locale of ['tr', 'es', 'pl']) {
+    for (const locale of ['tr', 'es', 'pl', 'fr']) {
       expect(await pageAlternates(Promise.resolve({ locale }), path), locale).toEqual({ canonical: `${SITE}${path}`, languages });
     }
     // Its format guide is still English only.
@@ -266,6 +266,7 @@ describe('canonical and hreflang on the pages', () => {
         tr: `${SITE}/tr/exams/bocconi-online-test`,
         es: `${SITE}/es/exams/bocconi-online-test`,
         pl: `${SITE}/pl/exams/bocconi-online-test`,
+        fr: `${SITE}/fr/exams/bocconi-online-test`,
         'x-default': `${SITE}/exams/bocconi-online-test`,
       },
     });
@@ -300,13 +301,11 @@ describe('llms.txt in production', () => {
     expect(response.headers.get('content-type')).toContain('text/plain');
     const text = await response.text();
     const linked = [...text.matchAll(/\]\((https?:[^)]+)\)/g)].map((match) => match[1]);
-    // llms.txt maps the English pages; the sitemap also lists every translation.
-    const listed = sitemap()
-      .map((entry) => entry.url)
-      .filter((url) => splitLocale(new URL(url).pathname).locale === 'en');
-    for (const url of linked) expect(listed, url).toContain(url);
+    const allListed = sitemap().map((entry) => entry.url);
+    const englishListed = allListed.filter((url) => splitLocale(new URL(url).pathname).locale === 'en');
+    for (const url of linked) expect(allListed, url).toContain(url);
     const listings = ['/', '/exams', '/guides'].map((p) => `${SITE}${p}`);
-    for (const url of listed.filter((u) => !listings.includes(u))) expect(linked, url).toContain(url);
+    for (const url of englishListed.filter((u) => !listings.includes(u))) expect(linked, url).toContain(url);
   });
 
   it('names the site and its other names, and says it is independent', async () => {

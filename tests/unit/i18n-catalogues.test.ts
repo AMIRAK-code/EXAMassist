@@ -92,7 +92,9 @@ describe('locale paths', () => {
     expect(localizePath('/exams', 'en')).toBe('/exams');
     expect(localizePath('/exams', 'it')).toBe('/it/exams');
     expect(localizePath('/', 'pl')).toBe('/pl');
+    expect(localizePath('/exams', 'fr')).toBe('/fr/exams');
     expect(splitLocale('/tr/guides/x')).toEqual({ locale: 'tr', path: '/guides/x' });
+    expect(splitLocale('/fr/guides/x')).toEqual({ locale: 'fr', path: '/guides/x' });
     expect(splitLocale('/es')).toEqual({ locale: 'es', path: '/' });
     expect(splitLocale('/exams')).toEqual({ locale: 'en', path: '/exams' });
   });

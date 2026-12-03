@@ -2,13 +2,18 @@ import { describe, expect, it } from 'vitest';
 import type { PoolItem } from '@/lib/assessment/select';
 import { examConfigSchema } from '@/lib/assessment/types';
 import { availabilityFromPool } from '@/lib/attempts/availability';
+import { CENT_S_SAMPLE_FALLBACK } from '@/lib/content/cent-s-sample-fallback';
 import { getGuide } from '@/lib/content/guides';
 import { loadContent } from '@/lib/content/loader';
-import { courseLessons, getCourse } from '@/lib/courses';
+import { homepageSamplesFor } from '@/lib/content/public-samples';
+import { loadSampleViews } from '@/lib/content/sample-view';
+import { courseLessons, getCourse, lessonLang } from '@/lib/courses';
 import { getSlideDeck } from '@/lib/courses/slide-data';
+import { formatLabel } from '@/lib/exams/format-labels';
 import { hubContent } from '@/lib/exams/hub-content';
 import { blueprintTextIt, examDetailsTranslation } from '@/lib/exams/hub-details-it';
 import { DRAFT_EXAM_CONFIGS, getConfigsForHub, getHub, getHubForConfig, requireExamConfig } from '@/lib/exams/registry';
+import { createTestDb } from './helpers/test-db';
 
 const CENT_S = requireExamConfig('cent-s');
 const SECTION_SPEC: Array<[string, number, number]> = [
@@ -98,7 +103,7 @@ describe('the CEnT-S course, 70-page slide deck, hubs and guides', () => {
     expect(exportedDeck.slides).toHaveLength(70);
   });
 
-  it('serves English & Italian CEnT-S hubs, Italian format labels and both CEnT-S guides', () => {
+  it('serves English & Italian CEnT-S hubs, Italian & French format labels and both CEnT-S guides', () => {
     const en = hubContent('cisia-cent-s');
     const itHub = hubContent('cisia-cent-s', 'it');
     expect(en).toBeDefined();
@@ -107,9 +112,55 @@ describe('the CEnT-S course, 70-page slide deck, hubs and guides', () => {
 
     const details = examDetailsTranslation('cent-s', 'it');
     expect(details?.summary).toContain('65');
-    for (const blueprint of CENT_S.blueprints) expect(blueprintTextIt(CENT_S, blueprint)?.label, blueprint.id).toBeTruthy();
+    for (const blueprint of CENT_S.blueprints) {
+      expect(blueprintTextIt(CENT_S, blueprint)?.label, blueprint.id).toBeTruthy();
+      expect(formatLabel('cent-s', blueprint, 'fr'), blueprint.id).not.toBe(blueprint.label);
+    }
 
     expect(getGuide('cent-s-sample-questions')).toBeDefined();
     expect(getGuide('cent-s-normalised-score-and-macro-periods')).toBeDefined();
+  });
+
+  it('publishes the full Italian CEnT-S course (29 lessons) and paired Italian 70-page slide deck', () => {
+    const itCourse = getCourse('cent-s', 'it')!;
+    expect(itCourse.lang).toBe('it');
+    expect(itCourse.interactive).toBe(true);
+    expect(itCourse.units).toHaveLength(7);
+    const itLessons = courseLessons(itCourse);
+    expect(itLessons).toHaveLength(29);
+    for (const lesson of itLessons) expect(lessonLang(lesson), lesson.slug).toBe('it');
+    expect(itCourse.slideDeck?.slides).toHaveLength(70);
+
+    const exportedItDeck = getSlideDeck('cent-s', 'it')!;
+    const exportedEnDeck = getSlideDeck('cent-s', 'en')!;
+    expect(exportedItDeck).toBeDefined();
+    expect(exportedItDeck.title).toBe(itCourse.slideDeck?.title);
+    expect(exportedItDeck.title).not.toBe(exportedEnDeck.title);
+    expect(exportedItDeck.slides).toHaveLength(70);
+    expect(exportedItDeck.slides.map((s) => s.page)).toEqual(Array.from({ length: 70 }, (_, i) => i + 1));
+  });
+
+  it('provides 5 homepage sample questions for CEnT-S in sync with the question bank', async () => {
+    const samples = homepageSamplesFor('cisia-cent-s');
+    expect(samples.map((s) => s.questionId)).toEqual([
+      'cent-s-math-003',
+      'cent-s-reas-028',
+      'cent-s-bio-002',
+      'cent-s-chem-001',
+      'cent-s-phys-017',
+    ]);
+    for (const sample of samples) {
+      const canonical = published.find((q) => q.id === sample.questionId);
+      expect(canonical, sample.questionId).toBeDefined();
+      expect(CENT_S_SAMPLE_FALLBACK[sample.questionId]).toEqual(canonical);
+    }
+
+    const db = await createTestDb();
+    try {
+      const views = await loadSampleViews(db, samples);
+      expect(views.map((v) => v.questionId)).toEqual(samples.map((s) => s.questionId));
+    } finally {
+      await db.close();
+    }
   });
 });

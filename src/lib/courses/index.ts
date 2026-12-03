@@ -64,8 +64,8 @@ function localized(original: Course, translation: Course): Course | undefined {
     return { ...unit, title: own?.title ?? unit.title, summary: own?.summary ?? unit.summary, lessons };
   });
   if (translatedLessons === 0) return undefined;
-  const { translations: _none, ...rest } = translation;
-  return { ...rest, units };
+  const { translations: _none, slideDeck, ...rest } = translation;
+  return { ...rest, ...(slideDeck || original.slideDeck ? { slideDeck: slideDeck ?? original.slideDeck } : {}), units };
 }
 
 function publishCourse(course: Course): Course {
@@ -117,10 +117,16 @@ export function courseContentLangs(path: string): CourseLang[] | undefined {
   const match = /^\/courses\/([^/]+)(?:\/([^/]+))?$/.exec(path);
   const course = match ? COURSES.find((c) => c.slug === match[1]) : undefined;
   if (!match || !course) return undefined;
+  if (match[2] === 'slides' && !course.slideDeck) return undefined;
+  if (match[2] && match[2] !== 'slides' && !courseLessons(course).some((l) => l.slug === match[2])) return undefined;
   const langs: CourseLang[] = [course.lang ?? 'en'];
   for (const [lang, version] of Object.entries(course.translations ?? {}) as Array<[CourseLang, Course]>) {
-    const lesson = match[2] ? courseLessons(version).find((l) => l.slug === match[2]) : undefined;
-    if (!match[2] || (lesson && lessonLang(lesson) === lang)) langs.push(lang);
+    if (match[2] === 'slides') {
+      if (version.slideDeck && version.slideDeck !== course.slideDeck && version.slideDeck.slides.length > 0) langs.push(lang);
+    } else {
+      const lesson = match[2] ? courseLessons(version).find((l) => l.slug === match[2]) : undefined;
+      if (!match[2] || (lesson && lessonLang(lesson) === lang)) langs.push(lang);
+    }
   }
   return langs;
 }

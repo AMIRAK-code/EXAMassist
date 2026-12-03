@@ -14,12 +14,12 @@ The CISIA CEnT-S exam is structured into six distinct sections administered acro
 
 | Section | Questions | Time Limit | Focus & Scope |
 | :--- | :---: | :---: | :--- |
-| Reading & Comprehension | 10 | 30 min | CEFR B2 literary and journalistic texts |
-| Mathematical Logic | 10 | 25 min | Formal reasoning, syllogisms, sets |
-| Numerical Reasoning | 10 | 20 min | Data tables, percentages, proportions |
-| Basic Mathematics | 15 | 30 min | Algebra, functions, geometry, trig |
-| Physics & Chemistry | 10 | 20 min | Mechanics, thermodynamics, stoichiometry |
-| English Proficiency | 10 | 15 min | Grammar, vocabulary, sentence completion |
+| **1. Reading and comprehension** | 10 | 30 min | CEFR B2 texts, inference, cohesion, vocabulary |
+| **2. Mathematics** | 15 | 30 min | Algebra, functions, geometry, trig, probability, statistics |
+| **3. Reasoning on texts and data** | 15 | 30 min | Logic, sets, tables, charts, algebraic modelling |
+| **4. Biology** | 10 | 20 min | Biomolecules, cells, genetics, plants & physiology |
+| **5. Chemistry** | 10 | 20 min | Matter, bonding, stoichiometry, equilibria, pH & organic |
+| **6. Physics** | 5 | 10 min | Kinematics, dynamics, fluids, thermo, DC circuits & waves |
 
 #### Exam Logistics & Transition
 - **Digital Delivery**: Conducted either in person at authorized university computer labs (CEnT@UNI) or remotely via secure proctoring (CEnT@HOME).
@@ -32,7 +32,7 @@ Total exam duration is exactly 140 minutes for 65 questions. Time management per
     `,
     notesMd: md`
 #### Lecturer Study Notes
-CISIA tests time-pressure adaptation in the first 10 minutes. Candidates frequently waste time over-allocating minutes to Reading & Comprehension, starving Basic Mathematics. Practice strict section pacing where Numerical Reasoning is executed in under 2 minutes per question.
+CISIA tests time-pressure adaptation right from the opening section. Candidates frequently linger too long on dense Reading passages, leaving themselves rushed once the 30-minute Mathematics clock begins. Practice strict section pacing where Reasoning on texts and data averages at most 2 minutes per question.
     `
   },
   {
@@ -165,7 +165,7 @@ If a question takes longer than 90 seconds on Pass 1, bubble an estimate, flag i
     `,
     notesMd: md`
 #### Lecturer Study Notes
-Candidates fail to finish Basic Mathematics not due to lack of knowledge, but due to spending 4 minutes on a single algebraic simplification. Enforce strict 90-second cutoffs during mock simulations.
+Candidates fail to finish Mathematics not due to lack of knowledge, but due to spending 4 minutes on a single algebraic simplification. Enforce strict 90-second cutoffs during mock simulations.
     `
   },
   {

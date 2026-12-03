@@ -17,7 +17,7 @@ export function ViewBeacon({ subject, kind = 'exam' }: { subject: string; kind?:
 }
 
 /** Exam pages and the ways into practice, in any language. */
-const PRACTICE_PATH = /^(?:\/(?:it|tr|es|pl))?\/(?:exams|practice|free-test|start)(?:\/|$)/;
+const PRACTICE_PATH = /^(?:\/(?:it|tr|es|pl|fr))?\/(?:exams|practice|free-test|start)(?:\/|$)/;
 
 /**
  * Counts clicks from a guide to an exam page or into practice, for the daily
@@ -40,7 +40,7 @@ export function GuideClickBeacon({ subject, children }: { subject: string; child
 }
 
 /** The ways into practice only, in any language. */
-const INTO_PRACTICE_PATH = /^(?:\/(?:it|tr|es|pl))?\/(?:practice|free-test|start)(?:\/|$)/;
+const INTO_PRACTICE_PATH = /^(?:\/(?:it|tr|es|pl|fr))?\/(?:practice|free-test|start)(?:\/|$)/;
 
 /**
  * Counts clicks from an exam page into practice, for the daily totals in

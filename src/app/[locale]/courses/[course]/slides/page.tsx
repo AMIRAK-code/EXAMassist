@@ -51,7 +51,7 @@ export default async function CourseSlidesPage({ params }: Props) {
   const { locale, course: slug } = await params;
   setRequestLocale(locale);
   const course = getCourse(slug, locale);
-  const deck = getSlideDeck(slug);
+  const deck = getSlideDeck(slug, locale);
   if (!course || !deck) notFound();
 
   const lang = course.lang ?? CONTENT_LANG;
@@ -109,7 +109,7 @@ export default async function CourseSlidesPage({ params }: Props) {
             url,
             name: deck.title,
             description: deck.description,
-            courseUrl: absoluteUrl(coursePath(course)),
+            courseUrl: absoluteUrl(localizePath(coursePath(course), (course.lang ?? 'en') as Locale)),
             courseName: course.title,
             slideCount: deck.slides.length,
             teaches: course.units.map((u) => u.title),
