@@ -42,7 +42,9 @@ Lookup keys (EUR base): `examer_pass_exam_v1` (one-time price), `examer_plus_mon
 `examer_plus_year_v1`. Native Steam-style regional price schedules live in
 `src/lib/billing/regions.ts` and `REGIONAL_PRICES` in `src/lib/billing/plans.ts`
 (`eur`, `gbp`, `usd`, `inr`, `try`, `brl`, `usd_mid`, `usd_low`), resolved from
-Cloudflare `cf-ipcountry` / Vercel `x-vercel-ip-country` headers (with uniform
+the edge's own geo header: Vercel `x-vercel-ip-country`, or Cloudflare
+`cf-ipcountry` only inside the Workers runtime, since each host passes the
+other's header through from the visitor unchecked (with uniform
 EUR across all EU/EEA countries and country-residence + Stripe billing-address
 enforcement on lower-priced regional tiers). `npm run stripe:setup` creates all
 regional prices idempotently (`examer_pass_exam_<region>_v1`, etc.). Premium's planned keys (`examer_premium_month_v2`,

@@ -30,6 +30,7 @@ import {
   priceForLookupKey,
   pricesForRegion,
   regionForCountry,
+  regionFromHeaders,
   suggestedPlanFor,
 } from '@/lib/billing/plans';
 import { assertBillingConfig, billingConfigProblems, billingSettings, BillingConfigError } from '@/lib/billing/config';
@@ -260,9 +261,23 @@ describe('Steam-style regional pricing', () => {
     expect(regionForCountry('')).toBe('eur');
     expect(regionForCountry('XX')).toBe('eur');
     expect(regionForCountry('T1')).toBe('eur');
-    expect(detectCountryFromHeaders(new Headers({ 'cf-ipcountry': 'T1' }))).toBeNull();
-    expect(detectCountryFromHeaders(new Headers({ 'cf-ipcountry': 'in' }))).toBe('IN');
+    expect(detectCountryFromHeaders(new Headers({ 'x-vercel-ip-country': 'XX' }))).toBeNull();
     expect(detectCountryFromHeaders(new Headers({ 'x-vercel-ip-country': 'br' }))).toBe('BR');
+    expect(detectCountryFromHeaders(new Headers({ 'cf-ipcountry': 'T1' }), true)).toBeNull();
+    expect(detectCountryFromHeaders(new Headers({ 'cf-ipcountry': 'in' }), true)).toBe('IN');
+  });
+
+  it('reads only the geo header the hosting edge writes, never one a visitor could send', () => {
+    // On Vercel a visitor's own CF-IPCountry reaches the app untouched: it must not pick the region.
+    const forgedOnVercel = new Headers({ 'cf-ipcountry': 'NG', 'x-vercel-ip-country': 'IT' });
+    expect(detectCountryFromHeaders(forgedOnVercel)).toBe('IT');
+    expect(regionFromHeaders(forgedOnVercel)).toBe('eur');
+    expect(detectCountryFromHeaders(new Headers({ 'cf-ipcountry': 'NG' }))).toBeNull();
+
+    // On Cloudflare Workers it is the other way round.
+    const forgedOnCloudflare = new Headers({ 'cf-ipcountry': 'IT', 'x-vercel-ip-country': 'NG' });
+    expect(detectCountryFromHeaders(forgedOnCloudflare, true)).toBe('IT');
+    expect(detectCountryFromHeaders(new Headers({ 'x-vercel-ip-country': 'NG' }), true)).toBeNull();
   });
 
   it('gives every regional price a unique lookup key that resolves back to its plan and currency', () => {

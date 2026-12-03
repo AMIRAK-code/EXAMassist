@@ -30,7 +30,8 @@ type Slot = { attempt_id: string; session_id: string | null; offer: string | nul
  * by verified webhooks.
  *
  * Regional pricing is resolved strictly from the server-detected edge country
- * (`geoCountry`, read from `cf-ipcountry` / `x-vercel-ip-country`), never from
+ * (`geoCountry`, read by detectCountryFromHeaders from the one geo header the
+ * hosting edge writes: `x-vercel-ip-country` on Vercel), never from
  * browser-supplied currency or region fields. When `geoCountry` maps to a
  * lower-priced regional tier, the buyer must confirm a matching country of
  * residence and Stripe Checkout enforces billing address collection.

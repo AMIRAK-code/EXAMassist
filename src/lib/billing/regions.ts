@@ -12,7 +12,11 @@
  *      MENA, South/Southeast Asia, Central Asia and Africa.
  *   4. Unknown/missing headers (local dev, unit tests, static snapshots, Tor)
  *      fall back safely to `eur`.
+ *   5. Only the geo header the hosting edge itself writes is read (see
+ *      detectCountryFromHeaders): any other one can be sent by the visitor.
  */
+
+import { onCloudflareWorkers } from '../runtime';
 
 export const SUPPORTED_CURRENCIES = ['eur', 'gbp', 'usd', 'inr', 'try', 'brl'] as const;
 export type SupportedCurrency = (typeof SUPPORTED_CURRENCIES)[number];
@@ -97,18 +101,24 @@ export function normalizeCountryCode(raw: string | null | undefined): string | n
 }
 
 /**
- * Reads the visitor's country from Cloudflare (`cf-ipcountry`) or Vercel
- * (`x-vercel-ip-country`) request headers. Returns null in local dev, tests or
- * static snapshots when no edge geo header is present.
+ * Reads the visitor's country from the geo header of the edge the app runs
+ * behind, and from no other header. Vercel overwrites `x-vercel-ip-country`
+ * on every request, but passes a visitor's own `cf-ipcountry` through
+ * untouched; Cloudflare does the reverse. Reading the other host's header
+ * would let anyone pick the cheapest region with a browser extension, and the
+ * checkout's country-mismatch check would compare against the same forged
+ * value. So: `cf-ipcountry` only inside the Cloudflare Workers runtime,
+ * `x-vercel-ip-country` everywhere else (Vercel, local dev, tests).
+ *
+ * Returns null when that header is missing (local dev, static snapshots).
+ * `onCloudflare` is only overridden by tests.
  */
 export function detectCountryFromHeaders(
   headers: { get(name: string): string | null } | null | undefined,
+  onCloudflare: boolean = onCloudflareWorkers,
 ): string | null {
   if (!headers) return null;
-  return (
-    normalizeCountryCode(headers.get('cf-ipcountry')) ??
-    normalizeCountryCode(headers.get('x-vercel-ip-country'))
-  );
+  return normalizeCountryCode(headers.get(onCloudflare ? 'cf-ipcountry' : 'x-vercel-ip-country'));
 }
 
 /** Maps an ISO 3166-1 alpha-2 country code to its pricing region (`eur` when unknown). */
