@@ -14,7 +14,7 @@ source. Every claim about how an exam works is verified against the test
 maker's own published pages and carries the URL and the date it was checked;
 where a rule is not published, the application says so and switches off the
 feature that would have depended on it.
-
+..
 The product name is held in one constant (`src/lib/site.ts`).
 
 ## Quick start
