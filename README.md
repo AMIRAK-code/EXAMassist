@@ -1,7 +1,7 @@
 # UniExamer
 
 **[uniexamer.com](https://uniexamer.com)** — practice for university admission
-tests, with every exam rule checked against the test maker's own pages.
+tests, with every exam rule checked against the test maker's own pages
 
 UniExamer covers the **Bocconi Online Test** (bachelor, law and master's
 forms), the **Digital SAT**, the **Enhanced ACT**, the **LSAT**, the **GMAT**,
