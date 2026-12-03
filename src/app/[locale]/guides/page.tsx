@@ -6,11 +6,11 @@ import { getHub } from '@/lib/exams/registry';
 import { shareImages, SITE, siteUrl } from '@/lib/site';
 import { pageTitle } from '@/lib/seo/title';
 import { Breadcrumbs, Card, Container, PageHeader } from '@/components/ui';
-import { JsonLd, breadcrumbSchema } from '@/components/seo/json-ld';
+import { JsonLd, breadcrumbSchema, webPageSchema } from '@/components/seo/json-ld';
 import { SeoFigure } from '@/components/seo/seo-figure';
-import { DIRECTORY_VISUALS } from '@/lib/seo/visuals';
+import { DIRECTORY_VISUALS, seoDirectoryVisual } from '@/lib/seo/visuals';
 import { pageAlternates } from '@/i18n/alternates';
-import { localizePath, type Locale } from '@/i18n/locales';
+import { LOCALE_INFO, localizePath, type Locale } from '@/i18n/locales';
 
 const PATH = '/guides';
 
@@ -42,9 +42,26 @@ export default async function GuidesPage({ params }: Props) {
   const trail = [{ href: '/', label: t('breadcrumbs.home') }, { label: t('breadcrumbs.guides') }];
   const ldTrail = trail.map((crumb) => (crumb.href ? { ...crumb, href: localizePath(crumb.href, locale as Locale) } : crumb));
 
+  const url = (await pageAlternates(params, PATH)).canonical;
+  const guidesModified = guides.map((g) => g.updatedOn).sort().at(-1) ?? '2026-12-01';
+
   return (
     <Container>
-      <JsonLd data={breadcrumbSchema(siteUrl(), ldTrail)} />
+      <JsonLd
+        data={[
+          breadcrumbSchema(siteUrl(), ldTrail),
+          webPageSchema({
+            siteUrl: siteUrl(),
+            url,
+            name: t('index.meta.title'),
+            description: t('index.meta.description'),
+            dateModified: guidesModified,
+            about: 'University admission test guides',
+            image: [DIRECTORY_VISUALS.guides.src, '/og/site.png'],
+            inLanguage: LOCALE_INFO[locale as Locale].htmlLang,
+          }),
+        ]}
+      />
       <Breadcrumbs trail={trail} />
       {/*
         The description follows the list: as a lead it gained a line when the
@@ -86,7 +103,7 @@ export default async function GuidesPage({ params }: Props) {
       </ul>
 
       <p className="mt-8 max-w-2xl text-ink-muted">{t('index.meta.description')}</p>
-      <SeoFigure visual={DIRECTORY_VISUALS.guides} className="mt-10 max-w-4xl" />
+      <SeoFigure visual={seoDirectoryVisual('guides', locale)} className="mt-10 max-w-4xl" />
     </Container>
   );
 }

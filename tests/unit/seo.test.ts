@@ -60,6 +60,7 @@ const COURSE_PAGES = listCourses().map((course) => ({
 const FULL_HUBS = new Set(['bocconi-online-test', 'cisia-cent-s', 'imat', 'digital-sat', 'gre']);
 const PARTLY_TRANSLATED: Record<string, string[]> = {
   '/exams/cisia-tolc': ['en', 'it'],
+  '/exams/politecnico-di-torino-til': ['en', 'it'],
   // A course written in Italian too (the IMAT and CEnT-S courses) has every page in both languages.
   ...Object.fromEntries(COURSE_PAGES.filter((course) => course.langs.length > 1).flatMap((course) => course.paths.map((path) => [path, course.langs]))),
 };
@@ -199,10 +200,15 @@ describe('the sitemap in production', () => {
     }
   });
 
-  it('attaches real public image URLs to exam hubs, guides, courses and directory pages', () => {
+  it('attaches real public image URLs to exam hubs, guides, courses, authority and directory pages', () => {
     production();
     const byUrl = new Map(sitemap().map((entry) => [entry.url, entry.images ?? []]));
     expect(byUrl.get(`${SITE}/exams/bocconi-online-test`)).toEqual([
+      `${SITE}/seo/editorial-exam-bocconi-online-test.jpg`,
+      `${SITE}/seo/exam-bocconi-online-test.png`,
+      `${SITE}/og/exam-bocconi-online-test.png`,
+    ]);
+    expect(byUrl.get(`${SITE}/exams/bocconi-online-test/format`)).toEqual([
       `${SITE}/seo/exam-bocconi-online-test.png`,
       `${SITE}/og/exam-bocconi-online-test.png`,
     ]);
@@ -210,7 +216,27 @@ describe('the sitemap in production', () => {
       `${SITE}/seo/guide-bocconi-test-negative-marking-when-to-guess.png`,
       `${SITE}/og/guide-bocconi-test-negative-marking-when-to-guess.png`,
     ]);
-    expect(byUrl.get(`${SITE}/courses/bocconi`)).toEqual([`${SITE}/og/course-bocconi.png`]);
+    expect(byUrl.get(`${SITE}/courses/bocconi`)).toEqual([
+      `${SITE}/seo/editorial-course-bocconi.jpg`,
+      `${SITE}/seo/course-bocconi.png`,
+      `${SITE}/og/course-bocconi.png`,
+    ]);
+    expect(byUrl.get(`${SITE}/it/courses/imat`)).toEqual([
+      `${SITE}/seo/editorial-course-imat.jpg`,
+      `${SITE}/og/course-imat.png`,
+    ]);
+    expect(byUrl.get(`${SITE}/courses/cent-s/slides`)).toEqual([
+      `${SITE}/seo/editorial-course-cent-s.jpg`,
+      `${SITE}/og/course-cent-s.png`,
+    ]);
+    expect(byUrl.get(`${SITE}/about/how-scoring-works`)).toEqual([
+      `${SITE}/seo/editorial-how-scoring-works.jpg`,
+      `${SITE}/og/site.png`,
+    ]);
+    expect(byUrl.get(`${SITE}/fr/about/editorial-standards`)).toEqual([
+      `${SITE}/seo/editorial-editorial-standards.jpg`,
+      `${SITE}/og/site.png`,
+    ]);
 
     for (const [url, images] of byUrl) {
       for (const img of images) {
@@ -235,14 +261,14 @@ describe('canonical and hreflang on the pages', () => {
   });
   it('consolidates exam hubs and format guides whose details are shown in English', async () => {
     production();
-    for (const path of ['/exams/gmat', '/exams/politecnico-di-torino-til', '/exams/bocconi-online-test/format']) {
+    for (const path of ['/exams/gmat', '/exams/politecnico-di-torino-til/format', '/exams/bocconi-online-test/format']) {
       expect(isEnglishOnlyPath(path), path).toBe(true);
       for (const locale of LOCALES) expect((await pageAlternates(Promise.resolve({ locale }), path)).canonical).toBe(`${SITE}${path}`);
     }
     for (const path of TRANSLATED) expect(isEnglishOnlyPath(path), path).toBe(false);
   });
 
-  it.each(['/exams/cisia-tolc'])('gives a hub translated into some languages a canonical of its own in those, and English everywhere else: %s', async (path) => {
+  it.each(['/exams/cisia-tolc', '/exams/politecnico-di-torino-til'])('gives a hub translated into some languages a canonical of its own in those, and English everywhere else: %s', async (path) => {
     production();
     expect(isEnglishOnlyPath(path)).toBe(false);
     const languages = { en: `${SITE}${path}`, it: `${SITE}/it${path}`, 'x-default': `${SITE}${path}` };

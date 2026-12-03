@@ -1,7 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { EXAM_HUBS, getConfigsForHub } from '@/lib/exams/registry';
-import { BOCCONI_FACTS_CHECKED_ON } from '@/lib/exams/bocconi-facts';
-import { BOCCONI_HUB_SLUG } from '@/lib/exams/bocconi-landing';
+import { BOCCONI_HUB_SLUG, bocconiLandingUpdatedOn } from '@/lib/exams/bocconi-landing';
 import { hubUpdatedOn } from '@/lib/exams/hub-content';
 import { absoluteUrl, indexingEnabled } from '@/lib/site';
 import { listGuides } from '@/lib/content/guides';
@@ -35,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // The date the exam facts were last verified, or the hub's own content
     // last changed (src/lib/exams/hub-content.ts): real dates, never "now".
     const verified = hubUpdatedOn(hub.slug, latest(getConfigsForHub(hub.slug).map((config) => config.verifiedOn)));
-    const hubDate = hub.slug === BOCCONI_HUB_SLUG ? latest([BOCCONI_FACTS_CHECKED_ON, verified]) : verified;
+    const hubDate = hub.slug === BOCCONI_HUB_SLUG ? bocconiLandingUpdatedOn('en') : verified;
     return { hub, verified, hubDate };
   });
   const guides = listGuides();
@@ -97,7 +96,15 @@ function inEveryLanguage(entry: Entry): Entry[] {
   const locales = contentLocales(path);
   return locales.map((locale) => {
     const { canonical, languages } = languageAlternates(path, locale);
-    return { ...entry, url: canonical, alternates: { languages } };
+    const images = pageSeoImagePaths(path, locale).map(absoluteUrl);
+    const { images: _baseImages, ...rest } = entry;
+    return {
+      ...rest,
+      url: canonical,
+      ...(path === `/exams/${BOCCONI_HUB_SLUG}` ? { lastModified: new Date(bocconiLandingUpdatedOn(locale)) } : {}),
+      alternates: { languages },
+      ...(images.length > 0 ? { images } : {}),
+    };
   });
 }
 

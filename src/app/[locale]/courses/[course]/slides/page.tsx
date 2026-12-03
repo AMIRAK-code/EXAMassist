@@ -14,6 +14,8 @@ import { InlineMarkdown, Markdown } from '@/components/content';
 import { SlideDeckViewer } from '@/components/courses/slide-deck-viewer';
 import { Breadcrumbs, ButtonLink, Card, Container, PageHeader } from '@/components/ui';
 import { JsonLd, breadcrumbSchema, slideDeckSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { seoEditorialForCourse } from '@/lib/seo/visuals';
 
 type Props = { params: Promise<{ locale: string; course: string }> };
 
@@ -115,6 +117,7 @@ export default async function CourseSlidesPage({ params }: Props) {
             teaches: course.units.map((u) => u.title),
             datePublished: course.publishedOn,
             dateModified: deck.updatedOn,
+            image: [`/seo/editorial-course-${course.slug}.jpg`, `/og/course-${course.slug}.png`],
           }),
         ]}
       />
@@ -144,6 +147,7 @@ export default async function CourseSlidesPage({ params }: Props) {
             </div>
           </PageHeader>
           <div className="print:hidden">
+            <SeoFigure visual={seoEditorialForCourse(course.slug, lang)} />
             <Markdown source={deck.introMd} className="prose-academic mb-8 font-serif" />
           </div>
         </div>

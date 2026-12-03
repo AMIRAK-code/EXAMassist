@@ -14,6 +14,9 @@ export const routing = defineRouting({
   locales: LOCALES,
   defaultLocale: DEFAULT_LOCALE,
   localePrefix: 'as-needed',
+  // Page metadata and the sitemap name only languages in which the body exists.
+  // The default HTTP Link header advertises every interface language instead.
+  alternateLinks: false,
   localeCookie: { name: 'NEXT_LOCALE', maxAge: 60 * 60 * 24 * 365, sameSite: 'lax' },
   // Search engines and every first visit see English at "/" unless the
   // browser asks for one of our languages.

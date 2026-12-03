@@ -1,4 +1,5 @@
 import type { GuideSource, SampleQuestionSet } from '@/lib/content/guides';
+import { polito, politoIt } from './hub-content-polito';
 import { cisiaIt } from './hub-content-it';
 import { bocconiMaster } from './hub-content-bocconi-master';
 import { imat } from './hub-content-imat';
@@ -26,12 +27,7 @@ import { greEs } from './translations/gre-es';
 import { grePl } from './translations/gre-pl';
 import { greFr } from './translations/gre-fr';
 import {
-  POLITO_TEST_PAGE,
-  POLITO_CALLS_PAGE,
-  POLITO_PRESS_NOTE,
-  POLITO_CALL_ENGINEERING_2026_27,
   CISIA_CENT_PAGE,
-  CISIA_CENT_S_STRUCTURE,
   CISIA_TOLC_ABOUT,
   CISIA_REGULATION_2026,
   CISIA_CALENDAR,
@@ -79,49 +75,6 @@ export interface HubContent {
   updatedOn: string;
   sources: GuideSource[];
 }
-
-const polito: HubContent = {
-  headline: 'Politecnico di Torino admission test: from TIL to CISIA',
-  metaTitle: 'Politecnico di Torino admission test: TIL, TOLC and CEnT-S',
-  leadMd: `**Politecnico di Torino is replacing its own admission tests.** From the 2027/28 academic year PoliTo joins the CISIA consortium and admits students with CISIA tests taken in person: according to its announcement of July 2026, the TOLC for national candidates and the CEnT-S for international candidates. The TIL-I (Engineering) and TIL-A (Architecture) described further down were the admission tests for 2026/27, the last cycle that used them.
-
-PoliTo's calls for applications for 2027/28, which will set out which test each programme requires, the thresholds and the dates, had not been published when we last checked, on 2 November 2026.`,
-  status: {
-    heading: '2027/28 admission: what is confirmed and what is not',
-    checkedOn: '2026-11-02',
-    bodyMd: `**Confirmed by PoliTo**
-
-- From 2027/28 PoliTo joins the CISIA consortium and uses CISIA's tests for admission ([admission test page](${POLITO_TEST_PAGE})).
-- Only tests taken in person count, at PoliTo or at another university: **TOLC@UNI** and **CEnT@UNI**. The at-home versions, TOLC@CASA and CEnT@CASA, are not accepted.
-- PoliTo's announcement of 23 July 2026 names the **TOLC for national candidates** and the **CEnT-S for international candidates** ([news item, in Italian](${POLITO_PRESS_NOTE})).
-- The 2027/28 calls are being finalised and, in PoliTo's words, "will be published soon" ([calls page](${POLITO_CALLS_PAGE})).
-
-**Not published yet**
-
-- Which TOLC each programme requires. CISIA's test for engineering degrees is the TOLC-I, but PoliTo has not said which TOLC applies to which programme, or what applies to Architecture.
-- Minimum scores, how the ranking works and how many attempts count.
-- Test dates, deadlines and how to apply.
-- Whether the SAT is still accepted. For 2026/27 it was an alternative to the TIL-I ([2026/27 Engineering call, art. 12](${POLITO_CALL_ENGINEERING_2026_27})).`,
-  },
-  routes: {
-    heading: 'What to prepare for now',
-    bodyMd: `- **National candidates for Engineering.** The TOLC-I is CISIA's engineering test: 50 questions in 110 minutes (Mathematics 20, Logic 10, Sciences 10, Verbal comprehension 10), then 30 English questions. A right answer scores 1, a blank 0 and a wrong answer −0.25 in the main sections. PoliTo has not yet confirmed that its Engineering programmes will use it, so check the call when it appears. You can [try worked TOLC-I sample questions](/exams/cisia-tolc#tolc-i-samples) and practise the whole test on our [CISIA TOLC page](/exams/cisia-tolc).
-- **International candidates.** The **CEnT-S** is CISIA's unified English-language test for science, engineering and economics degrees: 65 questions across six timed sections in 140 minutes (+1 / 0 / −0.25, no calculator). Remember that PoliTo accepts **CEnT@UNI (in person) only**. You can study with our [free interactive CEnT-S course](/courses/cent-s), review the [70-page CEnT-S slide deck](/courses/cent-s/slides), and practise 500+ reviewed questions and full simulations on our [CISIA CEnT-S preparation hub](/exams/cisia-cent-s).
-- **The TIL itself.** Practice in the TIL-I and TIL-A formats stays available below for their maths, physics, logic and reading questions, but no 2027/28 admission uses these tests.`,
-  },
-  detailsNote: {
-    title: 'The details below are the 2026/27 rules',
-    bodyMd: `They come from PoliTo's 2026/27 calls for applications, the last cycle to use the TIL, and are kept for reference and practice. PoliTo's admission test page now describes the CISIA tests instead; the 2026/27 calls remain in its [archive of previous academic years](${POLITO_CALLS_PAGE}).`,
-  },
-  updatedOn: '2026-11-02',
-  sources: [
-    { label: 'Admission test, a.y. 2027/28: the move to CISIA tests', url: POLITO_TEST_PAGE, publisher: 'Politecnico di Torino' },
-    { label: 'Calls for applications, regulations and ranking lists', url: POLITO_CALLS_PAGE, publisher: 'Politecnico di Torino' },
-    { label: 'Test d’ingresso 2026/2027 (news item, 23 July 2026)', url: POLITO_PRESS_NOTE, publisher: 'Politecnico di Torino' },
-    { label: 'Call for applications, Engineering, a.y. 2026/27 (PDF)', url: POLITO_CALL_ENGINEERING_2026_27, publisher: 'Politecnico di Torino' },
-    { label: 'CEnT-S: structure and syllabus', url: CISIA_CENT_S_STRUCTURE, publisher: 'CISIA' },
-  ],
-};
 
 const tolcSamples: SampleQuestionSet = {
   sections: [
@@ -376,6 +329,7 @@ const HUB_CONTENT: Readonly<Record<string, HubContent>> = {
  * (src/lib/exams/hub-details-it.ts), is translated too.
  */
 const HUB_TRANSLATIONS: Readonly<Record<string, Readonly<Record<string, HubContent>>>> = {
+  'politecnico-di-torino-til': { it: politoIt },
   'cisia-tolc': { it: cisiaIt },
   'cisia-cent-s': { it: centSIt, tr: centSTr, es: centSEs, pl: centSPl, fr: centSFr },
   imat: { it: imatIt, tr: imatTr, es: imatEs, pl: imatPl, fr: imatFr },

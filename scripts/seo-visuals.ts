@@ -1,13 +1,13 @@
 /**
  * Renders the 1200 × 675 (16:9) blueprint infographics into `public/seo/`, one
- * per exam hub and editorial guide in `src/lib/seo/visuals.ts`.
+ * per exam hub, editorial guide and free course in `src/lib/seo/visuals.ts`.
  *
  *   npm run seo:visuals
  *
- * Run it whenever an exam hub or guide is added, renamed or updated (for
- * example when replacing PoliTo TIL with CEnT-S): unused `exam-*.png` and
- * `guide-*.png` files are cleaned up automatically, while `editorial-*.jpg`
- * illustrations in `public/seo/` are preserved.
+ * Run it whenever an exam hub, guide or course is added, renamed or updated (for
+ * example when replacing PoliTo TIL with CEnT-S): unused `exam-*.png`,
+ * `guide-*.png` and `course-*.png` files are cleaned up automatically, while
+ * `editorial-*.jpg` illustrations in `public/seo/` are preserved.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -291,7 +291,11 @@ async function main(): Promise<void> {
 
     const keep = new Set(specs.map((s) => s.fileName));
     for (const file of fs.readdirSync(OUT_DIR)) {
-      if ((file.startsWith('exam-') || file.startsWith('guide-')) && file.endsWith('.png') && !keep.has(file)) {
+      if (
+        (file.startsWith('exam-') || file.startsWith('guide-') || file.startsWith('course-')) &&
+        file.endsWith('.png') &&
+        !keep.has(file)
+      ) {
         fs.rmSync(path.join(OUT_DIR, file));
       }
     }

@@ -252,7 +252,7 @@ export const EXAM_HUBS: readonly ExamHub[] = [
         programme: 'Bachelor’s programmes taught in Italian (from 2027/28, national route)',
         audience: 'undergraduate',
         configKey: 'tolc-i',
-        note: 'From 2027/28 Politecnico di Torino uses CISIA TOLC tests taken in person (@UNI) for national candidates; check PoliTo’s 2027/28 admission call when published for the exact variant and threshold.',
+          note: 'For Engineering in 2027/28, national applicants can sit the TOLC-I in person at PoliTo or another CISIA university. Check the programme call for its admission threshold.',
       },
     ],
     order: 8,

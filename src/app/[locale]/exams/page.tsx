@@ -2,18 +2,19 @@ import { Link } from '@/i18n/navigation';
 import type { Metadata } from 'next';
 import { getFormatter, getTranslations, setRequestLocale } from 'next-intl/server';
 import { pageAlternates } from '@/i18n/alternates';
-import type { Locale } from '@/i18n/locales';
+import { LOCALE_INFO, localizePath, type Locale } from '@/i18n/locales';
 import { getDb } from '@/lib/db';
 import { listHubs, requireExamConfig } from '@/lib/exams/registry';
+import { hubUpdatedOn } from '@/lib/exams/hub-content';
 import { examCoverage } from '@/lib/attempts/availability';
 import { buildHomeData } from '@/lib/home/home-data';
 import { FormatAvailabilityTable } from '@/components/exams/format-availability';
 import { shareImages, SITE, siteUrl } from '@/lib/site';
 import { pageTitle } from '@/lib/seo/title';
 import { Badge, Breadcrumbs, ButtonLink, Card, Container, PageHeader } from '@/components/ui';
-import { JsonLd, breadcrumbSchema } from '@/components/seo/json-ld';
+import { JsonLd, breadcrumbSchema, webPageSchema } from '@/components/seo/json-ld';
 import { SeoFigure } from '@/components/seo/seo-figure';
-import { DIRECTORY_VISUALS } from '@/lib/seo/visuals';
+import { DIRECTORY_VISUALS, seoDirectoryVisual } from '@/lib/seo/visuals';
 
 export const dynamic = 'force-dynamic';
 
@@ -63,9 +64,31 @@ export default async function ExamsPage({ params }: Props) {
     };
   })));
 
+  const url = (await pageAlternates(params, '/exams')).canonical;
+  const ldTrail = trail.map((crumb) => (crumb.href ? { ...crumb, href: localizePath(crumb.href, locale as Locale) } : crumb));
+  const examsModified =
+    hubs
+      .map(({ hub, configs }) => hubUpdatedOn(hub.slug, configs.map((c) => c.verifiedOn).sort().at(-1) ?? ''))
+      .sort()
+      .at(-1) ?? '2026-12-01';
+
   return (
     <Container>
-      <JsonLd data={breadcrumbSchema(siteUrl(), trail)} />
+      <JsonLd
+        data={[
+          breadcrumbSchema(siteUrl(), ldTrail),
+          webPageSchema({
+            siteUrl: siteUrl(),
+            url,
+            name: t('index.metaTitle'),
+            description: t('index.metaDescription'),
+            dateModified: examsModified,
+            about: 'University admission tests',
+            image: [DIRECTORY_VISUALS.exams.src, '/og/site.png'],
+            inLanguage: LOCALE_INFO[locale as Locale].htmlLang,
+          }),
+        ]}
+      />
       <Breadcrumbs trail={trail} />
 
       {/*
@@ -149,7 +172,7 @@ export default async function ExamsPage({ params }: Props) {
 
       <p className="mb-8 max-w-2xl text-ink-muted">{t('index.guidesNote')}</p>
 
-      <SeoFigure visual={DIRECTORY_VISUALS.exams} className="mb-12 max-w-4xl" />
+      <SeoFigure visual={seoDirectoryVisual('exams', locale)} className="mb-12 max-w-4xl" />
 
       <section id="formats" aria-labelledby="formats-heading" className="mb-12">
         <h2 id="formats-heading" className="font-heading text-2xl font-semibold">

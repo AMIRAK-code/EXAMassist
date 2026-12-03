@@ -6,6 +6,7 @@ import { checkoutPath, freeTestPath, pricingPath } from '@/lib/billing/config';
 import { PlanSummaryCards } from '@/components/billing/plan-summary-cards';
 import { ButtonLink, Card, FidelityBadge, StatusBadge, cx } from '@/components/ui';
 import { OfficialNote } from './official-note';
+import { BocconiQuickSample } from './bocconi-quick-sample';
 import { formatDescription, formatFidelityNote, formatLabel } from '@/lib/exams/format-labels';
 
 /**
@@ -83,6 +84,7 @@ export function BocconiLanding({ data, hasFullAccess, billingOn }: BocconiLandin
         <h1 className="text-[clamp(2.1rem,1.6rem+1.8vw,3rem)] leading-[1.05] tracking-[-0.03em]">{t('title')}</h1>
         <p className="mt-4 text-lg leading-relaxed text-ink-muted">{t('lead')}</p>
         <OfficialNote className="mt-3 text-sm text-ink-subtle" />
+        {locale === 'en' || locale === 'it' ? <BocconiQuickSample locale={locale} /> : null}
         <div className="mt-6 flex flex-wrap gap-3">
           {hasFullAccess ? (
             <>

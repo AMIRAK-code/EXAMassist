@@ -6,7 +6,17 @@ import { listCourses } from '@/lib/courses/catalogue';
 import { EXAM_HUBS } from '@/lib/exams/registry';
 import { INDEXNOW_KEY, indexNowPayload, sitemapUrls } from '@/lib/seo/indexnow';
 import { shareCards } from '@/lib/seo/share-cards';
-import { DIRECTORY_VISUALS, allInfographicSpecs } from '@/lib/seo/visuals';
+import {
+  AUTHORITY_VISUALS,
+  DIRECTORY_VISUALS,
+  allEditorialJpegVisuals,
+  allInfographicSpecs,
+  seoAuthorityVisual,
+  seoDirectoryVisual,
+  seoEditorialForExam,
+  seoVisualForExam,
+} from '@/lib/seo/visuals';
+import { LOCALES } from '@/i18n/locales';
 
 /**
  * The files search engines and link previews fetch beside the pages: the share
@@ -68,9 +78,9 @@ describe('share images', () => {
 });
 
 describe('SEO 16:9 blueprint infographics and editorial illustrations', () => {
-  it('has a 1200 × 675 PNG infographic for every exam hub and guide (npm run seo:visuals)', () => {
+  it('has a 1200 × 675 PNG infographic for every exam hub, guide and course (npm run seo:visuals)', () => {
     const specs = allInfographicSpecs();
-    expect(specs.length).toBe(EXAM_HUBS.length + listGuides().length);
+    expect(specs.length).toBe(EXAM_HUBS.length + listGuides().length + listCourses().length);
     for (const spec of specs) {
       expect(pngSize(path.join('public', 'seo', spec.fileName)), spec.fileName).toEqual({ width: 1200, height: 675 });
       expect(spec.alt.length, spec.fileName).toBeGreaterThan(20);
@@ -78,12 +88,30 @@ describe('SEO 16:9 blueprint infographics and editorial illustrations', () => {
     }
   });
 
-  it('has a 1200 × 675 editorial blueprint illustration for each directory page', () => {
-    for (const [key, visual] of Object.entries(DIRECTORY_VISUALS)) {
+  it('has a 1200 × 675 editorial blueprint illustration for every directory, authority, exam and course page', () => {
+    const entries = allEditorialJpegVisuals();
+    expect(entries.length).toBe(
+      Object.keys(DIRECTORY_VISUALS).length +
+        Object.keys(AUTHORITY_VISUALS).length +
+        EXAM_HUBS.length +
+        listCourses().length,
+    );
+    for (const { key, visual } of entries) {
       const file = path.join('public', visual.src.replace(/^\//, ''));
       expect(jpegSize(file), key).toEqual({ width: 1200, height: 675 });
       expect(visual.alt.length, key).toBeGreaterThan(25);
     }
+  });
+
+  it('localises alt text and captions across all six supported UI languages', () => {
+    for (const locale of LOCALES) {
+      expect(seoDirectoryVisual('exams', locale).alt.length, locale).toBeGreaterThan(25);
+      expect(seoAuthorityVisual('howScoringWorks', locale).alt.length, locale).toBeGreaterThan(25);
+      expect(seoEditorialForExam('bocconi-online-test', locale)?.alt.length, locale).toBeGreaterThan(25);
+      expect(seoVisualForExam('bocconi-online-test', locale)?.alt.length, locale).toBeGreaterThan(25);
+    }
+    expect(seoDirectoryVisual('exams', 'it').alt).not.toBe(seoDirectoryVisual('exams', 'en').alt);
+    expect(seoEditorialForExam('imat', 'fr')?.alt).not.toBe(seoEditorialForExam('imat', 'en')?.alt);
   });
 });
 

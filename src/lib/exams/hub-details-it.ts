@@ -39,6 +39,29 @@ const TOLC_SCORING_IT =
   'Ogni domanda ha cinque opzioni, una sola corretta; una risposta esatta vale 1 punto, una non data 0 e una errata −0,25.';
 
 const IT: Readonly<Record<string, ExamDetailsTranslation>> = {
+  'polito-til-i': {
+    name: 'TIL-I per Ingegneria',
+    scaleLabel: 'Punteggio TIL-I in centesimi',
+    summary: 'Nel 2026/27 il TIL-I si svolgeva in presenza, in italiano o in inglese, senza calcolatrice. I candidati rispondevano a 42 domande in 90 minuti, suddivise in quattro sezioni a tempo. Si poteva sostenere la prova fino a tre volte, una per sessione. Contava il risultato migliore. La soglia per entrare in graduatoria era 30/100 e quella per l’ammissione al corso di prima scelta era 60/100.',
+    versionLabel: 'Struttura, tempi e punteggi del TIL-I secondo il bando di Ingegneria 2026/27.',
+    admissionsCycle: 'Anno accademico 2026/27. Il punteggio valeva per quel solo ciclo.',
+    sections: {
+      mathematics: 'Matematica', 'reading-logic': 'Comprensione del testo e logica',
+      physics: 'Fisica', 'technical-knowledge': 'Conoscenze tecniche di base',
+    },
+  },
+  'polito-til-a': {
+    name: 'TIL-A per Architettura',
+    scaleLabel: 'Punteggio TIL-A in cinquantesimi',
+    summary: 'Nel 2026/27 il test di Architettura prevedeva 50 domande in cinque sezioni da 20 minuti. La prova, in italiano o in inglese, si svolgeva in presenza senza calcolatrice. I candidati concorrevano per i posti disponibili in ordine di punteggio, senza una soglia fissa di ammissione.',
+    versionLabel: 'Struttura e punteggi del bando di Architettura 2026/27. Il programma era definito nell’allegato A del D.M. 706 del 4 giugno 2026.',
+    admissionsCycle: 'Anno accademico 2026/27. Le prove del 21 e 22 luglio 2026 valevano per quel solo ciclo.',
+    sections: {
+      'reading-comprehension': 'Comprensione del testo', 'general-knowledge': 'Storia e cultura generale',
+      'logical-reasoning': 'Ragionamento logico', 'drawing-representation': 'Disegno e rappresentazione',
+      'mathematics-physics': 'Matematica e fisica',
+    },
+  },
   'tolc-e': {
     name: 'CISIA TOLC-E (Economia)',
     scaleLabel: 'Punteggio assoluto del TOLC-E, esclusa la prova di inglese, su 36',

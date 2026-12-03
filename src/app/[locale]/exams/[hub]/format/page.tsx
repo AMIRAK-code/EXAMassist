@@ -11,6 +11,8 @@ import { pageTitle } from '@/lib/seo/title';
 import { guidesForHub } from '@/lib/content/guides';
 import { Callout, Alert, Breadcrumbs, ButtonLink, Card, Container } from '@/components/ui';
 import { JsonLd, articleSchema, breadcrumbSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { seoVisualForExam } from '@/lib/seo/visuals';
 import { OfficialNote } from '@/components/exams/official-note';
 import { hubContent, hubUpdatedOn } from '@/lib/exams/hub-content';
 import { HubStatus } from '@/components/exams/hub-content';
@@ -91,7 +93,7 @@ export default async function FormatGuidePage({ params }: Props) {
           articleSchema({
             siteUrl: siteUrl(),
             url: (await pageAlternates(params, `/exams/${hub.slug}/format`)).canonical,
-            image: `/og/exam-${hub.slug}.png`,
+            image: [`/seo/exam-${hub.slug}.png`, `/og/exam-${hub.slug}.png`],
             headline: t('format.metaTitle', { name: hub.name }),
             description: hub.tagline,
             datePublished: verifiedOn,
@@ -130,6 +132,8 @@ export default async function FormatGuidePage({ params }: Props) {
 
       {/* Where the next admissions cycle stands, before rules that may belong to the last one. */}
       {content ? <HubStatus content={content} className="mt-6" /> : null}
+
+      <SeoFigure visual={seoVisualForExam(hub.slug, 'en')} />
 
       {configs.map((config) => (
         <section key={config.examKey} className="mt-10" aria-labelledby={`fmt-${config.examKey}`}>

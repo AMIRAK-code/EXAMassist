@@ -15,7 +15,8 @@ rankings, rich results or citations in AI answers.
 | Sitemap | `src/app/sitemap.ts` | Every public page once per language (`/exams/gmat`, `/it/exams/gmat`, …), each entry naming all five versions and English as x-default, with the date its content last changed. |
 | Canonicals and hreflang | `pageAlternates()` in `src/i18n/alternates.ts`, used by every page's metadata | Absolute and self-referencing on uniexamer.com in every language: `/it/exams/gmat` is its own canonical, and every page lists all five versions plus x-default. A page's `alternates` replaces the layout's, so a page that sets a canonical must use `pageAlternates`; `tests/unit/seo.test.ts` fails otherwise. |
 | Structured data | `src/components/seo/json-ld.tsx` | Organization and WebSite on the home page, with `alternateName` UniExamer and uniexamer.com, so Google can name the site and searches for either find it. BreadcrumbList, Article and WebPage elsewhere. Only what the page visibly says. |
-| Share images | `public/og/*.png`, `src/lib/seo/share-cards.ts` | A 1200 × 630 card for the site, each exam and each guide, with the logo, the title and "Independent · not affiliated with …". Format guides use their exam's card; listings and about pages use the site card. |
+| Share images | `public/og/*.png`, `src/lib/seo/share-cards.ts` | A 1200 × 630 card for the site, each exam, each guide and each course, with the logo, the title and "Independent · not affiliated with …". Format guides use their exam's card; listings and about pages use the site card. |
+| 16:9 SEO visuals & illustrations | `public/seo/*.png`, `public/seo/editorial-*.jpg`, `src/lib/seo/visuals.ts`, `src/lib/seo/visuals-i18n.ts` | Thirty 1200 × 675 blueprint infographics (every exam hub, guide and course) plus 26 zero-text 1200 × 675 architectural blueprint illustrations across directories, authority articles, exam hubs, courses and slide decks, with `alt` and `caption` copy localised across all six UI languages. |
 | Apple touch icon, favicon, app icons | `src/app/apple-icon.png`, `src/app/favicon.ico`, `src/app/icon.svg`, `public/manifest.webmanifest` | From the UniExamer logo pack: the 180 × 180 app icon, the favicon, and the 192 and 512 app icons. The organisation logo in structured data is `public/brand/uniexamer-symbol.png`. |
 | llms.txt | `src/app/llms.txt/route.ts` | A Markdown map of the public pages, built from the same data as the sitemap. Google says it uses no such file and that one neither helps nor harms; some other AI tools read it. |
 | Static public pages | `scripts/snapshot-pages.ts`, `src/lib/seo/static-pages.ts` | `npm run cf:deploy` saves every public page except `/pricing`, in all five languages, as a file Cloudflare serves without running the Worker, so crawlers never meet the Free plan's CPU limit there. |
@@ -31,12 +32,13 @@ sources.
 - **Pages added or changed:** `npm run seo:indexnow` (or `-- --dry-run` to see
   the list first). It reads the live sitemap and refuses to submit if the key
   file is not live yet.
-- **A guide, course or exam added, renamed or changed:** run `npm run seo:og-images`
-  and `npm run seo:visuals`, then commit `public/og/` and `public/seo/`.
-  `tests/unit/seo-assets.test.ts` fails while any 1200 × 630 share card or
-  1200 × 675 blueprint infographic is missing. A changed image keeps its file
-  name, and X, LinkedIn and WhatsApp cache previews for days, so an old preview
-  can linger.
+- **A guide, course or exam added, renamed or changed:** run `npm run seo:og-images`,
+  `npm run seo:visuals` and (when adding editorial blueprint plates)
+  `npm run seo:illustrations`, then commit `public/og/` and `public/seo/`.
+  `tests/unit/seo-assets.test.ts` fails while any 1200 × 630 share card,
+  1200 × 675 blueprint infographic or 1200 × 675 editorial illustration is
+  missing. A changed image keeps its file name, and X, LinkedIn and WhatsApp
+  cache previews for days, so an old preview can linger.
 
 ## In the owners' accounts (not possible from the code)
 

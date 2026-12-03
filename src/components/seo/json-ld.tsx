@@ -271,7 +271,9 @@ export function slideDeckSchema(options: {
   teaches: string[];
   datePublished: string;
   dateModified: string;
+  image?: string | readonly string[];
 }) {
+  const images = normalizeSchemaImages(options.siteUrl, options.image);
   return {
     '@context': 'https://schema.org',
     '@type': 'LearningResource',
@@ -279,6 +281,7 @@ export function slideDeckSchema(options: {
     name: options.name,
     description: options.description,
     url: options.url,
+    ...(images ? { image: images } : {}),
     inLanguage: 'en',
     learningResourceType: 'Presentation',
     educationalUse: 'Revision and self-study',

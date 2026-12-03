@@ -102,6 +102,8 @@ describe('guide and exam hub links', () => {
         new Set(c.samples ? [c.samples.id, ...c.samples.set.sections.flatMap((s) => [s.id, ...s.questions.map((q) => q.id)])] : []),
       ]),
     );
+    // The Bachelor hub has its own landing component and inline sample.
+    anchors.set('/exams/bocconi-online-test', new Set(['bocconi-sample']));
     for (const page of PAGES) {
       for (const [, localized, anchor] of page.markdown.matchAll(/\]\(((?:\/(?:it|tr|es|pl|fr))?\/exams\/[^)#\s]+)#([^)\s]+)\)/g)) {
         const route = withoutLocale(localized);

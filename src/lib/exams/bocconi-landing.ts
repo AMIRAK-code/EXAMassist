@@ -7,6 +7,7 @@ import { humanApprovedCount } from '@/lib/content/human-review';
 import { initialSample } from '@/lib/home/home-data';
 import type { SampleView } from '@/lib/content/sample-view';
 import { getConfigsForHub, getHub, type ExamHub } from './registry';
+import { BOCCONI_FACTS_CHECKED_ON } from './bocconi-facts';
 
 /**
  * Everything the Bocconi landing page states about our own product, read from
@@ -16,6 +17,12 @@ import { getConfigsForHub, getHub, type ExamHub } from './registry';
  */
 
 export const BOCCONI_HUB_SLUG = 'bocconi-online-test';
+
+export function bocconiLandingUpdatedOn(locale: string): string {
+  const dates = [BOCCONI_FACTS_CHECKED_ON, ...getConfigsForHub(BOCCONI_HUB_SLUG).map((exam) => exam.verifiedOn)];
+  if (locale === 'en' || locale === 'it') dates.push('2026-12-03'); // Five-question public sample.
+  return dates.sort().at(-1)!;
+}
 
 export interface AreaCoverage {
   slug: string;

@@ -7,6 +7,8 @@ import { SITE, absoluteUrl, shareImages, siteUrl } from '@/lib/site';
 import { pageAlternates } from '@/i18n/alternates';
 import { Alert, Badge, Breadcrumbs, Card, Container, PageHeader } from '@/components/ui';
 import { JsonLd, articleSchema, breadcrumbSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { AUTHORITY_VISUALS, seoAuthorityVisual } from '@/lib/seo/visuals';
 import { TopicAccuracyExample } from '@/components/scoring/topic-accuracy-example';
 import { MIN_ATTEMPTS_FOR_SIGNAL } from '@/lib/learning/recommend';
 import { LOCALE_INFO, localizePath, type Locale } from '@/i18n/locales';
@@ -107,6 +109,7 @@ export default async function HowScoringWorksPage({ params }: Props) {
               dateModified: UPDATED,
               publisherName: SITE.publisher,
               authorName: SITE.publisher,
+              image: [AUTHORITY_VISUALS.howScoringWorks.src, '/og/site.png'],
             }),
             inLanguage: LOCALE_INFO[locale as Locale]?.htmlLang ?? 'en',
           },
@@ -134,6 +137,8 @@ export default async function HowScoringWorksPage({ params }: Props) {
           updated: (chunks) => <time dateTime={UPDATED}>{chunks}</time>,
         })}
       </p>
+
+      <SeoFigure visual={seoAuthorityVisual('howScoringWorks', locale)} />
 
       <div className="mt-10 space-y-12">
         <section aria-labelledby="we-report">

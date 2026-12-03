@@ -20,7 +20,7 @@ export const bocconiSampleGuide: Guide = {
   examKeys: ['bocconi-undergraduate'],
   hubSlug: 'bocconi-online-test',
   publishedOn: '2026-10-29',
-  updatedOn: '2026-10-29',
+  updatedOn: '2026-12-03',
   readingMinutes: 20,
   sources: [
     {
@@ -37,6 +37,8 @@ export const bocconiSampleGuide: Guide = {
   bodyMd: `## Who these examples are for
 
 They are written for the **undergraduate Online Bocconi Test**, the test used for admission to Bocconi's bachelor's programmes. One extra item at the end is for applicants taking the separate **Online Bocconi Test – Law**. The master's admission test has different rules and is not covered here: see the [Bocconi master's test guide](/exams/bocconi-master).
+
+For a shorter practice session, [try five Bachelor questions with instant explanations](/exams/bocconi-online-test#bocconi-sample). You can answer all five without an account. To organise your practice over several weeks, use the [week-by-week study plan](/guides/bocconi-test-preparation-plan).
 
 ## What the real test contains
 

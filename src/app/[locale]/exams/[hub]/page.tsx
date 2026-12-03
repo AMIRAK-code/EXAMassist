@@ -24,13 +24,12 @@ import { OtherRoutes } from '@/components/exams/other-routes';
 import { OfficialNote } from '@/components/exams/official-note';
 import { JsonLd, articleSchema, breadcrumbSchema, webPageSchema } from '@/components/seo/json-ld';
 import { SeoFigure } from '@/components/seo/seo-figure';
-import { seoVisualForExam } from '@/lib/seo/visuals';
+import { seoEditorialForExam, seoVisualForExam } from '@/lib/seo/visuals';
 import { headers } from 'next/headers';
 import { countPageView } from '@/lib/analytics/funnel';
 import { getCurrentUser } from '@/lib/auth/session';
 import { loadEntitlements } from '@/lib/billing/entitlements';
-import { BOCCONI_HUB_SLUG, bocconiLandingData } from '@/lib/exams/bocconi-landing';
-import { BOCCONI_FACTS_CHECKED_ON } from '@/lib/exams/bocconi-facts';
+import { BOCCONI_HUB_SLUG, bocconiLandingData, bocconiLandingUpdatedOn } from '@/lib/exams/bocconi-landing';
 import { BocconiLanding } from '@/components/exams/bocconi-landing';
 import { CourseCard } from '@/components/courses/course-card';
 import { PracticeClickBeacon, ViewBeacon } from '@/components/exams/view-beacon';
@@ -146,10 +145,9 @@ export default async function ExamHubPage({ params }: Props) {
               url,
               name: t('hub.bocconiMetaTitle'),
               description: t('hub.bocconiSchemaDescription', { count: data.totalQuestions }),
-              // The date the Bocconi facts on the page were last checked against Bocconi's own pages.
-              dateModified: BOCCONI_FACTS_CHECKED_ON,
+              dateModified: bocconiLandingUpdatedOn(locale),
               about: 'Bocconi Online Test',
-              image: [`/seo/exam-${hub.slug}.png`, `/og/exam-${hub.slug}.png`],
+              image: [`/seo/editorial-exam-${hub.slug}.jpg`, `/seo/exam-${hub.slug}.png`, `/og/exam-${hub.slug}.png`],
               inLanguage: LOCALE_INFO[locale as Locale].htmlLang,
             }),
           ]}
@@ -159,7 +157,8 @@ export default async function ExamHubPage({ params }: Props) {
         <PracticeClickBeacon subject={hub.slug}>
           <BocconiLanding data={data} hasFullAccess={fullAccess} billingOn={entitlements.enforced} />
         </PracticeClickBeacon>
-        <SeoFigure visual={seoVisualForExam(hub.slug)} className="mt-10 max-w-4xl" />
+        <SeoFigure visual={seoEditorialForExam(hub.slug, locale)} className="mt-10 max-w-4xl" />
+        <SeoFigure visual={seoVisualForExam(hub.slug, locale)} className="mt-8 max-w-4xl" />
         <div className="mt-10">
           <CourseCard hubSlug={hub.slug} exam={hub.label} />
         </div>
@@ -217,7 +216,7 @@ export default async function ExamHubPage({ params }: Props) {
             dateModified: hubUpdatedOn(hub.slug, verifiedOn),
             publisherName: SITE.publisher,
             authorName: SITE.publisher,
-            image: [`/seo/exam-${hub.slug}.png`, `/og/exam-${hub.slug}.png`],
+            image: [`/seo/editorial-exam-${hub.slug}.jpg`, `/seo/exam-${hub.slug}.png`, `/og/exam-${hub.slug}.png`],
             inLanguage: contentLang,
           }),
         ]}
@@ -240,10 +239,10 @@ export default async function ExamHubPage({ params }: Props) {
       {translated ? null : <OfficialNote />}
       {content?.translationNote ? <HubTranslationNote content={content} lang={contentLang} /> : null}
       {content ? <HubIntro content={content} lang={contentLang} /> : null}
-      <HubEssentials hub={hub} offered={offered} billingOn={billingSettings().enforced} guides={guidesForHub(hub.slug)} />
-      <SeoFigure visual={seoVisualForExam(hub.slug)} className="max-w-4xl" />
-      <CourseCard hubSlug={hub.slug} exam={hub.label} />
       {content ? <HubDetailsNote content={content} lang={contentLang} /> : null}
+      <HubEssentials hub={hub} offered={offered} billingOn={billingSettings().enforced} guides={guidesForHub(hub.slug)} />
+      <SeoFigure visual={seoEditorialForExam(hub.slug, contentLang)} className="max-w-4xl" />
+      <CourseCard hubSlug={hub.slug} exam={hub.label} />
 
       {/* The direct answer, first: what this exam is, in one block. */}
       {(await Promise.all(configs.map(async (config) => {
@@ -444,11 +443,14 @@ export default async function ExamHubPage({ params }: Props) {
         );
       })))}
 
+      <SeoFigure visual={seoVisualForExam(hub.slug, contentLang)} className="mb-10 max-w-4xl" />
+
       {content ? <HubSamples content={content} lang={contentLang} /> : null}
       {content ? <HubStudyPlan content={content} lang={contentLang} /> : null}
 
       {/* Routes into the same institution that another hub's test serves. */}
-      <OtherRoutes routes={hub.otherRoutes ?? []} institution={hub.publisher} />
+      {/* The PoliTo introduction already links each current admission route before the archived TIL tables. */}
+      {hub.slug !== 'politecnico-di-torino-til' && <OtherRoutes routes={hub.otherRoutes ?? []} institution={hub.publisher} />}
       </PracticeClickBeacon>
     </Container>
   );

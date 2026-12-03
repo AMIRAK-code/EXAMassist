@@ -5,6 +5,8 @@ import { getFormatter, getTranslations, setRequestLocale } from 'next-intl/serve
 import { absoluteUrl, shareImages, SITE, siteUrl } from '@/lib/site';
 import { Badge, Breadcrumbs, Card, Container, DefinitionList, PageHeader } from '@/components/ui';
 import { JsonLd, articleSchema, breadcrumbSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { AUTHORITY_VISUALS, seoAuthorityVisual } from '@/lib/seo/visuals';
 import { pageAlternates } from '@/i18n/alternates';
 import { LOCALE_INFO, localizePath, type Locale } from '@/i18n/locales';
 
@@ -111,6 +113,7 @@ export default async function EditorialStandardsPage({ params }: Props) {
               dateModified: UPDATED,
               publisherName: SITE.publisher,
               authorName: SITE.publisher,
+              image: [AUTHORITY_VISUALS.editorialStandards.src, '/og/site.png'],
             }),
             inLanguage: LOCALE_INFO[locale as Locale]?.htmlLang ?? 'en',
           },
@@ -138,6 +141,8 @@ export default async function EditorialStandardsPage({ params }: Props) {
           updated: (chunks) => <time dateTime={UPDATED}>{chunks}</time>,
         })}
       </p>
+
+      <SeoFigure visual={seoAuthorityVisual('editorialStandards', locale)} />
 
       <div className="mt-10 space-y-12">
         <section aria-labelledby="original">

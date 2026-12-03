@@ -15,6 +15,8 @@ import { Markdown } from '@/components/content';
 import { CourseMindMap } from '@/components/courses/course-mind-map';
 import { Breadcrumbs, ButtonLink, Card, Container, PageHeader } from '@/components/ui';
 import { JsonLd, breadcrumbSchema, courseSchema } from '@/components/seo/json-ld';
+import { SeoFigure } from '@/components/seo/seo-figure';
+import { seoEditorialForCourse, seoVisualForCourse } from '@/lib/seo/visuals';
 
 type Props = { params: Promise<{ locale: string; course: string }> };
 
@@ -91,7 +93,10 @@ export default async function CoursePage({ params }: Props) {
                 : []),
               ...lessons.map((lesson) => ({ name: lesson.title, url: absoluteUrl(lessonPath(course, lesson)) })),
             ],
-            image: `/og/course-${course.slug}.png`,
+            image:
+              lang === 'en'
+                ? [`/seo/editorial-course-${course.slug}.jpg`, `/seo/course-${course.slug}.png`, `/og/course-${course.slug}.png`]
+                : [`/seo/editorial-course-${course.slug}.jpg`, `/og/course-${course.slug}.png`],
           }),
         ]}
       />
@@ -114,6 +119,8 @@ export default async function CoursePage({ params }: Props) {
             ) : null}
           </div>
         </PageHeader>
+
+        <SeoFigure visual={seoEditorialForCourse(course.slug, lang)} />
 
         <Markdown source={course.introMd} className="prose-academic font-serif" />
 
@@ -176,6 +183,7 @@ export default async function CoursePage({ params }: Props) {
         <h2 id="course-contents" className="font-heading text-2xl font-semibold">
           {t('course.contents')}
         </h2>
+        {lang === 'en' ? <SeoFigure visual={seoVisualForCourse(course.slug)} className="mt-6 max-w-4xl" /> : null}
         <ol className="mt-6 space-y-6">
           {course.units.map((unit, unitIndex) => {
             const first = lessons.indexOf(unit.lessons[0]);
